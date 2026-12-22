@@ -5,7 +5,10 @@ GenericWorldEntity world {
  blockSize 100 1500 100
  SkyPreset "{621C7F2EC2763297}Terrains/Common/Sky/Atmosphere/Atmosphere.emat"
  PlanetPreset {
-  "{C8DD10DC67D45E10}Terrains/Common/Sky/Planets/Stars_01.emat" "{7037BF6589EEFD5D}Terrains/Common/Sky/Planets/Sun_01.emat" "{63C716F4064F5D43}Terrains/Common/Sky/Planets/Moon_01.emat" "{E9A96C987913DBD2}Terrains/Common/Sky/Clouds/Clouds_Distant_Semi01.emat"
+  "{C8DD10DC67D45E10}Terrains/Common/Sky/Planets/Stars_01.emat"
+  "{7037BF6589EEFD5D}Terrains/Common/Sky/Planets/Sun_01.emat"
+  "{63C716F4064F5D43}Terrains/Common/Sky/Planets/Moon_01.emat"
+  "{E9A96C987913DBD2}Terrains/Common/Sky/Clouds/Clouds_Distant_Semi01.emat"
  }
  CloudsRenderer SkyVolCloudsRenderer
  CloudsPreset "{D3683C927920C51D}Terrains/Common/Sky/Clouds/Clouds_Volumetric.emat"
@@ -16,8 +19,6 @@ GenericWorldEntity world {
  LensFlaresConfig "{92489E4CCCB3D82F}Configs/LensFlares/LensFlares.conf"
 }
 GenericTerrainEntity Terrain {
- CloseDistanceMax 600
- CloseDistaneBlend 450
  MiddleDistanceMax 1000
  MiddleDistanceBlend 500
  LayerPreset "Terrain"
@@ -27,8 +28,7 @@ GenericWorldPPEffect WorldPPEffects : "{3AFFB0B0EC055284}Prefabs/World/DefaultWo
 }
 GenericWorldLightEntity Lighting : "{5B2B348D9520F7C7}Prefabs/World/DefaultWorld/Lighting_Default.et" {
  coords 6.134 701.931 5.272
- angleX 0
- angleY 0
+ angles 0 0 0
 }
 GenericWorldFogEntity FogHaze : "{78D9BBF0F423FEB4}Prefabs/World/DefaultWorld/FogHaze_Default.et" {
  coords 5.39 701.94 3.608
@@ -38,7 +38,7 @@ SCR_CameraManager CameraManager : "{33F9FD881E3700CC}Prefabs/World/Game/SCR_Came
 }
 TimeAndWeatherManagerEntity TimeAndWeatherManager : "{A3BAF78F6F03315B}Prefabs/World/Game/TimeAndWeatherManager.et" {
  coords 0 593.576 0
- "Initial Day Time" 13.418
+ "Initial Day Time" 14.4
  "Day of the Month" 27
  Latitude 46.581
  Longitude 8.405

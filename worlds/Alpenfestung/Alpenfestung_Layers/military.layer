@@ -36,6 +36,296 @@ $grp GenericEntity {
   coords 2074.641 1146.309 3853.38
  }
 }
+PolylineShapeEntity {
+ coords 3272.012 684.342 2528.103
+ Points {
+  ShapePoint "{6B2D06703C426FDA}" {
+   Position 0 0 0
+  }
+  ShapePoint "{6B2D06703C438646}" {
+   Position 0.483 -0.141 13.507
+  }
+  ShapePoint "{6B2D06707BE55EEA}" {
+   Position 0.191 -0.183 18.324
+  }
+  ShapePoint "{6B2D06707FF81A0C}" {
+   Position -4.94 -0.309 22.977
+  }
+  ShapePoint "{6B2D0670741AB52B}" {
+   Position -17.344 -0.574 34.377
+  }
+  ShapePoint "{6B2D06706863227E}" {
+   Position 41.74 2.223 95.499
+  }
+  ShapePoint "{6B2D06779F69EAB4}" {
+   Position 53.667 2.638 96.473
+  }
+  ShapePoint "{6B2D067793D967D0}" {
+   Position 76.401 2.421 83.511
+  }
+  ShapePoint "{6B2D067797A743D9}" {
+   Position 92.3 3.537 68.01
+  }
+  ShapePoint "{6B2D067795F6EC58}" {
+   Position 105.669 9.1 53.96
+  }
+  ShapePoint "{6B2D06778B65B760}" {
+   Position 40.888 3.273 -17.681
+  }
+  ShapePoint "{6B2D0677D9D90AE4}" {
+   Position 17.7 0.528 -19.513
+  }
+  ShapePoint "{6B2D0677D0A26541}" {
+   Position -0.405 0.252 -18.521
+  }
+  ShapePoint "{6B2D0677D06188D2}" {
+   Position 0.105 0.225 -14.408
+  }
+ }
+ LineColor 0 0 0 0
+ {
+  WallGeneratorEntity : "{F16DA17D77523514}Prefabs/WEGenerators/Walls/Net/WG_NetFence_03.et" {
+   Flags 0x100003 0
+   m_iSeed 28356
+   {
+    $grp SCR_DestructibleEntity : "{168CE46092EAD301}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_4m.et" {
+     {
+      coords 0.286 -0.048 8.004
+      angles 0 -87.953 0
+     }
+     {
+      coords 0.429 -0.119 12.012
+      angles 0 -92.158 0
+     }
+     {
+      coords 0.203 -0.183 18.027
+      angles 0 -136.091 0
+     }
+     {
+      coords -12.971 -0.529 30.347
+      angles 0 -137.331 0
+     }
+     {
+      coords 49.972 2.454 96.246
+      angles 0 -3.515 0
+     }
+     {
+      coords 72.435 2.534 85.806
+      angles 0 30.056 0
+     }
+     {
+      coords 87.433 2.822 72.697
+      angles 0 43.921 0
+     }
+     {
+      coords 43.953 4.194 -14.229
+      angles 0 -228.397 0
+     }
+     {
+      coords 4.995 0.34 -18.79
+      angles 0 -177.143 0
+     }
+     {
+      coords 0.99 0.275 -18.59
+      angles 0 -101.941 0
+     }
+    }
+    SCR_DestructibleEntity : "{25E7C831EF87A0E1}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_Pole.et" {
+     coords 0.16 0.229 -14.668
+     angles 0 -101.941 0
+    }
+    $grp SCR_DestructibleEntity : "{4ED2904BF79D37CC}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_D.et" {
+     {
+      coords -11.828 -0.405 40.177
+      angles 0 -45.923 0
+     }
+     {
+      coords 53.969 2.653 96.492
+      angles 0 30.056 0
+     }
+     {
+      coords 33.406 0.764 -17.99
+      angles 0 -185.539 0
+     }
+     {
+      coords 18.305 0.538 -19.454
+      angles 0 -177.143 0
+     }
+    }
+    $grp SCR_DestructibleEntity : "{664176B900CE86B2}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_2m.et" {
+     {
+      coords 0.278 -0.152 16.018
+      angles 0 -92.158 0
+     }
+     {
+      coords -2.686 -0.242 20.807
+      angles 0 -136.091 0
+     }
+     {
+      coords -15.919 -0.573 33.064
+      angles 0 -137.331 0
+     }
+     {
+      coords 90.319 3.255 69.918
+      angles 0 43.921 0
+     }
+     {
+      coords 20.284 0.555 -19.262
+      angles 0 -185.539 0
+     }
+    }
+    $grp SCR_DestructibleEntity : "{C378176AB614B1FD}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_4m_D.et" {
+     {
+      coords -10.023 -0.437 27.629
+      angles 0 -137.331 0
+     }
+     {
+      coords 91.765 3.457 68.525
+      angles 0 46.329 0
+     }
+     {
+      coords 83.809 7.057 30.657
+      angles 0 -228.397 0
+     }
+    }
+    $grp SCR_DestructibleEntity : "{F717C1D3B6A27867}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_8m.et" {
+     {
+      coords 0 0 0
+      angles 0 -87.953 0
+     }
+     {
+      coords -4.134 -0.284 22.201
+      angles 0 -137.331 0
+     }
+     {
+      coords -17.396 -0.575 34.426
+      angles 0 -45.923 0
+     }
+     {
+      coords -8.131 -0.312 43.995
+      angles 0 -45.923 0
+     }
+     {
+      coords -2.562 -0.106 49.746
+      angles 0 -45.923 0
+     }
+     {
+      coords 3.007 0.19 55.497
+      angles 0 -45.923 0
+     }
+     {
+      coords 8.575 0.294 61.248
+      angles 0 -45.923 0
+     }
+     {
+      coords 14.144 0.519 67
+      angles 0 -45.923 0
+     }
+     {
+      coords 19.713 0.787 72.751
+      angles 0 -45.923 0
+     }
+     {
+      coords 25.282 1.092 78.502
+      angles 0 -45.923 0
+     }
+     {
+      coords 30.851 1.367 84.253
+      angles 0 -45.923 0
+     }
+     {
+      coords 36.42 1.742 90.005
+      angles 0 -45.923 0
+     }
+     {
+      coords 41.989 2.243 95.756
+      angles 0 -3.515 0
+     }
+     {
+      coords 58.57 2.743 93.829
+      angles 0 30.056 0
+     }
+     {
+      coords 65.503 2.678 89.817
+      angles 0 30.056 0
+     }
+     {
+      coords 75.906 2.433 83.798
+      angles 0 43.921 0
+     }
+     {
+      coords 81.67 2.335 78.247
+      angles 0 43.921 0
+     }
+     {
+      coords 94.427 3.869 65.736
+      angles 0 46.329 0
+     }
+     {
+      coords 99.746 5.127 60.166
+      angles 0 46.329 0
+     }
+     {
+      coords 105.064 8.53 54.595
+      angles 0 -228.397 0
+     }
+     {
+      coords 99.75 8.585 48.61
+      angles 0 -228.397 0
+     }
+     {
+      coords 94.437 8.586 42.626
+      angles 0 -228.397 0
+     }
+     {
+      coords 89.123 8.091 36.642
+      angles 0 -228.397 0
+     }
+     {
+      coords 81.149 6.881 27.661
+      angles 0 -228.397 0
+     }
+     {
+      coords 75.835 6.508 21.677
+      angles 0 -228.397 0
+     }
+     {
+      coords 70.522 6.385 15.693
+      angles 0 -228.397 0
+     }
+     {
+      coords 65.208 6.687 9.708
+      angles 0 -228.397 0
+     }
+     {
+      coords 59.894 6.601 3.724
+      angles 0 -228.397 0
+     }
+     {
+      coords 54.581 6.418 -2.26
+      angles 0 -228.397 0
+     }
+     {
+      coords 49.267 5.164 -8.245
+      angles 0 -228.397 0
+     }
+     {
+      coords 41.293 3.42 -17.225
+      angles 0 -185.539 0
+     }
+     {
+      coords 28.171 0.697 -18.497
+      angles 0 -185.539 0
+     }
+     {
+      coords 12.995 0.472 -19.189
+      angles 0 -177.143 0
+     }
+    }
+   }
+  }
+ }
+}
 SplineShapeEntity {
  coords 452.203 664.726 170.454
  Points {
@@ -47,7 +337,7 @@ SplineShapeEntity {
   }
  }
  {
-  RoadGeneratorEntity : "{97AE0665F9C51CB9}PrefabLibrary/Generators/Roads/Concrete/RG_Runway_20m.et" {
+  RoadGeneratorEntity : "{97AE0665F9C51CB9}PrefabLibrary/DefaultLibrary/Generators/Roads/Concrete/RG_Runway_20m.et" {
    coords 0 0 0
    {
     RoadEntity {
@@ -88,7 +378,7 @@ $grp Turret {
    }
   }
   coords 4443.582 1202.909 4815.57
-  angleY -160.261
+  angles 0 -160.261 0
  }
  {
   components {
@@ -116,7 +406,7 @@ $grp Turret {
    }
   }
   coords 2101.521 968.16 4550.261
-  angleY 132.465
+  angles 0 132.465 0
  }
  {
   components {
@@ -129,7 +419,7 @@ $grp Turret {
    }
   }
   coords 4447.283 1200.133 4805.65
-  angleY -154.887
+  angles 0 -154.887 0
  }
  {
   components {
@@ -142,7 +432,7 @@ $grp Turret {
    }
   }
   coords 2041.293 969.71 4538.12
-  angleY 152.619
+  angles 0 152.619 0
  }
  {
   components {
@@ -155,7 +445,7 @@ $grp Turret {
    }
   }
   coords 2916.083 1207.442 4277.146
-  angleY 152.619
+  angles 0 152.619 0
  }
  {
   components {
@@ -168,88 +458,379 @@ $grp Turret {
    }
   }
   coords 1961.133 974.158 4721.632
-  angleY 6.171
+  angles 0 6.171 0
  }
 }
-SCR_DestructibleBuildingEntity : "{3D72037A4F2BD6FB}Prefabs/Structures/Houses/Military/Barracks/Barracks_S.et" {
- coords 5007.468 0 4336.014
- angleY -110.168
-}
-StaticModelEntity : "{410BC3D746AB53AE}Prefabs/Structures/Military/Fortifications/BlastCover_E_01/BlastCover_E_01_13x18.et" {
- coords 2549.49 1061.415 3126.998
- angleY -12.263
- scale 0.5
-}
-SCR_DestructibleBuildingEntity : "{51F233A0BA73532A}Prefabs/Structures/Industrial/Houses/Office_E_01/Office_E_01.et" {
- coords 4549.191 0.153 4770.748
- angleY 53.319
+SCR_DestructibleBuildingEntity : "{02EEB16EF56CA2E7}Prefabs/Structures/Military/Bunkers/ReinforcedFueltank_E_01/ReinforcedFueltank_E_01.et" {
+ coords 3350.635 -6.355 2552.799
+ angles 0 -46.771 0
  {
   GenericEntity {
-   ID "56E4EDAF81F3384B"
-   coords 0 -0.011 0
+   ID "5A68682A87E5C492"
+   {
+    GenericEntity {
+     ID "568AF714C5A34E88"
+     components {
+      DoorComponent "{221C667A9F7D4B69}" {
+       Enabled 1
+       DoorAction SCR_DoorUserAction "{50888D3646A61640}" {
+        ParentContextList {
+        }
+       }
+      }
+     }
+    }
+   }
   }
  }
 }
+$grp GenericEntity : "{061EFBBB385DAF01}Prefabs/Props/VehicleParts/Tires/Tire_UAZ469_pile.et" {
+ {
+  coords 3294.114 684.594 2567.432
+  angles 0 30.795 0
+  {
+   GenericEntity {
+    ID "5216C470CA8B3802"
+    coords -0.042 0 -0.035
+    angles -0.192 3.562 -0.481
+   }
+   GenericEntity {
+    ID "5216C470CA8B3808"
+    coords -0.011 0 0.011
+    angles -0.088 2.647 -0.015
+   }
+   GenericEntity {
+    ID "5216C470CA8B3817"
+    coords -0.024 0 0.016
+    angles -0.114 3.123 0.108
+   }
+   GenericEntity {
+    ID "5216C470CA8B3836"
+    coords -0.01 0 0.02
+    angles 0.001 2.689 0.074
+   }
+   GenericEntity {
+    ID "5216C470CA8B38E6"
+    coords -0.016 0 -0.009
+    angles -0.082 3.044 0.156
+   }
+  }
+ }
+ {
+  coords 3294.058 684.779 2567.445
+  angles 0 105.941 0
+  {
+   GenericEntity {
+    ID "5216C470CA8B3802"
+    coords -0.017 0.188 0.015
+    angles -0.192 3.562 -0.481
+   }
+   GenericEntity {
+    ID "5216C470CA8B3808"
+    coords -0.011 0 0.011
+    angles -0.088 2.647 -0.015
+   }
+   GenericEntity {
+    ID "5216C470CA8B3817"
+    coords -0.025 0 0.016
+    angles -0.114 3.123 0.108
+   }
+   GenericEntity {
+    ID "5216C470CA8B3836"
+    coords -0.01 0 0.02
+    angles 0.001 2.689 0.074
+   }
+   GenericEntity {
+    ID "5216C470CA8B38E6"
+    coords -0.016 0 -0.009
+    angles -0.082 3.044 0.156
+   }
+  }
+ }
+}
+GenericEntity : "{0B0479E79F7D60D5}Prefabs/Props/Industrial/Pallets/MarsBox_01_blue.et" {
+ coords 3289.84 684.594 2525.092
+ angles 0 -94.768 0
+}
+DecalEntity : "{15749F6DEE797FC5}Prefabs/Decals/Fluids/Decal_PetrolStain_01_V4.et" {
+ coords 3295.762 0 2570.455
+ angles -90 180 180
+ scale 3
+}
+GenericEntity : "{36E65E74067C13F1}Prefabs/Props/Industrial/Pallets/MarsBoxContainer_01_dst.et" {
+ coords 3298.102 684.594 2570.133
+ angles 0 44.901 0
+}
+SCR_DestructibleBuildingEntity : "{3AE5243288F71FA6}Prefabs/Structures/Military/Houses/ClubMilitary_01/ClubMilitary_E_01.et" {
+ coords 3316.752 0.464 2604.908
+ angles 0 133.056 0
+}
+SCR_DestructibleBuildingEntity : "{3D72037A4F2BD6FB}Prefabs/Structures/Houses/Military/Barracks/Barracks_S.et" {
+ coords 5007.468 0 4336.014
+ angles 0 -110.168 0
+}
+StaticModelEntity : "{410BC3D746AB53AE}Prefabs/Structures/Military/Fortifications/BlastCover_E_01/BlastCover_E_01_13x18.et" {
+ coords 2549.49 1061.415 3126.998
+ angles 0 -12.263 0
+ scale 0.5
+}
+$grp SCR_DestructibleBuildingEntity : "{51F233A0BA73532A}Prefabs/Structures/Industrial/Houses/Office_E_01/Office_E_01.et" {
+ {
+  coords 4549.191 0.153 4770.748
+  angles 0 53.319 0
+  {
+   GenericEntity {
+    ID "56E4EDAF81F3384B"
+    coords 0 -0.011 0
+   }
+  }
+ }
+ {
+  coords 3303.813 0.195 2584.37
+  angles 0 133.056 0
+ }
+}
+SCR_DestructibleBuildingEntity : "{52D3F2118C1B68E0}Prefabs/Structures/Military/Houses/GuardTower_USSR_01/GuardTower_USSR_01_green.et" {
+ coords 3319.858 0.021 2621.954
+ angles 0 176.329 0
+}
+GenericEntity : "{530705FBB61026D2}Prefabs/Props/Garbage/Cardboard/Cardboard_Pile_03.et" {
+ coords 3293.03 684.594 2566.679
+ angles 0 -9.075 0
+ scale 0.974
+}
 SCR_DestructibleBuildingEntity : "{5378B50CC2AC5F2A}Prefabs/Structures/Cultural/Chapels/Chapel_01/Chapel_01_white.et" {
  coords 2443.709 1.657 3967.38
- angleY 59.879
+ angles 0 59.879 0
+}
+SCR_DestructibleBuildingEntity : "{56073EA03FCF2043}Prefabs/Structures/Military/Houses/Barracks_01/Barracks_01_military_white.et" {
+ coords 3301.301 0.107 2542.478
+ angles 0 43.056 0
+}
+StaticModelEntity : "{57B53276177F57F6}Prefabs/Structures/BuildingParts/Doors/Door_MetalGate_05/DoorSet_MetalGate_05.et" {
+ coords 3271.937 684.537 2513.533
+ angles 0 -85.767 0
+}
+$grp GenericEntity : "{6FD54E69CFDD6B07}Prefabs/Props/Industrial/BarrelFuel_01_closed_old.et" {
+ {
+  coords 3287.565 684.594 2523.798
+  angles 0 -109.15 0
+ }
+ {
+  coords 3288.325 684.594 2523.838
+  angles 0 30.985 0
+ }
+ {
+  coords 3288.994 684.594 2523.497
+  angles 0 -119.324 0
+ }
+ {
+  coords 3287.669 684.594 2524.741
+  angles 0 -141.539 0
+ }
+}
+$grp GenericEntity : "{72E42BEAFED9B5A7}Prefabs/Props/Garbage/Bins/GarbageContainer_01.et" {
+ {
+  coords 3315.316 684.594 2557.396
+  angles 0 43.446 0
+  {
+   GenericEntity {
+    ID "5C64CC0693F240E3"
+    coords -0.018 0.82 0.1
+   }
+  }
+ }
+ {
+  coords 3313.763 684.594 2558.825
+  angles 0 43.446 0
+  {
+   GenericEntity {
+    ID "5C64CC0693F240E3"
+    coords -0.018 0.82 0.1
+   }
+  }
+ }
 }
 SCR_DestructibleBuildingEntity : "{7F0E9789EB7F1BCF}Prefabs/Structures/Military/Bunkers/AmmoDump_E_01/AmmoDump_E_01_cover.et" {
  coords 2439.312 1092.604 3255.195
- angleY 127.986
+ angles 0 127.986 0
  scale 1.5
 }
-SCR_DestructibleBuildingEntity : "{80A5B37A1472B084}Prefabs/Structures/Industrial/Garages/Garage_E_02/Garage_E_02.et" {
- coords 4571.69 -0.058 4793.759
- angleY -127.717
+$grp SCR_DestructibleBuildingEntity : "{80A5B37A1472B084}Prefabs/Structures/Industrial/Garages/Garage_E_02/Garage_E_02.et" {
+ {
+  coords 4571.69 -0.058 4793.759
+  angles 0 -127.717 0
+ }
+ {
+  coords 3275.792 0.689 2566.312
+  angles 0 133.056 0
+  {
+   GenericEntity {
+    ID "571B0D9C6823819A"
+    {
+     GenericEntity {
+      ID "571B0D9C27FE0019"
+      coords -21.927 -0.22 39.404
+      angles 0 92 0
+      {
+       GenericEntity {
+        ID "571B0D9C27FED354"
+        coords 0.037 0.93 0.145
+        angles 0 179.351 0
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}
+$grp StaticModelEntity : "{80DF3BD810D032AF}Prefabs/Structures/Industrial/Towers/LightTower_01/LightTower_01.et" {
+ {
+  coords 3317.797 684.594 2588.227
+  angles 0 313.056 0
+ }
+ {
+  coords 3291.391 684.594 2524.245
+  angles 0 43.056 0
+ }
+}
+GenericEntity : "{84386FF27DD1236D}Prefabs/Props/Military/CargoContainers/CargoContainer_01_20ft_military_base.et" {
+ coords 3295.124 684.594 2562.463
+ angles 0 41.767 0
+}
+GenericEntity : "{8751F77B1038FC72}Prefabs/Props/Industrial/Repair/VehicleGarbage_01_pile_large.et" {
+ coords 3291.913 684.594 2562.381
+ angles 0 44.421 0
 }
 SCR_DestructibleBuildingEntity : "{8A8A7A558772D718}Prefabs/Structures/Military/Bunkers/AirfieldBunker_E_01/AirfieldBunker_E_01_small.et" {
  coords 2455.532 1091.881 3256.343
- angleY -52.694
+ angles 0 -52.694 0
 }
-GenericEntity Military2 : "{BC0FB2492AD81F0D}Prefabs/World/Locations/Arland/Urban/Arland_Military_01.et" {
- coords 2015.838 1004.581 4567.442
+$grp StaticModelEntity : "{A46D45922F8CAD6C}Prefabs/Props/Military/Fortification/CzechHedgehog_01_painted.et" {
+ {
+  coords 3285.073 0 2534.029
+  angles 0 83.906 0
+ }
+ {
+  coords 3284.349 0 2532.276
+  angles 0 149.63 0
+ }
+ {
+  coords 3286.345 0 2532.124
+  angles 0 39.263 0
+ }
+ {
+  coords 3284.195 0 2530.616
+  angles 0 119.899 0
+ }
 }
-SCR_DestructibleBuildingEntity : "{BE248D0B31D3B097}Prefabs/Structures/Military/Bunkers/AmmoDump_E_02/AmmoDump_E_02.et" {
- coords 2413.773 1094.511 3239.237
- angleY -40.178
+SCR_DestructibleBuildingEntity : "{A76A76EBBD55CAAC}Prefabs/Structures/Military/Houses/GuardHouse_06/Guardhouse_USSR_06.et" {
+ coords 3268.34 0.029 2525.345
+ angles 0 -174.344 0
+}
+$grp GenericEntity : "{BC0FB2492AD81F0D}Prefabs/World/Locations/Arland/Urban/Arland_Military_01.et" {
+ Military2 {
+  coords 2015.838 1004.581 4567.442
+ }
+ Military3 {
+  coords 3313.383 684.594 2556.155
+ }
+}
+$grp SCR_DestructibleBuildingEntity : "{BE248D0B31D3B097}Prefabs/Structures/Military/Bunkers/AmmoDump_E_02/AmmoDump_E_02.et" {
+ {
+  coords 2413.773 1094.511 3239.237
+  angles 0 -40.178 0
+ }
+ {
+  coords 3327.252 684.594 2543.306
+  angles 0 -45.89 0
+ }
+ {
+  coords 3312.969 684.594 2528.573
+  angles 0 -45.89 0
+ }
+}
+$grp GenericEntity : "{BE7B5BAFE1A16A50}Prefabs/Props/Military/Fortification/BarbedTape_Coil.et" {
+ {
+  coords 3288.621 0 2524.64
+  angles 0 -19.768 0
+ }
+ {
+  coords 3289.73 0 2524.143
+  angles 0 -4.768 0
+ }
+}
+$grp StaticModelEntity : "{C16C62041E2AAAB2}Prefabs/Structures/Military/Fortifications/Dragontooth_01/Dragontooth_01_V1.et" {
+ {
+  coords 3294.215 0 2565.08
+  angles 0 -130.52 0
+ }
+ {
+  coords 3295.197 0 2565.983
+  angles 0 75.236 0
+ }
+ {
+  coords 3288.861 0 2522.376
+  angles 0 -177.2 0
+ }
 }
 $grp SCR_DestructibleBuildingEntity : "{C526728F8920399A}Prefabs/Structures/Military/Bunkers/AircraftShelter_E_01/AircraftShelter_E_01_camo_v2.et" {
  {
   coords 1315.168 -0.049 748.261
-  angleY -54.977
+  angles 0 -54.977 0
  }
  {
   coords 1265.553 0.103 704.591
-  angleY -34.484
+  angles 0 -34.484 0
  }
  {
   coords 1211.081 0.071 667.231
-  angleY -34.484
+  angles 0 -34.484 0
  }
  {
   coords 1143.546 0.102 626.044
-  angleY -34.484
+  angles 0 -34.484 0
+ }
+}
+GenericEntity : "{C7BE6D1395342D32}Prefabs/Props/Agriculture/WaterTank_01_v1.et" {
+ coords 3308.205 684.594 2557.226
+ angles 0 -49.84 0
+}
+$grp GenericEntity : "{DB4F61D5F37432F7}Prefabs/Props/Military/Camps/PalletFuel_01.et" {
+ {
+  coords 3299.525 684.594 2568.344
+  angles 0 41.068 0
+  {
+   GenericEntity : "{DB4F61D5F37432F7}Prefabs/Props/Military/Camps/PalletFuel_01.et" {
+    coords 0.306 1.216 -0.079
+    angles 0 180 0
+   }
+  }
+ }
+ {
+  coords 3300.445 684.594 2567.439
+  angles 0 -138.932 0
  }
 }
 $grp SCR_DestructibleBuildingEntity : "{E6F7004E73A66F52}Prefabs/Structures/Houses/Military/Barracks/Barrack_Line.et" {
  {
   coords 5015.273 0 4312.046
-  angleY -109
+  angles 0 -109 0
  }
  {
   coords 4621.965 -0.001 4760.289
-  angleY -173.785
+  angles 0 -173.785 0
  }
 }
 $grp SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Military/Bunkers/Bunker_01/Bunker_01_3fp.et" {
  {
   coords 2700.605 0.105 3844.481
-  angleY 26.361
+  angles 0 26.361 0
   {
    SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
     coords 4.243 1.76 -2.222
-    angleY 41.06
+    angles 0 41.06 0
     {
      SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
       coords 7.045 0 0
@@ -265,100 +846,107 @@ $grp SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Mili
  }
  {
   coords 2391.352 0.386 3289.639
-  angleY 96.229
+  angles 0 96.229 0
   {
    SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
     coords 4.26 0.907 -2.368
-    angleY -134.317
+    angles 0 -134.317 0
     {
      $grp SCR_DestructibleEntity : "{A5C7908C71CFD97C}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_2m.et" {
       {
        coords -5.627 0 5.271
-       angleY 90
+       angles 0 90 0
       }
       {
        coords 6.004 0 5.016
-       angleY 90
+       angles 0 90 0
       }
      }
     }
    }
    SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Military/Bunkers/Bunker_01/Bunker_01_3fp.et" {
     coords 6.296 0 -6.629
-    angleY 95
+    angles 0 95 0
    }
   }
  }
  {
   coords 2328.425 0.891 3398.613
-  angleY -5.398
+  angles 0 -5.398 0
   {
    SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
     coords 4.26 0.907 -2.368
-    angleY -134.317
+    angles 0 -134.317 0
     {
      $grp SCR_DestructibleEntity : "{A5C7908C71CFD97C}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_2m.et" {
       {
        coords -5.627 0 5.271
-       angleY 90
+       angles 0 90 0
       }
       {
        coords 6.004 0 5.016
-       angleY 90
+       angles 0 90 0
       }
      }
     }
    }
    SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Military/Bunkers/Bunker_01/Bunker_01_3fp.et" {
     coords 6.296 0 -6.629
-    angleY 95
+    angles 0 95 0
    }
   }
  }
 }
+GenericEntity : "{F4BB6B6A0486F797}Prefabs/Props/Industrial/BarrelMetal_01_military.et" {
+ coords 3291.669 684.594 2563.955
+}
 $grp StaticModelEntity : "{F8E70CBC00C9E30E}Prefabs/Structures/Military/Fortifications/BlastCover_E_01/BlastCover_E_01_8x5.et" {
  {
   coords 2607.546 1100.641 3604.669
-  angleY 158.681
+  angles 0 158.681 0
   scale 0.5
  }
  {
   coords 2644.558 1083.527 3895.411
-  angleY 55.863
+  angles 0 55.863 0
   scale 0.5
  }
  {
   coords 2536.553 1103.86 3299.075
-  angleY -80.63
+  angles 0 -80.63 0
  }
  {
   coords 2294.568 1145.918 3449.904
-  angleY -150.045
+  angles 0 -150.045 0
   scale 0.5
  }
  {
   coords 2316.152 1146.181 3360.528
-  angleY -7.966
+  angles 0 -7.966 0
   scale 0.5
  }
  {
   coords 2606.625 1100.67 3597.722
-  angleY 36.601
+  angles 0 36.601 0
   scale 0.5
  }
  {
   coords 2432.933 1077.894 3825.309
-  angleY 90.666
+  angles 0 90.666 0
   scale 0.5
  }
  {
   coords 2437.905 1077.874 3822.209
-  angleY -28.302
+  angles 0 -28.302 0
   scale 0.5
  }
  {
   coords 2438.198 1077.922 3828.086
-  angleY -147.025
+  angles 0 -147.025 0
   scale 0.5
  }
+}
+SCR_DestructibleBuildingEntity : "{FF1362C170CD4625}Prefabs/Structures/Military/Houses/Cafeteria_E_01/Cafeteria_E_01_white.et" {
+ coords 3333.292 -0.289 2575.485
+ angles 0 133.056 0
 }
