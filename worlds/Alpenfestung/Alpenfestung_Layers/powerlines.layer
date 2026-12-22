@@ -216,7 +216,7 @@ $grp PolylineShapeEntity {
     }
    }
    ShapePoint "{605607390135F8F6}" {
-    Position 247.536 -317.319 -1906.078
+    Position 241.082 -317.319 -1904.449
     Data {
      SCR_PowerlineGeneratorPointData "{000000005378F1F7}" {
       m_bGeneratePerPoint 1
@@ -347,1879 +347,1718 @@ $grp PolylineShapeEntity {
   }
   LineColor 0 0.497 0.831 0
   {
-   SCR_PowerlineGeneratorEntity : "{C28064571B2BCC59}PrefabLibrary/Generators/Powerlines/PG_PowerLine_EHV_01.et" {
-    coords 0 0 0
-    Flags 1048579
+   SCR_PowerlineGeneratorEntity : "{C28064571B2BCC59}PrefabLibrary/DefaultLibrary/Generators/Powerlines/PG_PowerLine_EHV_01.et" {
+    Flags 0x100003 0
+    m_iSeed 27584
     {
-     $grp PowerlineEntity {
-      {
-       _layer 6
-       coords -1118.979 -263.076 2530.62
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747446EFD7}" {
-         StartPoint 0 0 0
-         EndPoint -116.278 -80.996 124.566
-        }
-        Cable "{60561B747446D164}" {
-         StartPoint -0.616 -3.548 -0.603
-         EndPoint -118.832 -80.996 122.261
-        }
-        Cable "{60561B747446354C}" {
-         StartPoint 0.02 -7.077 -0.194
-         EndPoint -121.503 -80.996 119.849
-        }
-        Cable "{60561B7474461393}" {
-         StartPoint 3.953 -0.069 3.19
-         EndPoint -111.855 -80.996 128.561
-        }
-        Cable "{60561B7474467602}" {
-         StartPoint 4.597 -3.639 3.604
-         EndPoint -109.183 -80.996 130.974
-        }
-        Cable "{60561B7474465ADA}" {
-         StartPoint 3.988 -7.147 3.009
-         EndPoint -106.622 -80.996 133.286
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -913.768 -226.545 2276.276
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747447B013}" {
-         StartPoint 0 0 0
-         EndPoint -205.212 -36.531 254.344
-        }
-        Cable "{60561B7474479AC1}" {
-         StartPoint -0.688 -3.553 -0.478
-         EndPoint -205.828 -40.069 253.742
-        }
-        Cable "{60561B74744784E0}" {
-         StartPoint -0.162 -7.077 0.101
-         EndPoint -205.192 -43.608 254.15
-        }
-        Cable "{60561B747447EC76}" {
-         StartPoint 3.829 -0.033 3.338
-         EndPoint -201.259 -36.6 257.534
-        }
-        Cable "{60561B747447D47C}" {
-         StartPoint 4.362 -3.597 3.924
-         EndPoint -200.615 -40.16 257.949
-        }
-        Cable "{60561B747447C15F}" {
-         StartPoint 3.682 -7.111 3.452
-         EndPoint -201.223 -43.678 257.353
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -837.467 -191.837 2189.108
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B7474471C9E}" {
-         StartPoint 0 0 0
-         EndPoint -76.301 -34.708 87.168
-        }
-        Cable "{60561B74744709DF}" {
-         StartPoint -0.632 -3.543 -0.615
-         EndPoint -76.989 -38.252 86.69
-        }
-        Cable "{60561B7474477578}" {
-         StartPoint -0.049 -7.078 -0.171
-         EndPoint -76.463 -41.786 87.269
-        }
-        Cable "{60561B7474475B32}" {
-         StartPoint 3.831 -0.1 3.334
-         EndPoint -72.471 -34.741 90.506
-        }
-        Cable "{60561B747447440F}" {
-         StartPoint 4.422 -3.675 3.783
-         EndPoint -71.938 -38.295 91.092
-        }
-        Cable "{60561B747444B170}" {
-         StartPoint 3.797 -7.178 3.176
-         EndPoint -72.618 -41.819 90.62
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -672.361 -171.929 1998.443
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B7474448F0B}" {
-         StartPoint 0 0 0
-         EndPoint -165.107 -19.907 190.665
-        }
-        Cable "{60561B747444FB37}" {
-         StartPoint -0.522 -3.57 -0.556
-         EndPoint -165.738 -23.44 190.051
-        }
-        Cable "{60561B747444E5A5}" {
-         StartPoint 0.18 -7.077 -0.069
-         EndPoint -165.156 -26.985 190.494
-        }
-        Cable "{60561B747444CECE}" {
-         StartPoint 3.868 0.073 3.292
-         EndPoint -161.275 -20.008 193.999
-        }
-        Cable "{60561B7474443919}" {
-         StartPoint 4.579 -3.474 3.785
-         EndPoint -160.685 -23.572 194.448
-        }
-        Cable "{60561B7474442235}" {
-         StartPoint 4.064 -7.004 3.236
-         EndPoint -161.309 -27.086 193.841
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -595.347 -155.657 1909.059
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74744400D8}" {
-         StartPoint 0 0 0
-         EndPoint -77.014 -16.273 89.384
-        }
-        Cable "{60561B7474446F53}" {
-         StartPoint -0.789 -3.563 -0.113
-         EndPoint -77.536 -19.833 88.828
-        }
-        Cable "{60561B747444587B}" {
-         StartPoint 0.023 -7.08 -0.057
-         EndPoint -76.834 -23.35 89.315
-        }
-        Cable "{60561B7474444299}" {
-         StartPoint 5.052 0.019 0.534
-         EndPoint -73.145 -16.199 92.676
-        }
-        Cable "{60561B747445AFB4}" {
-         StartPoint 5.874 -3.537 0.59
-         EndPoint -72.434 -19.736 93.169
-        }
-        Cable "{60561B747445975D}" {
-         StartPoint 5.095 -7.06 0.479
-         EndPoint -72.95 -23.277 92.62
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -553.124 -146.135 1513.12
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747445F0DD}" {
-         StartPoint 0 0 0
-         EndPoint -42.223 -9.521 395.939
-        }
-        Cable "{60561B747445DD85}" {
-         StartPoint -0.648 -3.551 -0.55
-         EndPoint -43.012 -13.074 395.826
-        }
-        Cable "{60561B747445C951}" {
-         StartPoint 0.008 -7.078 -0.156
-         EndPoint -42.2 -16.601 395.882
-        }
-        Cable "{60561B7474453200}" {
-         StartPoint 4.117 -0.054 2.976
-         EndPoint -37.171 -9.502 396.473
-        }
-        Cable "{60561B7474451FD8}" {
-         StartPoint 4.782 -3.621 3.375
-         EndPoint -36.349 -13.049 396.53
-        }
-        Cable "{60561B74744509D0}" {
-         StartPoint 4.141 -7.132 2.832
-         EndPoint -37.128 -16.582 396.418
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -459.197 -91.12 1382.099
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B7474456054}" {
-         StartPoint 0 0 0
-         EndPoint -93.927 -55.015 131.021
-        }
-        Cable "{60561B7474454AE9}" {
-         StartPoint -0.588 -3.577 -0.434
-         EndPoint -94.575 -58.556 130.471
-        }
-        Cable "{60561B747442B76E}" {
-         StartPoint 0.138 -7.078 0.059
-         EndPoint -93.919 -62.094 130.865
-        }
-        Cable "{60561B747442A01E}" {
-         StartPoint 4.151 0.113 2.926
-         EndPoint -89.81 -55.069 133.997
-        }
-        Cable "{60561B7474428A12}" {
-         StartPoint 4.887 -3.428 3.425
-         EndPoint -89.145 -58.627 134.396
-        }
-        Cable "{60561B747442F489}" {
-         StartPoint 4.306 -6.965 2.997
-         EndPoint -89.785 -62.147 133.853
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -395.287 -63.472 1291.754
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747442D322}" {
-         StartPoint 0 0 0
-         EndPoint -63.91 -27.648 90.345
-        }
-        Cable "{60561B7474423D2F}" {
-         StartPoint -0.603 -3.57 -0.474
-         EndPoint -64.499 -31.215 89.911
-        }
-        Cable "{60561B7474422698}" {
-         StartPoint 0.094 -7.079 0.001
-         EndPoint -63.772 -34.726 90.404
-        }
-        Cable "{60561B747442121B}" {
-         StartPoint 4.104 0.062 2.993
-         EndPoint -59.759 -27.535 93.271
-        }
-        Cable "{60561B7474427F88}" {
-         StartPoint 4.811 -3.487 3.473
-         EndPoint -59.024 -31.066 93.77
-        }
-        Cable "{60561B747442683C}" {
-         StartPoint 4.215 -7.017 3.005
-         EndPoint -59.604 -34.613 93.341
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -202.552 -55.872 1029.104
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74744246C2}" {
-         StartPoint 0 0 0
-         EndPoint -192.734 -7.6 262.65
-        }
-        Cable "{60561B747443B350}" {
-         StartPoint -0.847 -3.551 -0.047
-         EndPoint -193.337 -11.16 262.176
-        }
-        Cable "{60561B7474439D2D}" {
-         StartPoint -0.085 -7.079 -0.09
-         EndPoint -192.64 -14.68 262.651
-        }
-        Cable "{60561B74744386AA}" {
-         StartPoint 5.08 -0.054 0.012
-         EndPoint -188.63 -7.538 265.643
-        }
-        Cable "{60561B747443F2FB}" {
-         StartPoint 5.852 -3.622 -0.031
-         EndPoint -187.924 -11.078 266.123
-        }
-        Cable "{60561B747443DF93}" {
-         StartPoint 5.015 -7.133 -0.078
-         EndPoint -188.519 -14.617 265.655
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -201.685 -74.611 751.437
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B7474433C76}" {
-         StartPoint 0 0 0
-         EndPoint -0.867 18.739 277.667
-        }
-        Cable "{60561B74744326F5}" {
-         StartPoint -0.782 -3.547 0.372
-         EndPoint -1.715 15.188 277.619
-        }
-        Cable "{60561B74744310E6}" {
-         StartPoint -0.071 -7.078 0.141
-         EndPoint -0.952 11.66 277.576
-        }
-        Cable "{60561B74744379FE}" {
-         StartPoint 4.711 -0.078 -1.899
-         EndPoint 4.212 18.686 277.679
-        }
-        Cable "{60561B74744362AA}" {
-         StartPoint 5.431 -3.649 -2.133
-         EndPoint 4.985 15.117 277.635
-        }
-        Cable "{60561B7474434ECC}" {
-         StartPoint 4.659 -7.156 -1.766
-         EndPoint 4.148 11.606 277.588
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -306.283 -31.642 490.99
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747440AB31}" {
-         StartPoint 0 0 0
-         EndPoint 104.598 -42.969 260.447
-        }
-        Cable "{60561B7474409584}" {
-         StartPoint -0.731 -3.546 -0.469
-         EndPoint 103.816 -46.505 260.819
-        }
-        Cable "{60561B747440FE05}" {
-         StartPoint -0.03 -7.077 -0.203
-         EndPoint 104.527 -50.047 260.588
-        }
-        Cable "{60561B747440E846}" {
-         StartPoint 4.52 -0.078 2.317
-         EndPoint 109.309 -43.046 258.548
-        }
-        Cable "{60561B747440D071}" {
-         StartPoint 5.23 -3.649 2.587
-         EndPoint 110.03 -46.608 258.314
-        }
-        Cable "{60561B7474403A95}" {
-         StartPoint 4.508 -7.156 2.124
-         EndPoint 109.257 -50.125 258.682
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -169.93 -22.504 223.748
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B7474401815}" {
-         StartPoint 0 0 0
-         EndPoint -136.353 -9.138 267.242
-        }
-        Cable "{60561B74744005A3}" {
-         StartPoint -0.568 -3.575 -0.473
-         EndPoint -137.084 -12.675 266.773
-        }
-        Cable "{60561B7474407139}" {
-         StartPoint 0.149 -7.078 0.023
-         EndPoint -136.383 -16.216 267.039
-        }
-        Cable "{60561B7474405A0C}" {
-         StartPoint 4.055 0.102 3.058
-         EndPoint -131.833 -9.217 269.56
-        }
-        Cable "{60561B7474404313}" {
-         StartPoint 4.781 -3.44 3.561
-         EndPoint -131.123 -12.788 269.829
-        }
-        Cable "{60561B747441ACE7}" {
-         StartPoint 4.22 -6.976 3.093
-         EndPoint -131.845 -16.294 269.366
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 1.04 20.909 -1.829
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B7474418AE4}" {
-         StartPoint 0 0 0
-         EndPoint -170.969 -43.412 225.577
-        }
-        Cable "{60561B747441F63F}" {
-         StartPoint -0.688 -3.546 -0.532
-         EndPoint -171.537 -46.978 225.104
-        }
-        Cable "{60561B747441E3D6}" {
-         StartPoint -0.078 -7.079 -0.11
-         EndPoint -170.821 -50.491 225.601
-        }
-        Cable "{60561B747441CF43}" {
-         StartPoint 4.092 -0.085 3.009
-         EndPoint -166.914 -43.31 228.635
-        }
-        Cable "{60561B7474413815}" {
-         StartPoint 4.71 -3.658 3.437
-         EndPoint -166.189 -46.843 229.138
-        }
-        Cable "{60561B747441223C}" {
-         StartPoint 4.031 -7.164 2.911
-         EndPoint -166.75 -50.388 228.67
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 110.187 120.195 -151.206
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74744101FC}" {
-         StartPoint 0 0 0
-         EndPoint -109.147 -99.286 149.377
-        }
-        Cable "{60561B7474416A85}" {
-         StartPoint -0.688 -3.577 -0.254
-         EndPoint -109.834 -102.822 148.845
-        }
-        Cable "{60561B74744156BF}" {
-         StartPoint 0.154 -7.078 -0.01
-         EndPoint -109.225 -106.365 149.267
-        }
-        Cable "{60561B74744143EF}" {
-         StartPoint 4.83 0.11 1.57
-         EndPoint -105.055 -99.371 152.386
-        }
-        Cable "{60561B74747EAC12}" {
-         StartPoint 5.682 -3.432 1.817
-         EndPoint -104.437 -102.934 152.813
-        }
-        Cable "{60561B74747E97A9}" {
-         StartPoint 5.003 -6.968 1.567
-         EndPoint -105.116 -106.45 152.288
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 141.065 123.001 -244.696
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747EF156}" {
-         StartPoint 0 0 0
-         EndPoint -30.879 -2.806 93.49
-        }
-        Cable "{60561B74747EDA47}" {
-         StartPoint -0.794 -3.558 -0.2
-         EndPoint -31.567 -6.373 93.236
-        }
-        Cable "{60561B74747EC232}" {
-         StartPoint -0.073 -7.078 0.147
-         EndPoint -30.725 -9.885 93.48
-        }
-        Cable "{60561B74747E2C1F}" {
-         StartPoint 4.777 -0.006 1.727
-         EndPoint -26.049 -2.696 95.06
-        }
-        Cable "{60561B74747E1723}" {
-         StartPoint 5.507 -3.567 2.078
-         EndPoint -25.197 -6.228 95.307
-        }
-        Cable "{60561B74747E7E92}" {
-         StartPoint 4.723 -7.085 1.881
-         EndPoint -25.876 -9.774 95.057
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 189.823 96.887 -380.824
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747E5B41}" {
-         StartPoint 0 0 0
-         EndPoint -48.758 26.114 136.128
-        }
-        Cable "{60561B74747E42FC}" {
-         StartPoint -0.732 -3.574 -0.128
-         EndPoint -49.552 22.556 135.928
-        }
-        Cable "{60561B74747FAF3D}" {
-         StartPoint 0.097 -7.078 0.133
-         EndPoint -48.832 19.036 136.275
-        }
-        Cable "{60561B74747F986A}" {
-         StartPoint 4.928 0.098 1.23
-         EndPoint -43.981 26.107 137.855
-        }
-        Cable "{60561B74747F8225}" {
-         StartPoint 5.767 -3.446 1.494
-         EndPoint -43.251 22.547 138.206
-        }
-        Cable "{60561B74747FEF5D}" {
-         StartPoint 5.044 -6.98 1.367
-         EndPoint -44.035 19.029 138.009
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 218.449 103.038 -493.039
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747FCA84}" {
-         StartPoint 0 0 0
-         EndPoint -28.626 -6.151 112.215
-        }
-        Cable "{60561B74747F35EB}" {
-         StartPoint -0.83 -3.552 -0.148
-         EndPoint -29.358 -9.715 112.087
-        }
-        Cable "{60561B74747F1A05}" {
-         StartPoint -0.089 -7.079 0.055
-         EndPoint -28.529 -13.229 112.348
-        }
-        Cable "{60561B74747F060E}" {
-         StartPoint 4.956 -0.047 1.113
-         EndPoint -23.698 -6.053 113.445
-        }
-        Cable "{60561B74747F7257}" {
-         StartPoint 5.707 -3.614 1.319
-         EndPoint -22.859 -9.587 113.709
-        }
-        Cable "{60561B74747F5FB1}" {
-         StartPoint 4.886 -7.126 1.172
-         EndPoint -23.582 -13.131 113.583
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 246.734 94.93 -619.785
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747CBD0A}" {
-         StartPoint 0 0 0
-         EndPoint -28.284 8.108 126.746
-        }
-        Cable "{60561B74747CA6CD}" {
-         StartPoint -0.812 -3.559 0.033
-         EndPoint -29.115 4.556 126.598
-        }
-        Cable "{60561B74747C90CC}" {
-         StartPoint -0.015 -7.08 0.066
-         EndPoint -28.374 1.029 126.801
-        }
-        Cable "{60561B74747CFC63}" {
-         StartPoint 5.08 -0.004 -0.001
-         EndPoint -23.328 8.062 127.859
-        }
-        Cable "{60561B74747CE9D4}" {
-         StartPoint 5.887 -3.564 0.032
-         EndPoint -22.578 4.495 128.065
-        }
-        Cable "{60561B74747CD507}" {
-         StartPoint 5.085 -7.083 0.065
-         EndPoint -23.398 0.982 127.918
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 246.286 95.673 -904.444
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747C308F}" {
-         StartPoint 0 0 0
-         EndPoint 0.448 -0.743 284.659
-        }
-        Cable "{60561B74747C1C1A}" {
-         StartPoint -0.738 -3.573 -0.131
-         EndPoint -0.365 -4.303 284.692
-        }
-        Cable "{60561B74747C09F3}" {
-         StartPoint 0.13 -7.077 -0.162
-         EndPoint 0.433 -7.823 284.725
-        }
-        Cable "{60561B74747C709C}" {
-         StartPoint 5.07 0.093 0.31
-         EndPoint 5.528 -0.747 284.658
-        }
-        Cable "{60561B74747C5DEC}" {
-         StartPoint 5.948 -3.451 0.278
-         EndPoint 6.335 -4.298 284.691
-        }
-        Cable "{60561B74747C46BF}" {
-         StartPoint 5.219 -6.984 0.149
-         EndPoint 5.533 -7.827 284.724
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 254.472 56.659 -1041.852
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747DA485}" {
-         StartPoint 0 0 0
-         EndPoint -8.186 39.014 137.408
-        }
-        Cable "{60561B74747D905A}" {
-         StartPoint -0.721 -3.579 0.011
-         EndPoint -8.924 35.441 137.278
-        }
-        Cable "{60561B74747DFD41}" {
-         StartPoint 0.162 -7.077 0.135
-         EndPoint -8.056 31.937 137.246
-        }
-        Cable "{60561B74747DE604}" {
-         StartPoint 5.066 0.13 0.356
-         EndPoint -3.116 39.107 137.718
-        }
-        Cable "{60561B74747DD0CF}" {
-         StartPoint 5.96 -3.408 0.481
-         EndPoint -2.238 35.563 137.686
-        }
-        Cable "{60561B74747D3DF7}" {
-         StartPoint 5.248 -6.947 0.492
-         EndPoint -2.967 32.03 137.557
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 268.125 -8.334 -1221.816
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747D1B4D}" {
-         StartPoint 0 0 0
-         EndPoint -13.654 64.993 179.964
-        }
-        Cable "{60561B74747D04D1}" {
-         StartPoint -0.882 -3.542 -0.055
-         EndPoint -14.375 61.414 179.975
-        }
-        Cable "{60561B74747D712F}" {
-         StartPoint -0.158 -7.078 0.009
-         EndPoint -13.492 57.916 180.099
-        }
-        Cable "{60561B74747D5A32}" {
-         StartPoint 5.065 -0.105 0.376
-         EndPoint -8.588 65.122 180.32
-        }
-        Cable "{60561B74747D44C6}" {
-         StartPoint 5.798 -3.682 0.44
-         EndPoint -7.694 61.585 180.445
-        }
-        Cable "{60561B74747AAF02}" {
-         StartPoint 4.927 -7.184 0.386
-         EndPoint -8.406 58.046 180.456
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 275.618 -49.761 -1331.566
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747A8D99}" {
-         StartPoint 0 0 0
-         EndPoint -7.492 41.427 109.75
-        }
-        Cable "{60561B74747AF997}" {
-         StartPoint -0.768 -3.569 -0.039
-         EndPoint -8.375 37.885 109.694
-        }
-        Cable "{60561B74747AE501}" {
-         StartPoint 0.061 -7.079 0.121
-         EndPoint -7.65 34.349 109.758
-        }
-        Cable "{60561B74747ACFF5}" {
-         StartPoint 5.041 0.061 0.625
-         EndPoint -2.427 41.322 110.125
-        }
-        Cable "{60561B74747A38EF}" {
-         StartPoint 5.88 -3.488 0.786
-         EndPoint -1.694 37.746 110.19
-        }
-        Cable "{60561B74747A25BF}" {
-         StartPoint 5.122 -7.017 0.748
-         EndPoint -2.566 34.243 110.135
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 298.564 -143.256 -1512.531
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747A01E9}" {
-         StartPoint 0 0 0
-         EndPoint -22.946 93.495 180.965
-        }
-        Cable "{60561B74747A6A87}" {
-         StartPoint -0.85 -3.55 -0.038
-         EndPoint -23.714 89.926 180.927
-        }
-        Cable "{60561B74747A5665}" {
-         StartPoint -0.104 -7.078 0.134
-         EndPoint -22.885 86.416 181.086
-        }
-        Cable "{60561B74747A43BB}" {
-         StartPoint 5.036 -0.054 0.662
-         EndPoint -17.905 93.556 181.59
-        }
-        Cable "{60561B74747BAF62}" {
-         StartPoint 5.792 -3.622 0.835
-         EndPoint -17.066 90.007 181.751
-        }
-        Cable "{60561B74747B980C}" {
-         StartPoint 4.952 -7.132 0.798
-         EndPoint -17.824 86.478 181.713
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 312.61 -193.87 -1620.323
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747BF743}" {
-         StartPoint 0 0 0
-         EndPoint -14.046 50.614 107.793
-        }
-        Cable "{60561B74747BDE54}" {
-         StartPoint -0.797 -3.56 0.134
-         EndPoint -14.897 47.064 107.755
-        }
-        Cable "{60561B74747BCBD3}" {
-         StartPoint -0.009 -7.08 -0.016
-         EndPoint -14.15 43.536 107.926
-        }
-        Cable "{60561B74747B2C34}" {
-         StartPoint 5 0.003 -0.895
-         EndPoint -9.01 50.56 108.454
-        }
-        Cable "{60561B74747B199A}" {
-         StartPoint 5.798 -3.557 -1.046
-         EndPoint -8.254 46.992 108.628
-        }
-        Cable "{60561B74747B00C1}" {
-         StartPoint 5.011 -7.077 -0.914
-         EndPoint -9.094 43.482 108.591
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 287.941 -254.612 -1756.906
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747B5DAD}" {
-         StartPoint 0 0 0
-         EndPoint 24.669 60.743 136.583
-        }
-        Cable "{60561B74747B445B}" {
-         StartPoint -0.732 -3.57 0.223
-         EndPoint 23.872 57.182 136.717
-        }
-        Cable "{60561B747478AC24}" {
-         StartPoint 0.081 -7.08 -0.002
-         EndPoint 24.66 53.663 136.567
-        }
-        Cable "{60561B747478995F}" {
-         StartPoint 4.878 0.063 -1.417
-         EndPoint 29.669 60.746 135.688
-        }
-        Cable "{60561B7474788201}" {
-         StartPoint 5.701 -3.487 -1.645
-         EndPoint 30.467 57.186 135.537
-        }
-        Cable "{60561B747478EC8B}" {
-         StartPoint 4.978 -7.016 -1.424
-         EndPoint 29.68 53.666 135.669
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 245.254 -297.232 -1905.673
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747478C98A}" {
-         StartPoint 0 0 0
-         EndPoint 42.687 42.62 148.767
-        }
-        Cable "{60561B74747833A4}" {
-         StartPoint -0.817 -3.55 0.237
-         EndPoint 41.955 39.05 148.99
-        }
-        Cable "{60561B7474781845}" {
-         StartPoint -0.073 -7.079 0.079
-         EndPoint 42.768 35.54 148.765
-        }
-        Cable "{60561B7474780558}" {
-         StartPoint 4.926 -0.058 -1.242
-         EndPoint 47.565 42.683 147.351
-        }
-        Cable "{60561B7474786FF2}" {
-         StartPoint 5.679 -3.627 -1.402
-         EndPoint 48.389 39.133 147.122
-        }
-        Cable "{60561B7474785803}" {
-         StartPoint 4.871 -7.137 -1.168
-         EndPoint 47.665 35.604 147.343
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 202.674 -309.333 -2073.28
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747479B76F}" {
-         StartPoint 0 0 0
-         EndPoint 42.58 12.101 167.606
-        }
-        Cable "{60561B747479A00D}" {
-         StartPoint -0.677 -3.56 0.445
-         EndPoint 41.762 8.55 167.843
-        }
-        Cable "{60561B7474798A11}" {
-         StartPoint 0.067 -7.078 0.132
-         EndPoint 42.506 5.022 167.685
-        }
-        Cable "{60561B747479F24B}" {
-         StartPoint 4.482 0.005 -2.391
-         EndPoint 47.505 12.043 166.364
-        }
-        Cable "{60561B747479DFD5}" {
-         StartPoint 5.235 -3.553 -2.708
-         EndPoint 48.259 8.474 166.204
-        }
-        Cable "{60561B747479C8A4}" {
-         StartPoint 4.567 -7.073 -2.269
-         EndPoint 47.451 4.964 166.438
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 99.774 -311.716 -2266.114
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747479263B}" {
-         StartPoint 0 0 0
-         EndPoint 102.901 2.383 192.834
-        }
-        Cable "{60561B74747910EA}" {
-         StartPoint -0.786 -3.562 0.148
-         EndPoint 102.224 -1.177 193.279
-        }
-        Cable "{60561B7474797AE2}" {
-         StartPoint -0.012 -7.079 -0.103
-         EndPoint 102.968 -4.695 192.966
-        }
-        Cable "{60561B74747965E9}" {
-         StartPoint 4.921 0.017 -1.259
-         EndPoint 107.383 2.388 190.443
-        }
-        Cable "{60561B7474794D8F}" {
-         StartPoint 5.705 -3.54 -1.513
-         EndPoint 108.136 -1.17 190.126
-        }
-        Cable "{60561B747476B979}" {
-         StartPoint 4.929 -7.062 -1.366
-         EndPoint 107.468 -4.69 190.566
-        }
-       }
-      }
-      {
-       _layer 6
-       coords 62.169 -312.849 -2388.406
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B7474769750}" {
-         StartPoint 0 0 0
-         EndPoint 37.605 1.133 122.292
-        }
-        Cable "{60561B7474768103}" {
-         StartPoint -0.677 -3.559 0.453
-         EndPoint 36.819 -2.43 122.44
-        }
-        Cable "{60561B747476EAE6}" {
-         StartPoint -0.067 -7.079 -0.06
-         EndPoint 37.593 -5.947 122.189
-        }
-        Cable "{60561B747476D747}" {
-         StartPoint 4.063 -0.005 -3.049
-         EndPoint 42.526 1.15 121.033
-        }
-        Cable "{60561B7474763E1D}" {
-         StartPoint 4.681 -3.566 -3.568
-         EndPoint 43.31 -2.407 120.779
-        }
-        Cable "{60561B74747629A1}" {
-         StartPoint 4.012 -7.085 -3.121
-         EndPoint 42.534 -5.929 120.925
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -15.982 -313.152 -2492.806
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747476065A}" {
-         StartPoint 0 0 0
-         EndPoint 78.151 0.304 104.4
-        }
-        Cable "{60561B7474767277}" {
-         StartPoint -0.656 -3.553 0.528
-         EndPoint 77.473 -3.255 104.853
-        }
-        Cable "{60561B7474765F47}" {
-         StartPoint -0.023 -7.079 0.089
-         EndPoint 78.084 -6.776 104.341
-        }
-        Cable "{60561B7474764877}" {
-         StartPoint 4.063 -0.044 -3.049
-         EndPoint 82.214 0.298 101.351
-        }
-        Cable "{60561B747477B54D}" {
-         StartPoint 4.704 -3.611 -3.493
-         EndPoint 82.832 -3.262 100.832
-        }
-        Cable "{60561B7474779BBB}" {
-         StartPoint 4.056 -7.124 -2.972
-         EndPoint 82.163 -6.781 101.279
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -94.022 -312.856 -2596.576
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747477F8F0}" {
-         StartPoint 0 0 0
-         EndPoint 78.04 -0.296 103.771
-        }
-        Cable "{60561B747477E441}" {
-         StartPoint -0.653 -3.558 0.491
-         EndPoint 77.385 -3.839 104.298
-        }
-        Cable "{60561B747477D1EF}" {
-         StartPoint -0.018 -7.08 0.015
-         EndPoint 78.017 -7.376 103.859
-        }
-        Cable "{60561B7474773A85}" {
-         StartPoint 4.063 -0.01 -3.049
-         EndPoint 82.104 -0.341 100.722
-        }
-        Cable "{60561B74747727A8}" {
-         StartPoint 4.706 -3.571 -3.531
-         EndPoint 82.744 -3.897 100.277
-        }
-        Cable "{60561B74747710DB}" {
-         StartPoint 4.061 -7.09 -3.046
-         EndPoint 82.096 -7.42 100.798
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -166.594 -313.064 -2704.752
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B7474776C76}" {
-         StartPoint 0 0 0
-         EndPoint 72.572 0.208 108.175
-        }
-        Cable "{60561B74747759C3}" {
-         StartPoint -0.71 -3.567 0.321
-         EndPoint 71.918 -3.35 108.666
-        }
-        Cable "{60561B74747743F3}" {
-         StartPoint 0.092 -7.079 0.09
-         EndPoint 72.553 -6.872 108.19
-        }
-        Cable "{60561B747474AC58}" {
-         StartPoint 4.773 0.047 -1.738
-         EndPoint 76.635 0.199 105.126
-        }
-        Cable "{60561B7474749687}" {
-         StartPoint 5.585 -3.505 -1.972
-         EndPoint 77.277 -3.353 104.644
-        }
-        Cable "{60561B747474808E}" {
-         StartPoint 4.884 -7.032 -1.655
-         EndPoint 76.632 -6.881 105.129
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -210.827 -312.844 -2827.006
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747474DF06}" {
-         StartPoint 0 0 0
-         EndPoint 44.234 -0.22 122.254
-        }
-        Cable "{60561B747474C93E}" {
-         StartPoint -0.752 -3.557 0.338
-         EndPoint 43.523 -3.777 122.575
-        }
-        Cable "{60561B747474323C}" {
-         StartPoint 0.008 -7.079 0.125
-         EndPoint 44.325 -7.299 122.345
-        }
-        Cable "{60561B7474741FF2}" {
-         StartPoint 4.774 -0.018 -1.737
-         EndPoint 49.007 -0.174 120.516
-        }
-        Cable "{60561B74747408A4}" {
-         StartPoint 5.544 -3.58 -1.953
-         EndPoint 49.818 -3.716 120.282
-        }
-        Cable "{60561B74747475DA}" {
-         StartPoint 4.801 -7.097 -1.62
-         EndPoint 49.117 -7.252 120.599
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -271.61 -313.034 -2936.491
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747453F5}" {
-         StartPoint 0 0 -0
-         EndPoint 60.782 0.19 109.485
-        }
-        Cable "{60561B747475BDAB}" {
-         StartPoint -0.559 -3.578 0.461
-         EndPoint 60.03 -3.357 109.823
-        }
-        Cable "{60561B747475A213}" {
-         StartPoint 0.02 -7.077 -0.215
-         EndPoint 60.791 -6.889 109.609
-        }
-        Cable "{60561B7474758E6C}" {
-         StartPoint 3.588 0.127 -3.594
-         EndPoint 65.556 0.172 107.748
-        }
-        Cable "{60561B747475FBDE}" {
-         StartPoint 4.174 -3.411 -4.279
-         EndPoint 66.326 -3.381 107.531
-        }
-        Cable "{60561B747475E414}" {
-         StartPoint 3.622 -6.95 -3.824
-         EndPoint 65.583 -6.907 107.865
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -363.33 -313.327 -3028.76
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747475C386}" {
-         StartPoint 0 0 0
-         EndPoint 91.72 0.293 92.27
-        }
-        Cable "{60561B7474752FEA}" {
-         StartPoint -0.616 -3.557 0.546
-         EndPoint 91.162 -3.285 92.731
-        }
-        Cable "{60561B7474751902}" {
-         StartPoint -0.095 -7.079 -0.048
-         EndPoint 91.74 -6.784 92.054
-        }
-        Cable "{60561B747475033A}" {
-         StartPoint 3.587 -0.016 -3.597
-         EndPoint 95.308 0.42 88.676
-        }
-        Cable "{60561B7474756C44}" {
-         StartPoint 4.115 -3.579 -4.198
-         EndPoint 95.894 -3.118 87.991
-        }
-        Cable "{60561B74747559A4}" {
-         StartPoint 3.507 -7.096 -3.659
-         EndPoint 95.343 -6.656 88.446
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -455.85 -312.622 -3120.297
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747472B91A}" {
-         StartPoint 0 0 0
-         EndPoint 92.52 -0.704 91.537
-        }
-        Cable "{60561B747472A233}" {
-         StartPoint -0.532 -3.577 0.499
-         EndPoint 91.904 -4.261 92.082
-        }
-        Cable "{60561B7474728F16}" {
-         StartPoint 0.073 -7.078 -0.141
-         EndPoint 92.425 -7.783 91.488
-        }
-        Cable "{60561B747472F9B0}" {
-         StartPoint 3.587 0.115 -3.595
-         EndPoint 96.107 -0.721 87.94
-        }
-        Cable "{60561B747472E266}" {
-         StartPoint 4.199 -3.425 -4.243
-         EndPoint 96.635 -4.283 87.338
-        }
-        Cable "{60561B747472CA99}" {
-         StartPoint 3.674 -6.962 -3.75
-         EndPoint 96.026 -7.8 87.877
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -547.985 -314.085 -3212.097
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B7474722891}" {
-         StartPoint 0 0 0
-         EndPoint 92.135 1.463 91.8
-        }
-        Cable "{60561B7474721455}" {
-         StartPoint -0.516 -3.58 0.499
-         EndPoint 91.604 -2.115 92.299
-        }
-        Cable "{60561B7474727E0C}" {
-         StartPoint 0.104 -7.078 -0.14
-         EndPoint 92.208 -5.615 91.659
-        }
-        Cable "{60561B74747268D1}" {
-         StartPoint 3.586 0.131 -3.595
-         EndPoint 95.722 1.578 88.204
-        }
-        Cable "{60561B74747255D5}" {
-         StartPoint 4.214 -3.407 -4.243
-         EndPoint 96.334 -1.962 87.557
-        }
-        Cable "{60561B747473BCE2}" {
-         StartPoint 3.705 -6.946 -3.749
-         EndPoint 95.809 -5.5 88.049
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -651.837 -313.685 -3288.863
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747473986A}" {
-         StartPoint 0 0 0
-         EndPoint 103.852 -0.4 76.767
-        }
-        Cable "{60561B747473856F}" {
-         StartPoint -0.45 -3.546 0.745
-         EndPoint 103.336 -3.98 77.266
-        }
-        Cable "{60561B747473EC08}" {
-         StartPoint -0.019 -7.079 0.142
-         EndPoint 103.956 -7.478 76.627
-        }
-        Cable "{60561B747473D649}" {
-         StartPoint 2.777 -0.086 -4.253
-         EndPoint 107.438 -0.269 73.171
-        }
-        Cable "{60561B747473C1AC}" {
-         StartPoint 3.214 -3.659 -4.863
-         EndPoint 108.066 -3.807 72.524
-        }
-        Cable "{60561B7474732B21}" {
-         StartPoint 2.769 -7.165 -4.127
-         EndPoint 107.556 -7.346 73.017
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -743.92 -317.567 -3350.525
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747473075E}" {
-         StartPoint 0 0 0
-         EndPoint 92.083 3.881 61.662
-        }
-        Cable "{60561B74747371AD}" {
-         StartPoint -0.724 -3.575 -0.15
-         EndPoint 91.633 0.335 62.408
-        }
-        Cable "{60561B7474735A02}" {
-         StartPoint 0.118 -7.079 0.064
-         EndPoint 92.064 -3.197 61.804
-        }
-        Cable "{60561B74747345DA}" {
-         StartPoint 4.947 0.1 1.149
-         EndPoint 94.86 3.795 57.41
-        }
-        Cable "{60561B747470AF14}" {
-         StartPoint 5.801 -3.443 1.366
-         EndPoint 95.296 0.222 56.799
-        }
-        Cable "{60561B7474709838}" {
-         StartPoint 5.085 -6.978 1.218
-         EndPoint 94.852 -3.284 57.535
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -719.7 -295.956 -3454.302
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747470F25E}" {
-         StartPoint 0 0 -0
-         EndPoint -24.22 -21.611 103.776
-        }
-        Cable "{60561B747470DF56}" {
-         StartPoint -0.755 -3.571 -0.099
-         EndPoint -24.944 -25.176 103.626
-        }
-        Cable "{60561B747470CB72}" {
-         StartPoint 0.068 -7.079 0.121
-         EndPoint -24.101 -28.689 103.841
-        }
-        Cable "{60561B74747034E4}" {
-         StartPoint 4.979 0.072 1.006
-         EndPoint -19.272 -21.51 104.925
-        }
-        Cable "{60561B747470205C}" {
-         StartPoint 5.812 -3.476 1.228
-         EndPoint -18.419 -25.043 105.142
-        }
-        Cable "{60561B7474700AB8}" {
-         StartPoint 5.067 -7.006 1.131
-         EndPoint -19.135 -28.588 104.994
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -697.179 -290.72 -3566.335
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74747067EA}" {
-         StartPoint 0 0 -0
-         EndPoint -22.521 -5.236 112.034
-        }
-        Cable "{60561B7474704ADA}" {
-         StartPoint -0.725 -3.576 -0.113
-         EndPoint -23.276 -8.797 111.935
-        }
-        Cable "{60561B747471B72B}" {
-         StartPoint 0.124 -7.078 0.102
-         EndPoint -22.453 -12.315 112.155
-        }
-        Cable "{60561B747471A015}" {
-         StartPoint 4.972 0.109 1.037
-         EndPoint -17.542 -5.164 113.04
-        }
-        Cable "{60561B7474718D36}" {
-         StartPoint 5.832 -3.432 1.255
-         EndPoint -16.71 -8.702 113.262
-        }
-        Cable "{60561B747471F7E5}" {
-         StartPoint 5.115 -6.968 1.143
-         EndPoint -17.455 -12.242 113.165
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -670.905 -296.617 -3685.414
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B747471D0AC}" {
-         StartPoint 0 0 -0
-         EndPoint -26.274 5.897 119.079
-        }
-        Cable "{60561B7474713BFD}" {
-         StartPoint -0.726 -3.555 0.41
-         EndPoint -26.999 2.321 118.966
-        }
-        Cable "{60561B747471239C}" {
-         StartPoint -0.085 -7.079 -0.032
-         EndPoint -26.149 -1.181 119.181
-        }
-        Cable "{60561B7474710DC6}" {
-         StartPoint 4.31 -0.032 -2.689
-         EndPoint -21.302 6.007 120.116
-        }
-        Cable "{60561B74747177F2}" {
-         StartPoint 4.959 -3.597 -3.136
-         EndPoint -20.442 2.465 120.334
-        }
-        Cable "{60561B7474716123}" {
-         StartPoint 4.242 -7.112 -2.731
-         EndPoint -21.158 -1.071 120.222
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -768.719 -179.812 -3841.72
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74746EBA37}" {
-         StartPoint 0 0 -0
-         EndPoint 97.814 -116.805 156.305
-        }
-        Cable "{60561B74746EA59A}" {
-         StartPoint -0.349 -3.568 0.691
-         EndPoint 97.089 -120.349 156.716
-        }
-        Cable "{60561B74746E8A53}" {
-         StartPoint 0.17 -7.078 0.027
-         EndPoint 97.729 -123.884 156.274
-        }
-        Cable "{60561B74746EF4A7}" {
-         StartPoint 2.746 0.057 -4.274
-         EndPoint 102.124 -116.837 153.617
-        }
-        Cable "{60561B74746EE00F}" {
-         StartPoint 3.272 -3.493 -4.945
-         EndPoint 102.773 -120.392 153.17
-        }
-        Cable "{60561B74746ECD01}" {
-         StartPoint 2.927 -7.021 -4.263
-         EndPoint 102.056 -123.917 153.575
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -877.779 -178.487 -3912.257
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74746E2B73}" {
-         StartPoint 0 0 0
-         EndPoint 109.06 -1.325 70.537
-        }
-        Cable "{60561B74746E144A}" {
-         StartPoint -0.401 -3.554 0.732
-         EndPoint 108.71 -4.883 71.228
-        }
-        Cable "{60561B74746E7FB4}" {
-         StartPoint 0.068 -7.079 0.11
-         EndPoint 109.23 -8.403 70.564
-        }
-        Cable "{60561B74746E699D}" {
-         StartPoint 2.748 -0.032 -4.273
-         EndPoint 111.806 -1.268 66.264
-        }
-        Cable "{60561B74746E55E7}" {
-         StartPoint 3.223 -3.597 -4.903
-         EndPoint 112.332 -4.808 65.592
-        }
-        Cable "{60561B74746FBEC1}" {
-         StartPoint 2.827 -7.111 -4.18
-         EndPoint 111.987 -8.346 66.274
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -976.064 -178.822 -3974.68
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74746F9FE8}" {
-         StartPoint 0 0 0
-         EndPoint 98.286 0.335 62.423
-        }
-        Cable "{60561B74746F88E3}" {
-         StartPoint -0.324 -3.579 0.645
-         EndPoint 97.884 -3.209 63.155
-        }
-        Cable "{60561B74746FF5F7}" {
-         StartPoint 0.211 -7.077 -0.07
-         EndPoint 98.354 -6.744 62.533
-        }
-        Cable "{60561B74746FDFF8}" {
-         StartPoint 2.715 0.131 -4.291
-         EndPoint 101.033 0.303 58.151
-        }
-        Cable "{60561B74746FC742}" {
-         StartPoint 3.257 -3.407 -5.015
-         EndPoint 101.508 -3.252 57.52
-        }
-        Cable "{60561B74746F334A}" {
-         StartPoint 2.936 -6.945 -4.379
-         EndPoint 101.112 -6.776 58.243
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -1072.777 -187.866 -4036.303
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74746F114C}" {
-         StartPoint 0 0 -0
-         EndPoint 96.713 9.044 61.623
-        }
-        Cable "{60561B74746F7AA9}" {
-         StartPoint -0.447 -3.569 0.628
-         EndPoint 96.388 5.465 62.267
-        }
-        Cable "{60561B74746F67AB}" {
-         StartPoint 0.073 -7.08 -0.031
-         EndPoint 96.923 1.968 61.552
-        }
-        Cable "{60561B74746F5350}" {
-         StartPoint 3.053 0.056 -4.06
-         EndPoint 99.428 9.175 57.331
-        }
-        Cable "{60561B74746CBACF}" {
-         StartPoint 3.579 -3.495 -4.727
-         EndPoint 99.969 5.638 56.607
-        }
-        Cable "{60561B74746CA412}" {
-         StartPoint 3.137 -7.023 -4.107
-         EndPoint 99.649 2.099 57.244
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -1151.731 -183.538 -4096.052
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74746C828F}" {
-         StartPoint 0 0 0
-         EndPoint 78.954 -4.328 59.749
-        }
-        Cable "{60561B74746CEEB9}" {
-         StartPoint -0.354 -3.554 0.758
-         EndPoint 78.507 -7.887 60.377
-        }
-        Cable "{60561B74746CDAFD}" {
-         StartPoint 0.128 -7.078 0.14
-         EndPoint 79.027 -11.408 59.718
-        }
-        Cable "{60561B74746CC494}" {
-         StartPoint 2.64 -0.031 -4.34
-         EndPoint 82.007 -4.272 55.689
-        }
-        Cable "{60561B74746C31CD}" {
-         StartPoint 3.128 -3.594 -4.966
-         EndPoint 82.533 -7.813 55.022
-        }
-        Cable "{60561B74746C1BBA}" {
-         StartPoint 2.778 -7.108 -4.218
-         EndPoint 82.092 -11.352 55.642
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -1306.58 -195.847 -4189.759
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74746C76A9}" {
-         StartPoint 0 0 0
-         EndPoint 154.849 12.309 93.707
-        }
-        Cable "{60561B74746C62B5}" {
-         StartPoint -0.469 -3.569 0.611
-         EndPoint 154.495 8.755 94.465
-        }
-        Cable "{60561B74746C4E27}" {
-         StartPoint -0.079 -7.078 -0.14
-         EndPoint 154.977 5.231 93.847
-        }
-        Cable "{60561B74746DBA4F}" {
-         StartPoint 2.707 0.062 -4.298
-         EndPoint 157.488 12.278 89.367
-        }
-        Cable "{60561B74746DA7CA}" {
-         StartPoint 3.101 -3.487 -5.058
-         EndPoint 157.976 8.715 88.741
-        }
-        Cable "{60561B74746D9338}" {
-         StartPoint 2.638 -7.016 -4.455
-         EndPoint 157.627 5.201 89.489
-        }
-       }
-      }
-      {
-       _layer 6
-       coords -1306.58 -195.847 -4189.759
-       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
-       Cables {
-        Cable "{60561B74746DE847}" {
-         StartPoint 0 0 0
-         EndPoint -102.026 -10.443 -55.646
-        }
-        Cable "{60561B74746DD50C}" {
-         StartPoint -0.469 -3.569 0.611
-         EndPoint -100.188 -10.443 -58.566
-        }
-        Cable "{60561B74746DC1F7}" {
-         StartPoint -0.079 -7.078 -0.14
-         EndPoint -98.271 -10.443 -61.612
-        }
-        Cable "{60561B74746D29C6}" {
-         StartPoint 2.707 0.062 -4.298
-         EndPoint -91.346 -10.443 -72.615
-        }
-        Cable "{60561B74746D1037}" {
-         StartPoint 3.101 -3.487 -5.058
-         EndPoint -93.264 -10.443 -69.568
-        }
-        Cable "{60561B74746D7A56}" {
-         StartPoint 2.638 -7.016 -4.455
-         EndPoint -95.096 -10.443 -66.657
-        }
-       }
-      }
-     }
      $grp SCR_PowerPole : "{5BC1688321A0EF60}Prefabs/Structures/Infrastructure/Power/TransformerStation110kV_E_01/TransformerStation110kV_E_01_double.et" {
       {
-       _layer 6
        coords -1247.455 -354.202 2673.141
-       angleY 317.919
+       angles 0 317.919 0
       }
       {
-       _layer 6
        coords -1421.46 -216.42 -4265.345
-       angleY 237.817
+       angles 0 237.817 0
       }
      }
-     $grp SCR_PowerPole : "{A48B523811F5FE6A}PrefabLibrary/Infrastructure/Powerline/PowerLine_EHV_01_pole.et" {
+     $grp PowerlineEntity : "{613763D114E7CD1C}Prefabs/WEGenerators/Powerline/Powerline.et" {
       {
-       _layer 6
+       coords -1247.455 -354.202 2673.141
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE8CA3F}" {
+         StartPoint 21.853 10.13 -9.235
+         EndPoint 76.107 33.371 -80.743
+        }
+        Cable "{6B2B3E8B5EE8B6E5}" {
+         StartPoint 19.292 10.13 -11.547
+         EndPoint 76.719 36.901 -80.297
+        }
+        Cable "{6B2B3E8B5EE8B66E}" {
+         StartPoint 16.621 10.13 -13.96
+         EndPoint 76.149 40.448 -80.946
+        }
+        Cable "{6B2B3E8B5EE8B58E}" {
+         StartPoint 6.972 10.13 -22.672
+         EndPoint 72.362 33.301 -84.204
+        }
+        Cable "{6B2B3E8B5EE8B51B}" {
+         StartPoint 9.644 10.13 -20.26
+         EndPoint 71.799 36.808 -84.844
+        }
+        Cable "{6B2B3E8B5EE8B4BA}" {
+         StartPoint 12.197 10.13 -17.955
+         EndPoint 72.418 40.378 -84.393
+        }
+       }
+      }
+      {
+       coords -1173.31 -333.841 2591.028
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE8B28C}" {
+         StartPoint -1.727 20.017 -2.28
+         EndPoint 54.25 70.68 -61.398
+        }
+        Cable "{6B2B3E8B5EE8B22D}" {
+         StartPoint -2.346 16.447 -2.73
+         EndPoint 53.678 67.104 -61.861
+        }
+        Cable "{6B2B3E8B5EE8B242}" {
+         StartPoint -1.783 12.94 -2.09
+         EndPoint 54.32 63.601 -61.268
+        }
+        Cable "{6B2B3E8B5EE8B1FB}" {
+         StartPoint 2.004 20.087 1.167
+         EndPoint 58.08 70.786 -58.063
+        }
+        Cable "{6B2B3E8B5EE8B113}" {
+         StartPoint 2.574 16.539 1.816
+         EndPoint 58.73 67.244 -57.463
+        }
+        Cable "{6B2B3E8B5EE8B15D}" {
+         StartPoint 1.963 13.01 1.371
+         EndPoint 58.166 63.708 -57.92
+        }
+       }
+      }
+      {
        coords -1116.925 -283.163 2531.684
-       angleX 1.32
-       angleY 141.081
-       angleZ -0.779
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE8BF2B}" {
+         StartPoint -2.135 20.002 -2.054
+         EndPoint 202.637 56.59 -255.236
+        }
+        Cable "{6B2B3E8B5EE8BF44}" {
+         StartPoint -2.707 16.426 -2.517
+         EndPoint 202.025 53.024 -255.727
+        }
+        Cable "{6B2B3E8B5EE8BEF9}" {
+         StartPoint -2.065 12.923 -1.924
+         EndPoint 202.647 49.51 -255.183
+        }
+        Cable "{6B2B3E8B5EE8BE10}" {
+         StartPoint 1.695 20.108 1.28
+         EndPoint 206.53 56.627 -251.973
+        }
+        Cable "{6B2B3E8B5EE8BE45}" {
+         StartPoint 2.345 16.566 1.881
+         EndPoint 207.159 53.073 -251.422
+        }
+        Cable "{6B2B3E8B5EE8BDF6}" {
+         StartPoint 1.781 13.03 1.423
+         EndPoint 206.555 49.547 -251.906
+        }
+       }
       }
       {
-       _layer 6
        coords -912.292 -246.614 2278.25
-       angleX -1.481
-       angleY 138.935
-       angleZ -0.373
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE8BC57}" {
+         StartPoint -1.996 20.041 -1.802
+         EndPoint 74.895 54.789 -89.057
+        }
+        Cable "{6B2B3E8B5EE8BB86}" {
+         StartPoint -2.608 16.475 -2.292
+         EndPoint 74.251 51.25 -89.687
+        }
+        Cable "{6B2B3E8B5EE8BBCC}" {
+         StartPoint -1.986 12.961 -1.749
+         EndPoint 74.821 47.712 -89.258
+        }
+        Cable "{6B2B3E8B5EE8BB79}" {
+         StartPoint 1.897 20.078 1.461
+         EndPoint 78.725 54.661 -85.723
+        }
+        Cable "{6B2B3E8B5EE8BAA7}" {
+         StartPoint 2.526 16.524 2.012
+         EndPoint 79.303 51.082 -85.289
+        }
+        Cable "{6B2B3E8B5EE8BAC0}" {
+         StartPoint 1.922 12.998 1.528
+         EndPoint 78.667 47.584 -85.911
+        }
+       }
       }
       {
-       _layer 6
        coords -835.669 -211.941 2190.307
-       angleX 0.788
-       angleY 138.955
-       angleZ -1.131
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE8B8A8}" {
+         StartPoint -1.729 20.115 -1.114
+         EndPoint 164.083 40.065 -192.193
+        }
+        Cable "{6B2B3E8B5EE8B8C5}" {
+         StartPoint -2.372 16.577 -1.744
+         EndPoint 163.428 36.509 -192.697
+        }
+        Cable "{6B2B3E8B5EE8B864}" {
+         StartPoint -1.802 13.039 -1.315
+         EndPoint 163.993 32.986 -192.15
+        }
+        Cable "{6B2B3E8B5EE8A796}" {
+         StartPoint 2.102 19.988 2.22
+         EndPoint 167.934 40.043 -188.879
+        }
+        Cable "{6B2B3E8B5EE8A690}" {
+         StartPoint 2.68 16.409 2.654
+         EndPoint 168.506 36.48 -188.326
+        }
+        Cable "{6B2B3E8B5EE8A62B}" {
+         StartPoint 2.044 12.91 2.032
+         EndPoint 167.859 32.964 -188.823
+        }
+       }
       }
       {
-       _layer 6
        coords -669.895 -191.945 1999.911
-       angleX 1.371
-       angleY 139.623
-       angleZ 0.827
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE8A4CA}" {
+         StartPoint -1.69 20.069 -1.797
+         EndPoint 75.139 36.346 -91.41
+        }
+        Cable "{6B2B3E8B5EE8A47D}" {
+         StartPoint -2.346 16.513 -2.301
+         EndPoint 74.34 32.804 -91.787
+        }
+        Cable "{6B2B3E8B5EE8A3AF}" {
+         StartPoint -1.781 12.99 -1.754
+         EndPoint 75.022 29.268 -91.531
+        }
+        Cable "{6B2B3E8B5EE8A3D5}" {
+         StartPoint 2.16 20.047 1.517
+         EndPoint 79.81 36.242 -89.416
+        }
+        Cable "{6B2B3E8B5EE8A306}" {
+         StartPoint 2.732 16.484 2.07
+         EndPoint 80.501 32.666 -89.157
+        }
+        Cable "{6B2B3E8B5EE8A2B7}" {
+         StartPoint 2.085 12.968 1.573
+         EndPoint 79.711 29.163 -89.529
+        }
+       }
       }
       {
-       _layer 6
        coords -592.727 -175.706 1909.166
-       angleX 0.483
-       angleY 173.972
-       angleZ 0.219
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE8A128}" {
+         StartPoint -2.029 20.107 -0.665
+         EndPoint 39.469 29.556 -396.044
+        }
+        Cable "{6B2B3E8B5EE8A147}" {
+         StartPoint -2.828 16.565 -1.041
+         EndPoint 38.686 26 -396.298
+        }
+        Cable "{6B2B3E8B5EE8A0E6}" {
+         StartPoint -2.146 13.029 -0.786
+         EndPoint 39.41 22.477 -395.988
+        }
+        Cable "{6B2B3E8B5EE8A010}" {
+         StartPoint 2.642 20.003 1.329
+         EndPoint 44.226 29.538 -394.263
+        }
+        Cable "{6B2B3E8B5EE8A05D}" {
+         StartPoint 3.333 16.427 1.588
+         EndPoint 44.96 25.976 -393.949
+        }
+        Cable "{6B2B3E8B5EE8AF89}" {
+         StartPoint 2.543 12.924 1.216
+         EndPoint 44.187 22.459 -394.199
+        }
+       }
       }
       {
-       _layer 6
        coords -551.019 -166.218 1514.182
-       angleX 1.062
-       angleY 144.131
-       angleZ -0.605
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE8AE73}" {
+         StartPoint -2.239 20.068 -1.06
+         EndPoint 91.824 75.123 -131.749
+        }
+        Cable "{6B2B3E8B5EE8ADA3}" {
+         StartPoint -3.022 16.511 -1.314
+         EndPoint 91.24 71.553 -132.248
+        }
+        Cable "{6B2B3E8B5EE8ADEF}" {
+         StartPoint -2.298 12.988 -1.004
+         EndPoint 91.965 68.044 -131.812
+        }
+        Cable "{6B2B3E8B5EE8AD10}" {
+         StartPoint 2.518 20.05 0.721
+         EndPoint 95.958 75.185 -128.796
+        }
+        Cable "{6B2B3E8B5EE8AD40}" {
+         StartPoint 3.252 16.487 1.035
+         EndPoint 96.692 71.636 -128.355
+        }
+        Cable "{6B2B3E8B5EE8ACF5}" {
+         StartPoint 2.479 12.97 0.785
+         EndPoint 96.115 68.107 -128.849
+        }
+       }
       }
       {
-       _layer 6
        coords -456.706 -111.118 1383.746
-       angleX 0.253
-       angleY 144.826
-       angleZ 1.274
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE8AB51}" {
+         StartPoint -2.489 20.023 -1.312
+         EndPoint 61.734 47.663 -92.205
+        }
+        Cable "{6B2B3E8B5EE8AA84}" {
+         StartPoint -3.073 16.454 -1.812
+         EndPoint 61.069 44.099 -92.632
+        }
+        Cable "{6B2B3E8B5EE8AA20}" {
+         StartPoint -2.348 12.945 -1.376
+         EndPoint 61.713 40.584 -92.123
+        }
+        Cable "{6B2B3E8B5EE8AA6D}" {
+         StartPoint 1.645 20.086 1.64
+         EndPoint 65.863 47.693 -89.245
+        }
+        Cable "{6B2B3E8B5EE8A994}" {
+         StartPoint 2.379 16.537 2.081
+         EndPoint 66.514 44.138 -88.729
+        }
+        Cable "{6B2B3E8B5EE8A9C7}" {
+         StartPoint 1.802 13.008 1.587
+         EndPoint 65.858 40.613 -89.151
+        }
+       }
       }
       {
-       _layer 6
        coords -392.944 -83.499 1293.27
-       angleX 0.443
-       angleY 143.913
-       angleZ 0.703
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE897F1}" {
+         StartPoint -2.028 20.044 -1.729
+         EndPoint 190.71 27.657 -264.886
+        }
+        Cable "{6B2B3E8B5EE8971A}" {
+         StartPoint -2.693 16.479 -2.156
+         EndPoint 189.869 24.118 -265.194
+        }
+        Cable "{6B2B3E8B5EE896BA}" {
+         StartPoint -2.049 12.964 -1.646
+         EndPoint 190.558 20.58 -265.002
+        }
+        Cable "{6B2B3E8B5EE896D5}" {
+         StartPoint 2.101 20.073 1.231
+         EndPoint 195.536 27.535 -263.306
+        }
+        Cable "{6B2B3E8B5EE89677}" {
+         StartPoint 2.752 16.518 1.747
+         EndPoint 196.234 23.957 -263.111
+        }
+        Cable "{6B2B3E8B5EE89580}" {
+         StartPoint 2.096 12.994 1.325
+         EndPoint 195.404 20.457 -263.416
+        }
+       }
       }
       {
-       _layer 6
        coords -200.224 -75.956 1028.854
-       angleX 0.73
-       angleY 179.852
-       angleZ -0.606
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE893B5}" {
+         StartPoint -2.01 20.115 -0.47
+         EndPoint -1.486 1.333 -277.16
+        }
+        Cable "{6B2B3E8B5EE893C7}" {
+         StartPoint -2.851 16.575 -0.778
+         EndPoint -2.333 -2.217 -277.067
+        }
+        Cable "{6B2B3E8B5EE89364}" {
+         StartPoint -2.162 13.037 -0.586
+         EndPoint -1.598 -5.745 -277.277
+        }
+        Cable "{6B2B3E8B5EE89281}" {
+         StartPoint 2.816 19.992 1.11
+         EndPoint 3.502 1.278 -278.117
+        }
+        Cable "{6B2B3E8B5EE89224}" {
+         StartPoint 3.514 16.414 1.305
+         EndPoint 4.247 -2.29 -278.331
+        }
+        Cable "{6B2B3E8B5EE8924D}" {
+         StartPoint 2.684 12.914 1
+         EndPoint 3.411 -5.801 -278.239
+        }
+       }
       }
       {
-       _layer 6
        coords -199.504 -94.705 750.876
-       angleX -0.841
-       angleY 201.966
-       angleZ -0.877
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE89051}" {
+         StartPoint -2.207 20.083 0.818
+         EndPoint -107.004 63.046 -259.28
+        }
+        Cable "{6B2B3E8B5EE89FF2}" {
+         StartPoint -3.053 16.532 0.911
+         EndPoint -107.833 59.491 -259.342
+        }
+        Cable "{6B2B3E8B5EE89F13}" {
+         StartPoint -2.318 13.005 0.701
+         EndPoint -107.054 55.966 -259.327
+        }
+        Cable "{6B2B3E8B5EE89EBC}" {
+         StartPoint 2.782 20.027 -0.139
+         EndPoint -101.93 63.016 -259.037
+        }
+        Cable "{6B2B3E8B5EE89EC6}" {
+         StartPoint 3.526 16.459 -0.353
+         EndPoint -101.141 59.451 -259.021
+        }
+        Cable "{6B2B3E8B5EE89E67}" {
+         StartPoint 2.69 12.949 -0.261
+         EndPoint -101.96 55.936 -259.083
+        }
+       }
       }
       {
-       _layer 6
        coords -304.083 -51.734 491.587
-       angleX 1.35
-       angleY 152.834
-       angleZ -0.885
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE89C0D}" {
+         StartPoint -2.425 20.074 0.009
+         EndPoint 134.273 29.274 -267.418
+        }
+        Cable "{6B2B3E8B5EE89B97}" {
+         StartPoint -3.254 16.519 -0.053
+         EndPoint 133.622 25.711 -267.876
+        }
+        Cable "{6B2B3E8B5EE89B21}" {
+         StartPoint -2.475 12.995 -0.038
+         EndPoint 134.335 22.194 -267.479
+        }
+        Cable "{6B2B3E8B5EE89AB3}" {
+         StartPoint 2.649 20.044 0.252
+         EndPoint 138.579 29.295 -264.722
+        }
+        Cable "{6B2B3E8B5EE89AD1}" {
+         StartPoint 3.438 16.48 0.268
+         EndPoint 139.3 25.739 -264.319
+        }
+        Cable "{6B2B3E8B5EE89A6A}" {
+         StartPoint 2.619 12.965 0.207
+         EndPoint 138.657 22.216 -264.771
+        }
+       }
       }
       {
-       _layer 6
        coords -167.458 -42.508 225.36
-       angleX 0.576
-       angleY 142.991
-       angleZ 1.156
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE8987A}" {
+         StartPoint -2.352 20.048 -1.191
+         EndPoint 168.088 63.467 -227.708
+        }
+        Cable "{6B2B3E8B5EE88787}" {
+         StartPoint -3.003 16.484 -1.649
+         EndPoint 167.478 59.895 -228.155
+        }
+        Cable "{6B2B3E8B5EE8872A}" {
+         StartPoint -2.29 12.968 -1.252
+         EndPoint 168.158 56.388 -227.64
+        }
+        Cable "{6B2B3E8B5EE8874B}" {
+         StartPoint 1.954 20.069 1.505
+         EndPoint 172.161 63.544 -224.674
+        }
+        Cable "{6B2B3E8B5EE886E5}" {
+         StartPoint 2.675 16.513 1.908
+         EndPoint 172.85 59.996 -224.152
+        }
+        Cable "{6B2B3E8B5EE8860A}" {
+         StartPoint 2.032 12.99 1.456
+         EndPoint 172.247 56.465 -224.593
+        }
+       }
       }
       {
-       _layer 6
-       coords 2.888 0.809 -0.62
-       angleX 0.346
-       angleY 143.669
-       angleZ -0.955
+       coords 2.888 0.94 -0.62
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE88429}" {
+         StartPoint -2.258 20.019 -1.729
+         EndPoint 108.152 119.346 -150.871
+        }
+        Cable "{6B2B3E8B5EE8844C}" {
+         StartPoint -2.868 16.447 -2.175
+         EndPoint 107.384 115.797 -151.249
+        }
+        Cable "{6B2B3E8B5EE883DF}" {
+         StartPoint -2.188 12.94 -1.66
+         EndPoint 108.056 112.267 -150.905
+        }
+        Cable "{6B2B3E8B5EE8837E}" {
+         StartPoint 1.815 20.096 1.306
+         EndPoint 112.694 119.28 -148.598
+        }
+        Cable "{6B2B3E8B5EE88280}" {
+         StartPoint 2.504 16.549 1.828
+         EndPoint 113.375 115.71 -148.25
+        }
+        Cable "{6B2B3E8B5EE88227}" {
+         StartPoint 1.901 13.017 1.387
+         EndPoint 112.616 112.201 -148.623
+        }
+       }
       }
       {
-       _layer 6
        coords 113.064 100.195 -150.439
-       angleX 0.457
-       angleY 161.999
-       angleZ 1.24
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE880CE}" {
+         StartPoint -2.024 20.091 -1.052
+         EndPoint 27.951 22.831 -93.613
+        }
+        Cable "{6B2B3E8B5EE88050}" {
+         StartPoint -2.792 16.542 -1.43
+         EndPoint 27.159 19.28 -93.908
+        }
+        Cable "{6B2B3E8B5EE88FF0}" {
+         StartPoint -2.12 13.012 -1.086
+         EndPoint 27.891 15.752 -93.679
+        }
+        Cable "{6B2B3E8B5EE88F12}" {
+         StartPoint 2.518 20.025 1.221
+         EndPoint 32.756 22.782 -91.966
+        }
+        Cable "{6B2B3E8B5EE88EA0}" {
+         StartPoint 3.199 16.455 1.569
+         EndPoint 33.497 19.215 -91.735
+        }
+        Cable "{6B2B3E8B5EE88EC4}" {
+         StartPoint 2.44 12.946 1.196
+         EndPoint 32.715 15.703 -92.025
+        }
+       }
       }
       {
-       _layer 6
        coords 143.273 102.943 -243.407
-       angleX -1.318
-       angleY 160.125
-       angleZ -0.073
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EE88BD3}" {
+         StartPoint -2.258 20.083 -0.645
+         EndPoint 46.637 -6.051 -137.244
+        }
+        Cable "{6B2B3E8B5EE88B55}" {
+         StartPoint -3.05 16.531 -0.94
+         EndPoint 45.906 -9.621 -137.465
+        }
+        Cable "{6B2B3E8B5EF7723B}" {
+         StartPoint -2.318 13.004 -0.711
+         EndPoint 46.715 -13.131 -137.217
+        }
+        Cable "{6B2B3E8B5EF77240}" {
+         StartPoint 2.547 20.034 1.002
+         EndPoint 51.496 -5.984 -135.765
+        }
+        Cable "{6B2B3E8B5EF771E6}" {
+         StartPoint 3.288 16.466 1.233
+         EndPoint 52.315 -9.533 -135.514
+        }
+        Cable "{6B2B3E8B5EF77167}" {
+         StartPoint 2.506 12.954 0.943
+         EndPoint 51.594 -13.064 -135.732
+        }
+       }
       }
       {
-       _layer 6
-       coords 192.589 76.882 -379.827
-       angleX -0.85
-       angleY 165.969
-       angleZ 1.101
+       coords 192.589 76.867 -379.827
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF77E37}" {
+         StartPoint -2.679 20.025 -0.824
+         EndPoint 25.903 26.174 -113.264
+        }
+        Cable "{6B2B3E8B5EF77E41}" {
+         StartPoint -3.41 16.455 -1.045
+         EndPoint 25.069 22.623 -113.418
+        }
+        Cable "{6B2B3E8B5EF77DD3}" {
+         StartPoint -2.601 12.945 -0.797
+         EndPoint 25.801 19.095 -113.201
+        }
+        Cable "{6B2B3E8B5EF77D75}" {
+         StartPoint 2.18 20.092 0.655
+         EndPoint 30.846 26.12 -112.092
+        }
+        Cable "{6B2B3E8B5EF77C98}" {
+         StartPoint 2.999 16.543 0.906
+         EndPoint 31.587 22.552 -111.872
+        }
+        Cable "{6B2B3E8B5EF77C29}" {
+         StartPoint 2.278 13.012 0.688
+         EndPoint 30.763 19.041 -112.024
+        }
+       }
       }
       {
-       _layer 6
        coords 220.702 82.957 -492.32
-       angleX -0.594
-       angleY 167.354
-       angleZ -0.527
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF77A54}" {
+         StartPoint -2.21 20.084 -0.771
+         EndPoint 26.243 11.998 -127.52
+        }
+        Cable "{6B2B3E8B5EF779E4}" {
+         StartPoint -3.044 16.533 -0.925
+         EndPoint 25.401 8.447 -127.616
+        }
+        Cable "{6B2B3E8B5EF77977}" {
+         StartPoint -2.312 13.005 -0.708
+         EndPoint 26.159 4.918 -127.535
+        }
+        Cable "{6B2B3E8B5EF7789C}" {
+         StartPoint 2.733 20.031 0.401
+         EndPoint 31.292 11.944 -126.962
+        }
+        Cable "{6B2B3E8B5EF77825}" {
+         StartPoint 3.475 16.462 0.621
+         EndPoint 32.06 8.375 -126.879
+        }
+        Cable "{6B2B3E8B5EF77848}" {
+         StartPoint 2.65 12.951 0.469
+         EndPoint 31.228 4.864 -126.974
+        }
+       }
       }
       {
-       _layer 6
        coords 249.259 74.869 -619.599
-       angleX -0.533
-       angleY 180.009
-       angleZ -0.042
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF765AE}" {
+         StartPoint -2.314 20.086 -0.241
+         EndPoint -2.699 20.816 -285.543
+        }
+        Cable "{6B2B3E8B5EF76526}" {
+         StartPoint -3.156 16.535 -0.337
+         EndPoint -3.488 17.251 -285.51
+        }
+        Cable "{6B2B3E8B5EF7654C}" {
+         StartPoint -2.398 13.006 -0.256
+         EndPoint -2.668 13.737 -285.43
+        }
+        Cable "{6B2B3E8B5EF764C3}" {
+         StartPoint 2.735 20.032 0.317
+         EndPoint 2.378 20.848 -285.393
+        }
+        Cable "{6B2B3E8B5EF76468}" {
+         StartPoint 3.503 16.463 0.4
+         EndPoint 3.209 17.294 -285.312
+        }
+        Cable "{6B2B3E8B5EF763F6}" {
+         StartPoint 2.671 12.952 0.305
+         EndPoint 2.43 13.769 -285.28
+        }
+       }
       }
       {
-       _layer 6
-       coords 249.216 75.669 -904.747
-       angleX 1.374
-       angleY 176.532
-       angleZ 1.049
+       coords 249.216 75.643 -904.747
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF761C3}" {
+         StartPoint -2.656 20.041 -0.395
+         EndPoint 5.55 -18.935 -136.37
+        }
+        Cable "{6B2B3E8B5EF7616F}" {
+         StartPoint -3.445 16.476 -0.362
+         EndPoint 4.776 -22.501 -136.483
+        }
+        Cable "{6B2B3E8B5EF760E4}" {
+         StartPoint -2.625 12.962 -0.282
+         EndPoint 5.607 -26.014 -136.49
+        }
+        Cable "{6B2B3E8B5EF7600D}" {
+         StartPoint 2.421 20.073 -0.245
+         EndPoint 10.619 -18.892 -136.037
+        }
+        Cable "{6B2B3E8B5EF76F96}" {
+         StartPoint 3.252 16.519 -0.164
+         EndPoint 11.461 -22.445 -136.044
+        }
+        Cable "{6B2B3E8B5EF76F38}" {
+         StartPoint 2.473 12.994 -0.132
+         EndPoint 10.696 -25.971 -136.156
+        }
+       }
       }
       {
-       _layer 6
        coords 257.491 36.674 -1041.29
-       angleX -0.997
-       angleY 175.956
-       angleZ 1.463
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF76D0B}" {
+         StartPoint -2.725 20.035 0.173
+         EndPoint 9.853 -45.104 -180.448
+        }
+        Cable "{6B2B3E8B5EF76C97}" {
+         StartPoint -3.499 16.469 0.06
+         EndPoint 9.109 -48.678 -180.515
+        }
+        Cable "{6B2B3E8B5EF76C17}" {
+         StartPoint -2.667 12.956 0.052
+         EndPoint 9.97 -52.183 -180.465
+        }
+        Cable "{6B2B3E8B5EF76BBC}" {
+         StartPoint 2.344 20.077 0.506
+         EndPoint 14.918 -45.014 -180.081
+        }
+        Cable "{6B2B3E8B5EF76BCF}" {
+         StartPoint 3.186 16.525 0.499
+         EndPoint 15.79 -48.559 -180.031
+        }
+        Cable "{6B2B3E8B5EF76B57}" {
+         StartPoint 2.421 12.999 0.387
+         EndPoint 15.056 -52.092 -180.097
+        }
+       }
       }
       {
-       _layer 6
        coords 270.238 -28.442 -1221.601
-       angleX -0.166
-       angleY 175.761
-       angleZ -1.19
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF7694E}" {
+         StartPoint -2.895 20.011 -0.137
+         EndPoint 5.512 -21.303 -110.012
+        }
+        Cable "{6B2B3E8B5EF768D4}" {
+         StartPoint -3.638 16.438 -0.204
+         EndPoint 4.717 -24.866 -110.01
+        }
+        Cable "{6B2B3E8B5EF7686C}" {
+         StartPoint -2.777 12.932 -0.154
+         EndPoint 5.523 -28.381 -109.852
+        }
+        Cable "{6B2B3E8B5EF757FA}" {
+         StartPoint 2.171 20.102 0.23
+         EndPoint 10.567 -21.276 -109.515
+        }
+        Cable "{6B2B3E8B5EF7571E}" {
+         StartPoint 3.043 16.557 0.28
+         EndPoint 11.384 -24.831 -109.355
+        }
+        Cable "{6B2B3E8B5EF756A6}" {
+         StartPoint 2.309 13.023 0.214
+         EndPoint 10.599 -28.354 -109.353
+        }
+       }
       }
       {
-       _layer 6
        coords 278.339 -69.786 -1330.908
-       angleX -0.908
-       angleY 172.918
-       angleZ 0.691
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF7549F}" {
+         StartPoint -2.589 20.041 -0.705
+         EndPoint 19.968 -74.888 -180.977
+        }
+        Cable "{6B2B3E8B5EF75420}" {
+         StartPoint -3.384 16.478 -0.703
+         EndPoint 19.162 -78.446 -181.125
+        }
+        Cable "{6B2B3E8B5EF753B9}" {
+         StartPoint -2.577 12.963 -0.545
+         EndPoint 19.954 -81.967 -181.068
+        }
+        Cable "{6B2B3E8B5EF753DF}" {
+         StartPoint 2.467 20.068 -0.208
+         EndPoint 25.007 -74.898 -180.334
+        }
+        Cable "{6B2B3E8B5EF75362}" {
+         StartPoint 3.283 16.513 -0.048
+         EndPoint 25.808 -78.46 -180.276
+        }
+        Cable "{6B2B3E8B5EF7528A}" {
+         StartPoint 2.498 12.99 -0.046
+         EndPoint 25.013 -81.978 -180.422
+        }
+       }
       }
       {
-       _layer 6
-       coords 300.816 -163.337 -1511.818
-       angleX -1.181
-       angleY 172.528
-       angleZ -0.611
+       coords 300.816 -164.738 -1511.818
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF750E0}" {
+         StartPoint -2.51 20.064 -0.067
+         EndPoint 11.723 -29.135 -108.955
+        }
+        Cable "{6B2B3E8B5EF75061}" {
+         StartPoint -3.315 16.506 -0.215
+         EndPoint 10.92 -32.696 -108.933
+        }
+        Cable "{6B2B3E8B5EF75FE6}" {
+         StartPoint -2.523 12.984 -0.158
+         EndPoint 11.725 -36.215 -108.95
+        }
+        Cable "{6B2B3E8B5EF75F73}" {
+         StartPoint 2.53 20.053 0.576
+         EndPoint 16.802 -29.126 -109.074
+        }
+        Cable "{6B2B3E8B5EF75E85}" {
+         StartPoint 3.331 16.492 0.634
+         EndPoint 17.618 -32.685 -109.092
+        }
+        Cable "{6B2B3E8B5EF75E17}" {
+         StartPoint 2.536 12.974 0.488
+         EndPoint 16.824 -36.206 -109.071
+        }
+       }
       }
       {
-       _layer 6
        coords 315.113 -213.928 -1620.821
-       angleX 0.14
-       angleY 190.144
-       angleZ 0.033
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF75C74}" {
+         StartPoint -2.574 20.056 0.049
+         EndPoint -26.568 -40.604 -136.374
+        }
+        Cable "{6B2B3E8B5EF75BE7}" {
+         StartPoint -3.377 16.494 0.07
+         EndPoint -27.417 -44.147 -136.135
+        }
+        Cable "{6B2B3E8B5EF75B70}" {
+         StartPoint -2.572 12.976 0.053
+         EndPoint -26.707 -47.682 -136.3
+        }
+        Cable "{6B2B3E8B5EF75A9C}" {
+         StartPoint 2.505 20.064 -0.071
+         EndPoint -21.651 -40.707 -137.645
+        }
+        Cable "{6B2B3E8B5EF75A17}" {
+         StartPoint 3.321 16.506 -0.088
+         EndPoint -20.932 -44.283 -137.812
+        }
+        Cable "{6B2B3E8B5EF75990}" {
+         StartPoint 2.527 12.984 -0.068
+         EndPoint -21.771 -47.786 -137.577
+        }
+       }
       }
       {
-       _layer 6
        coords 290.636 -274.639 -1757.629
-       angleX -0.164
-       angleY 196.19
-       angleZ 0.712
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF747E9}" {
+         StartPoint -2.091 20.107 0.434
+         EndPoint -51.912 -23.037 -146.119
+        }
+        Cable "{6B2B3E8B5EF74757}" {
+         StartPoint -2.94 16.564 0.673
+         EndPoint -52.71 -26.594 -145.912
+        }
+        Cable "{6B2B3E8B5EF746FB}" {
+         StartPoint -2.23 13.029 0.508
+         EndPoint -51.954 -30.117 -146.128
+        }
+        Cable "{6B2B3E8B5EF74614}" {
+         StartPoint 2.826 20.004 -0.837
+         EndPoint -47.011 -23.058 -147.455
+        }
+        Cable "{6B2B3E8B5EF745B7}" {
+         StartPoint 3.545 16.428 -1.004
+         EndPoint -46.246 -26.621 -147.674
+        }
+        Cable "{6B2B3E8B5EF745D7}" {
+         StartPoint 2.706 12.925 -0.769
+         EndPoint -47.034 -30.138 -147.47
+        }
+       }
       }
       {
-       _layer 6
-       coords 247.536 -317.319 -1906.078
-       angleX -0.473
-       angleY 194.163
-       angleZ -0.652
+       coords 241.082 -317.746 -1904.449
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF743C7}" {
+         StartPoint -2.358 20.07 0.701
+         EndPoint -38.595 8.349 -168.147
+        }
+        Cable "{6B2B3E8B5EF74360}" {
+         StartPoint -3.156 16.513 0.908
+         EndPoint -39.31 4.773 -167.986
+        }
+        Cable "{6B2B3E8B5EF7429D}" {
+         StartPoint -2.4 12.99 0.692
+         EndPoint -38.514 1.273 -168.373
+        }
+        Cable "{6B2B3E8B5EF74239}" {
+         StartPoint 2.543 20.05 -0.635
+         EndPoint -33.822 8.467 -169.883
+        }
+        Cable "{6B2B3E8B5EF74257}" {
+         StartPoint 3.308 16.486 -0.854
+         EndPoint -33.016 4.928 -170.276
+        }
+        Cable "{6B2B3E8B5EF741F3}" {
+         StartPoint 2.52 12.97 -0.649
+         EndPoint -33.722 1.391 -170.116
+        }
+       }
       }
       {
-       _layer 6
        coords 205.131 -329.386 -2074.115
-       angleX -1.198
-       angleY 208.075
-       angleZ 0.059
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF74F9C}" {
+         StartPoint -2.644 19.989 1.519
+         EndPoint -105.043 17.679 -191.532
+        }
+        Cable "{6B2B3E8B5EF74F3D}" {
+         StartPoint -3.359 16.412 1.68
+         EndPoint -105.826 14.121 -191.292
+        }
+        Cable "{6B2B3E8B5EF74F45}" {
+         StartPoint -2.563 12.913 1.293
+         EndPoint -105.124 10.601 -191.673
+        }
+        Cable "{6B2B3E8B5EF74ED3}" {
+         StartPoint 2.129 20.107 -0.218
+         EndPoint -100.358 17.672 -193.496
+        }
+        Cable "{6B2B3E8B5EF74E0A}" {
+         StartPoint 2.935 16.568 -0.61
+         EndPoint -99.647 14.112 -193.883
+        }
+        Cable "{6B2B3E8B5EF74D93}" {
+         StartPoint 2.229 13.031 -0.451
+         EndPoint -100.421 10.594 -193.646
+        }
+       }
       }
       {
-       _layer 6
        coords 102.228 -331.765 -2267.041
-       angleX 0.828
-       angleY 194.352
-       angleZ 0.193
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF74B92}" {
+         StartPoint -2.14 20.058 1.394
+         EndPoint -41.462 18.836 -122.372
+        }
+        Cable "{6B2B3E8B5EF74B32}" {
+         StartPoint -2.923 16.5 1.634
+         EndPoint -42.132 15.258 -122.093
+        }
+        Cable "{6B2B3E8B5EF74B43}" {
+         StartPoint -2.221 12.98 1.253
+         EndPoint -41.37 11.759 -122.547
+        }
+        Cable "{6B2B3E8B5EF74AFD}" {
+         StartPoint 2.545 20.051 -0.57
+         EndPoint -36.942 18.959 -124.688
+        }
+        Cable "{6B2B3E8B5EF74A0A}" {
+         StartPoint 3.256 16.491 -0.957
+         EndPoint -36.171 15.42 -125.147
+        }
+        Cable "{6B2B3E8B5EF74999}" {
+         StartPoint 2.482 12.973 -0.72
+         EndPoint -36.832 11.882 -124.872
+        }
+       }
       }
       {
-       _layer 6
-       coords 64.034 -332.91 -2390.116
-       angleX 0.711
-       angleY 216.885
-       angleZ -0.061
+       coords 63.311 -332.919 -2391.08
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF73792}" {
+         StartPoint -2.545 19.99 1.666
+         EndPoint -80.118 19.742 -102.35
+        }
+        Cable "{6B2B3E8B5EF73730}" {
+         StartPoint -3.215 16.412 1.946
+         EndPoint -80.755 16.178 -101.883
+        }
+        Cable "{6B2B3E8B5EF73754}" {
+         StartPoint -2.453 12.913 1.492
+         EndPoint -80.105 12.663 -102.381
+        }
+        Cable "{6B2B3E8B5EF736F6}" {
+         StartPoint 1.975 20.113 -0.649
+         EndPoint -76.055 19.77 -105.399
+        }
+        Cable "{6B2B3E8B5EF73616}" {
+         StartPoint 2.746 16.574 -1.109
+         EndPoint -75.396 16.215 -105.904
+        }
+        Cable "{6B2B3E8B5EF735B1}" {
+         StartPoint 2.084 13.036 -0.833
+         EndPoint -76.026 12.691 -105.442
+        }
+       }
       }
       {
-       _layer 6
-       coords -13.993 -333.233 -2494.096
-       angleX -0.461
-       angleY 216.885
-       angleZ -0.499
+       coords -14.716 -333.222 -2495.06
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF7345E}" {
+         StartPoint -2.091 20.046 1.63
+         EndPoint -80.182 20.343 -102.311
+        }
+        Cable "{6B2B3E8B5EF733FF}" {
+         StartPoint -2.728 16.481 2.097
+         EndPoint -80.83 16.775 -101.88
+        }
+        Cable "{6B2B3E8B5EF7331B}" {
+         StartPoint -2.078 12.966 1.599
+         EndPoint -80.162 13.263 -102.377
+        }
+        Cable "{6B2B3E8B5EF732A4}" {
+         StartPoint 1.972 20.074 -1.419
+         EndPoint -76.033 20.389 -105.241
+        }
+        Cable "{6B2B3E8B5EF732C3}" {
+         StartPoint 2.631 16.518 -1.924
+         EndPoint -75.357 16.837 -105.745
+        }
+        Cable "{6B2B3E8B5EF7327F}" {
+         StartPoint 2.001 12.994 -1.462
+         EndPoint -75.996 13.31 -105.319
+        }
+       }
       }
       {
-       _layer 6
-       coords -92.02 -332.921 -2598.076
-       angleX -0.007
-       angleY 216.885
-       angleZ -0.109
+       coords -92.742 -332.915 -2599.039
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF7300E}" {
+         StartPoint -2.156 20.036 1.669
+         EndPoint -73.815 19.899 -106.983
+        }
+        Cable "{6B2B3E8B5EF73FAE}" {
+         StartPoint -2.803 16.468 2.1
+         EndPoint -74.6 16.349 -106.65
+        }
+        Cable "{6B2B3E8B5EF73FCF}" {
+         StartPoint -2.135 12.956 1.603
+         EndPoint -73.947 12.821 -107.042
+        }
+        Cable "{6B2B3E8B5EF73E85}" {
+         StartPoint 1.994 20.082 -1.262
+         EndPoint -69.281 19.841 -109.273
+        }
+        Cable "{6B2B3E8B5EF73E2D}" {
+         StartPoint 2.67 16.53 -1.765
+         EndPoint -68.62 16.273 -109.67
+        }
+        Cable "{6B2B3E8B5EF73DB5}" {
+         StartPoint 2.031 13.002 -1.339
+         EndPoint -69.395 12.762 -109.341
+        }
+       }
       }
       {
-       _layer 6
-       coords -163.921 -333.097 -2705.374
-       angleX -0.942
-       angleY 200.003
-       angleZ 0.528
+       coords -164.639 -333.101 -2707.348
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF73B8D}" {
+         StartPoint -1.918 20.085 1.326
+         EndPoint -47.054 20.208 -121.119
+        }
+        Cable "{6B2B3E8B5EF73AA7}" {
+         StartPoint -2.703 16.535 1.659
+         EndPoint -47.74 16.638 -120.774
+        }
+        Cable "{6B2B3E8B5EF73AC3}" {
+         StartPoint -2.05 13.007 1.267
+         EndPoint -46.965 13.128 -121.105
+        }
+        Cable "{6B2B3E8B5EF73A5B}" {
+         StartPoint 2.616 20.027 -0.964
+         EndPoint -42.443 20.269 -123.25
+        }
+        Cable "{6B2B3E8B5EF739FA}" {
+         StartPoint 3.277 16.458 -1.362
+         EndPoint -41.659 16.719 -123.586
+        }
+        Cable "{6B2B3E8B5EF73917}" {
+         StartPoint 2.502 12.948 -1.033
+         EndPoint -42.336 13.19 -123.245
+        }
+       }
       }
       {
-       _layer 6
-       coords -208.39 -332.91 -2827.532
-       angleX -0.969
-       angleY 200.003
-       angleZ -0.201
+       coords -209.109 -332.921 -2829.506
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF7271F}" {
+         StartPoint -2.585 20.027 1.039
+         EndPoint -66.251 19.899 -111.115
+        }
+        Cable "{6B2B3E8B5EF726BC}" {
+         StartPoint -3.27 16.458 1.384
+         EndPoint -66.897 16.331 -110.688
+        }
+        Cable "{6B2B3E8B5EF726DE}" {
+         StartPoint -2.495 12.948 1.053
+         EndPoint -66.263 12.82 -111.236
+        }
+        Cable "{6B2B3E8B5EF72676}" {
+         StartPoint 2.026 20.089 -1.093
+         EndPoint -62.212 19.952 -114.196
+        }
+        Cable "{6B2B3E8B5EF72591}" {
+         StartPoint 2.811 16.539 -1.428
+         EndPoint -61.57 16.401 -114.751
+        }
+        Cable "{6B2B3E8B5EF725CF}" {
+         StartPoint 2.134 13.009 -1.088
+         EndPoint -62.208 12.873 -114.329
+        }
+       }
       }
       {
-       _layer 6
-       coords -269.739 -333.02 -2938.918
-       angleX 1.116
-       angleY 225.077
-       angleZ 1.429
+       coords -273.353 -333.052 -2942.522
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF723C7}" {
+         StartPoint -2.007 20.03 1.901
+         EndPoint -93.989 19.658 -89.534
+        }
+        Cable "{6B2B3E8B5EF7236A}" {
+         StartPoint -2.653 16.462 2.329
+         EndPoint -94.535 16.082 -89.044
+        }
+        Cable "{6B2B3E8B5EF72284}" {
+         StartPoint -2.02 12.951 1.78
+         EndPoint -93.944 12.58 -89.692
+        }
+        Cable "{6B2B3E8B5EF72225}" {
+         StartPoint 2.031 20.083 -1.179
+         EndPoint -90.401 19.768 -93.13
+        }
+        Cable "{6B2B3E8B5EF721B3}" {
+         StartPoint 2.673 16.532 -1.735
+         EndPoint -89.803 16.227 -93.786
+        }
+        Cable "{6B2B3E8B5EF721D3}" {
+         StartPoint 2.035 13.005 -1.313
+         EndPoint -90.342 12.691 -93.302
+        }
+       }
       }
       {
-       _layer 6
-       coords -361.785 -333.393 -3030.716
-       angleX 0.818
-       angleY 225.077
-       angleZ -0.184
+       coords -365.4 -333.393 -3034.322
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF72FFD}" {
+         StartPoint -1.941 19.999 2.265
+         EndPoint -94.217 20.724 -89.803
+        }
+        Cable "{6B2B3E8B5EF72F04}" {
+         StartPoint -2.487 16.422 2.755
+         EndPoint -94.722 17.148 -89.265
+        }
+        Cable "{6B2B3E8B5EF72EA4}" {
+         StartPoint -1.896 12.921 2.107
+         EndPoint -94.091 13.645 -89.866
+        }
+        Cable "{6B2B3E8B5EF72EC4}" {
+         StartPoint 1.646 20.109 -1.33
+         EndPoint -90.631 20.827 -93.399
+        }
+        Cable "{6B2B3E8B5EF72E59}" {
+         StartPoint 2.244 16.568 -1.986
+         EndPoint -89.993 17.284 -94.008
+        }
+        Cable "{6B2B3E8B5EF72DF6}" {
+         StartPoint 1.705 13.031 -1.502
+         EndPoint -90.491 13.748 -93.477
+        }
+       }
       }
       {
-       _layer 6
-       coords -453.831 -332.619 -3122.513
-       angleX 0.388
-       angleY 225.077
-       angleZ 1.301
+       coords -457.448 -332.673 -3126.121
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF72B88}" {
+         StartPoint -2.169 20.004 1.997
+         EndPoint -93.204 18.486 -89.826
+        }
+        Cable "{6B2B3E8B5EF72B1F}" {
+         StartPoint -2.674 16.428 2.535
+         EndPoint -93.814 14.939 -89.214
+        }
+        Cable "{6B2B3E8B5EF72ABA}" {
+         StartPoint -2.043 12.925 1.934
+         EndPoint -93.382 11.408 -89.831
+        }
+        Cable "{6B2B3E8B5EF72AD5}" {
+         StartPoint 1.417 20.107 -1.6
+         EndPoint -89.922 18.413 -93.702
+        }
+        Cable "{6B2B3E8B5EF72A74}" {
+         StartPoint 2.055 16.564 -2.208
+         EndPoint -89.484 14.843 -94.326
+        }
+        Cable "{6B2B3E8B5EF729CF}" {
+         StartPoint 1.557 13.029 -1.677
+         EndPoint -90.086 11.335 -93.722
+        }
+       }
       }
       {
-       _layer 6
-       coords -545.877 -334.073 -3214.311
-       angleX 0.202
-       angleY 225.077
-       angleZ 1.478
+       coords -549.496 -334.278 -3217.921
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF7171B}" {
+         StartPoint -1.156 20.09 1.974
+         EndPoint -107.482 19.782 -73.624
+        }
+        Cable "{6B2B3E8B5EF716BB}" {
+         StartPoint -1.766 16.543 2.585
+         EndPoint -107.87 16.213 -72.959
+        }
+        Cable "{6B2B3E8B5EF716C1}" {
+         StartPoint -1.334 13.013 1.969
+         EndPoint -107.35 12.703 -73.622
+        }
+        Cable "{6B2B3E8B5EF71679}" {
+         StartPoint 2.126 20.018 -1.902
+         EndPoint -104.614 19.841 -77.817
+        }
+        Cable "{6B2B3E8B5EF71591}" {
+         StartPoint 2.564 16.447 -2.527
+         EndPoint -104.087 16.292 -78.488
+        }
+        Cable "{6B2B3E8B5EF715CE}" {
+         StartPoint 1.962 12.94 -1.923
+         EndPoint -104.471 12.763 -77.831
+        }
+       }
       }
       {
-       _layer 6
-       coords -650.486 -333.785 -3290.61
-       angleX -0.501
-       angleY 236.859
-       angleZ -0.966
+       coords -655.155 -334.522 -3293.659
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF713CB}" {
+         StartPoint -1.823 20.027 2.113
+         EndPoint -88.079 17.027 -55.041
+        }
+        Cable "{6B2B3E8B5EF7137C}" {
+         StartPoint -2.211 16.458 2.779
+         EndPoint -88.864 13.473 -54.752
+        }
+        Cable "{6B2B3E8B5EF7129D}" {
+         StartPoint -1.691 12.948 2.116
+         EndPoint -88.158 9.948 -55.072
+        }
+        Cable "{6B2B3E8B5EF71230}" {
+         StartPoint 1.045 20.086 -2.079
+         EndPoint -83.378 16.99 -56.968
+        }
+        Cable "{6B2B3E8B5EF7126D}" {
+         StartPoint 1.572 16.536 -2.751
+         EndPoint -82.664 13.424 -57.293
+        }
+        Cable "{6B2B3E8B5EF71188}" {
+         StartPoint 1.188 13.007 -2.093
+         EndPoint -83.44 9.91 -57.007
+        }
+       }
       }
       {
-       _layer 6
        coords -741.083 -337.572 -3349.762
-       angleX -0.291
-       angleY 166.919
-       angleZ 1.132
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF71F85}" {
+         StartPoint -2.151 20.077 1.062
+         EndPoint 21.74 41.665 -104.455
+        }
+        Cable "{6B2B3E8B5EF71F24}" {
+         StartPoint -2.936 16.524 1.352
+         EndPoint 20.926 38.108 -104.587
+        }
+        Cable "{6B2B3E8B5EF71F47}" {
+         StartPoint -2.23 12.998 1.031
+         EndPoint 21.685 34.585 -104.377
+        }
+        Cable "{6B2B3E8B5EF71EFF}" {
+         StartPoint 2.549 20.04 -0.865
+         EndPoint 26.704 41.645 -103.377
+        }
+        Cable "{6B2B3E8B5EF71E01}" {
+         StartPoint 3.264 16.474 -1.189
+         EndPoint 27.473 38.082 -103.165
+        }
+        Cable "{6B2B3E8B5EF71DB8}" {
+         StartPoint 2.488 12.96 -0.903
+         EndPoint 26.669 34.565 -103.295
+        }
+       }
       }
       {
-       _layer 6
        coords -716.99 -315.976 -3453.451
-       angleX -0.848
-       angleY 168.561
-       angleZ 0.814
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF71C58}" {
+         StartPoint -2.353 20.068 -0.766
+         EndPoint 20.438 25.335 -112.903
+        }
+        Cable "{6B2B3E8B5EF71BEB}" {
+         StartPoint -3.167 16.512 -0.898
+         EndPoint 19.601 21.783 -113.009
+        }
+        Cable "{6B2B3E8B5EF71B0A}" {
+         StartPoint -2.408 12.989 -0.688
+         EndPoint 20.341 18.257 -112.792
+        }
+        Cable "{6B2B3E8B5EF71AA0}" {
+         StartPoint 2.611 20.048 0.312
+         EndPoint 25.414 25.29 -111.879
+        }
+        Cable "{6B2B3E8B5EF71ADD}" {
+         StartPoint 3.38 16.486 0.524
+         EndPoint 26.163 21.723 -111.659
+        }
+        Cable "{6B2B3E8B5EF71A61}" {
+         StartPoint 2.575 12.969 0.394
+         EndPoint 25.336 18.211 -111.764
+        }
+       }
       }
       {
-       _layer 6
        coords -694.313 -310.719 -3565.522
-       angleX -0.603
-       angleY 168.201
-       angleZ 1.234
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF71875}" {
+         StartPoint -2.239 20.079 -0.832
+         EndPoint 22.748 14.08 -121.295
+        }
+        Cable "{6B2B3E8B5EF70793}" {
+         StartPoint -3.076 16.527 -0.938
+         EndPoint 21.961 10.519 -121.124
+        }
+        Cable "{6B2B3E8B5EF707CB}" {
+         StartPoint -2.336 13 -0.721
+         EndPoint 22.768 7.001 -121.182
+        }
+        Cable "{6B2B3E8B5EF70767}" {
+         StartPoint 2.737 20.033 0.192
+         EndPoint 27.777 14.09 -122.016
+        }
+        Cable "{6B2B3E8B5EF70699}" {
+         StartPoint 3.486 16.467 0.412
+         EndPoint 28.594 10.532 -122.075
+        }
+        Cable "{6B2B3E8B5EF7062B}" {
+         StartPoint 2.659 12.955 0.307
+         EndPoint 27.816 7.011 -121.907
+        }
+       }
       }
       {
-       _layer 6
        coords -668.966 -316.692 -3686.863
-       angleX 0.58
-       angleY 211.951
-       angleZ -0.366
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF704C8}" {
+         StartPoint -2.599 20.052 0.046
+         EndPoint -99.404 136.902 -154.789
+        }
+        Cable "{6B2B3E8B5EF7046F}" {
+         StartPoint -3.385 16.491 0.217
+         EndPoint -100.015 133.34 -154.269
+        }
+        Cable "{6B2B3E8B5EF703F0}" {
+         StartPoint -2.579 12.973 0.159
+         EndPoint -99.5 129.824 -154.9
+        }
+        Cable "{6B2B3E8B5EF70312}" {
+         StartPoint 2.43 20.062 -0.675
+         EndPoint -95.855 136.918 -158.423
+        }
+        Cable "{6B2B3E8B5EF70F10}" {
+         StartPoint 3.247 16.504 -0.734
+         EndPoint -95.334 133.361 -159.062
+        }
+        Cable "{6B2B3E8B5EF70E81}" {
+         StartPoint 2.469 12.983 -0.566
+         EndPoint -95.937 129.839 -158.548
+        }
+       }
       }
       {
-       _layer 6
        coords -766.848 -199.837 -3843.803
-       angleX -1.279
-       angleY 237.262
-       angleZ 0.641
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF70CC6}" {
+         StartPoint -1.522 20.048 2.151
+         EndPoint -111.294 21.272 -68.004
+        }
+        Cable "{6B2B3E8B5EF70C60}" {
+         StartPoint -2.133 16.486 2.671
+         EndPoint -111.63 17.696 -67.352
+        }
+        Cable "{6B2B3E8B5EF70B8B}" {
+         StartPoint -1.618 12.969 2.04
+         EndPoint -111.098 14.195 -68.053
+        }
+        Cable "{6B2B3E8B5EF70B29}" {
+         StartPoint 2.027 20.063 -1.483
+         EndPoint -108.549 21.385 -72.277
+        }
+        Cable "{6B2B3E8B5EF70B4A}" {
+         StartPoint 2.548 16.507 -2.122
+         EndPoint -108.01 17.845 -72.988
+        }
+        Cable "{6B2B3E8B5EF70AE4}" {
+         StartPoint 1.945 12.985 -1.608
+         EndPoint -108.342 14.309 -72.343
+        }
+       }
       }
       {
-       _layer 6
-       coords -876.196 -198.56 -3914.107
-       angleX -0.943
-       angleY 237.262
-       angleZ -0.367
+       coords -876.197 -198.56 -3914.107
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF708C1}" {
+         StartPoint -1.945 19.995 2.3
+         EndPoint -98.68 19.845 -60.802
+        }
+        Cable "{6B2B3E8B5EF70866}" {
+         StartPoint -2.281 16.418 2.953
+         EndPoint -99.219 16.299 -60.118
+        }
+        Cable "{6B2B3E8B5EF7F780}" {
+         StartPoint -1.748 12.917 2.251
+         EndPoint -98.891 12.768 -60.793
+        }
+        Cable "{6B2B3E8B5EF7F72F}" {
+         StartPoint 0.8 20.108 -1.973
+         EndPoint -95.949 19.765 -65.085
+        }
+        Cable "{6B2B3E8B5EF7F74E}" {
+         StartPoint 1.339 16.567 -2.683
+         EndPoint -95.617 16.194 -65.767
+        }
+        Cable "{6B2B3E8B5EF7F6E4}" {
+         StartPoint 1.007 13.031 -2.039
+         EndPoint -96.149 12.688 -65.092
+        }
+       }
       }
       {
-       _layer 6
        coords -974.095 -198.806 -3977.049
-       angleX -1.135
-       angleY 237.651
-       angleZ 1.474
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF7F4F9}" {
+         StartPoint -0.782 20.091 2.14
+         EndPoint -98.26 10.915 -58.773
+        }
+        Cable "{6B2B3E8B5EF7F403}" {
+         StartPoint -1.321 16.546 2.823
+         EndPoint -98.742 7.341 -58.201
+        }
+        Cable "{6B2B3E8B5EF7F3BD}" {
+         StartPoint -0.993 13.014 2.149
+         EndPoint -98.307 3.837 -58.953
+        }
+        Cable "{6B2B3E8B5EF7F3DA}" {
+         StartPoint 1.949 20.012 -2.143
+         EndPoint -95.371 11.009 -62.95
+        }
+        Cable "{6B2B3E8B5EF7F371}" {
+         StartPoint 2.281 16.44 -2.826
+         EndPoint -94.931 7.465 -63.711
+        }
+        Cable "{6B2B3E8B5EF7F280}" {
+         StartPoint 1.748 12.934 -2.151
+         EndPoint -95.407 3.932 -63.146
+        }
+       }
       }
       {
-       _layer 6
        coords -1071.028 -207.897 -4038.443
-       angleX -0.319
-       angleY 233.059
-       angleZ 0.634
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF7F091}" {
+         StartPoint -1.327 20.006 2.621
+         EndPoint -80.302 24.28 -56.655
+        }
+        Cable "{6B2B3E8B5EF7F031}" {
+         StartPoint -1.809 16.432 3.193
+         EndPoint -80.78 20.703 -56.101
+        }
+        Cable "{6B2B3E8B5EF7F05A}" {
+         StartPoint -1.374 12.928 2.441
+         EndPoint -80.354 17.204 -56.877
+        }
+        Cable "{6B2B3E8B5EF7FFFE}" {
+         StartPoint 1.562 20.1 -1.556
+         EndPoint -77.451 24.398 -60.858
+        }
+        Cable "{6B2B3E8B5EF7FF00}" {
+         StartPoint 2.002 16.556 -2.317
+         EndPoint -77.019 20.859 -61.644
+        }
+        Cable "{6B2B3E8B5EF7FEA1}" {
+         StartPoint 1.526 13.022 -1.752
+         EndPoint -77.491 17.323 -61.096
+        }
+       }
       }
       {
-       _layer 6
        coords -1150.034 -203.606 -4097.851
-       angleX -1.472
-       angleY 238.702
-       angleZ -0.346
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF7FCB4}" {
+         StartPoint -1.296 19.99 2.752
+         EndPoint -156.703 7.778 -92.142
+        }
+        Cable "{6B2B3E8B5EF7FCD5}" {
+         StartPoint -1.774 16.413 3.307
+         EndPoint -157.135 4.213 -91.484
+        }
+        Cable "{6B2B3E8B5EF7FC7E}" {
+         StartPoint -1.347 12.914 2.531
+         EndPoint -156.72 0.699 -92.195
+        }
+        Cable "{6B2B3E8B5EF7FB9A}" {
+         StartPoint 1.555 20.108 -1.45
+         EndPoint -154.03 7.812 -96.462
+        }
+        Cable "{6B2B3E8B5EF7FB30}" {
+         StartPoint 1.987 16.569 -2.236
+         EndPoint -153.61 4.257 -97.182
+        }
+        Cable "{6B2B3E8B5EF7FB5E}" {
+         StartPoint 1.515 13.032 -1.688
+         EndPoint -154.037 0.732 -96.532
+        }
+       }
       }
       {
-       _layer 6
        coords -1305.435 -215.87 -4192.328
-       angleX 1.142
-       angleY 237.817
-       angleZ 0.698
+       Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
+       Cables {
+        Cable "{6B2B3E8B5EF7E406}" {
+         StartPoint -1.302 20.043 2.335
+         EndPoint -103.171 9.58 -53.077
+        }
+        Cable "{6B2B3E8B5EF7E3F4}" {
+         StartPoint -1.734 16.478 2.993
+         EndPoint -101.333 9.58 -55.997
+        }
+        Cable "{6B2B3E8B5EF7E306}" {
+         StartPoint -1.319 12.963 2.282
+         EndPoint -99.416 9.58 -59.043
+        }
+        Cable "{6B2B3E8B5EF7E2AC}" {
+         StartPoint 1.371 20.076 -1.985
+         EndPoint -92.492 9.58 -70.046
+        }
+        Cable "{6B2B3E8B5EF7E221}" {
+         StartPoint 1.791 16.521 -2.705
+         EndPoint -94.409 9.58 -66.999
+        }
+        Cable "{6B2B3E8B5EF7E245}" {
+         StartPoint 1.364 12.996 -2.055
+         EndPoint -96.241 9.58 -64.088
+        }
+       }
+      }
+     }
+     $grp SCR_PowerPole : "{A48B523811F5FE6A}PrefabLibrary/DefaultLibrary/Infrastructure/Powerline/PowerLine_EHV_01_pole.et" {
+      {
+       coords -1173.31 -333.841 2591.028
+       angles -1.436 137.245 0.787
+      }
+      {
+       coords -1116.925 -283.163 2531.684
+       angles -0.421 138.953 1.2
+      }
+      {
+       coords -912.292 -246.614 2278.25
+       angles -0.282 140.027 0.422
+      }
+      {
+       coords -835.669 -211.941 2190.307
+       angles 0.841 138.945 -1.441
+      }
+      {
+       coords -669.895 -191.945 1999.911
+       angles -0.741 139.288 -0.247
+      }
+      {
+       coords -592.727 -175.706 1909.166
+       angles 0.528 156.876 -1.179
+      }
+      {
+       coords -551.019 -166.218 1514.182
+       angles -0.593 159.472 -0.204
+      }
+      {
+       coords -456.706 -111.118 1383.746
+       angles 1.08 144.483 0.709
+      }
+      {
+       coords -392.944 -83.499 1293.27
+       angles -0.638 144.363 0.33
+      }
+      {
+       coords -200.224 -75.956 1028.854
+       angles 0.511 161.864 -1.379
+      }
+      {
+       coords -199.504 -94.705 750.876
+       angles 1.107 190.856 -0.625
+      }
+      {
+       coords -304.083 -51.734 491.587
+       angles 0.356 177.253 -0.337
+      }
+      {
+       coords -167.458 -42.508 225.36
+       angles 0.682 147.94 0.243
+      }
+      {
+       coords 2.888 0.94 -0.62
+       angles -0.106 143.311 0.867
+      }
+      {
+       coords 113.064 100.195 -150.439
+       angles -0.1 153.411 -0.74
+      }
+      {
+       coords 143.273 102.943 -243.407
+       angles 0.348 161.069 -0.557
+      }
+      {
+       coords 192.589 76.867 -379.827
+       angles -0.024 163.068 0.753
+      }
+      {
+       coords 220.702 82.957 -492.32
+       angles -0.686 166.661 -0.605
+      }
+      {
+       coords 249.259 74.869 -619.599
+       angles 0.042 173.687 -0.61
+      }
+      {
+       coords 249.216 75.643 -904.747
+       angles -0.904 178.304 0.363
+      }
+      {
+       coords 257.491 36.674 -1041.29
+       angles 1.004 176.247 0.479
+      }
+      {
+       coords 270.238 -28.442 -1221.601
+       angles 0.207 175.859 1.021
+      }
+      {
+       coords 278.339 -69.786 -1330.908
+       angles -1.281 174.378 0.302
+      }
+      {
+       coords 300.816 -164.738 -1511.818
+       angles 0.717 172.72 -0.12
+      }
+      {
+       coords 315.113 -213.928 -1620.821
+       angles -0.035 181.353 0.098
+      }
+      {
+       coords 290.636 -274.639 -1757.629
+       angles -0.295 194.504 -1.161
+      }
+      {
+       coords 241.082 -317.746 -1904.449
+       angles 0.16 195.248 -0.23
+      }
+      {
+       coords 205.131 -329.386 -2074.115
+       angles 1.494 200.028 1.328
+      }
+      {
+       coords 102.228 -331.765 -2267.041
+       angles 1.308 202.747 -0.078
+      }
+      {
+       coords 63.311 -332.919 -2391.08
+       angles 0.921 207.152 1.387
+      }
+      {
+       coords -14.716 -333.222 -2495.06
+       angles 0.139 216.885 0.317
+      }
+      {
+       coords -92.742 -332.915 -2599.039
+       angles 0.342 215.231 0.523
+      }
+      {
+       coords -164.639 -333.101 -2707.348
+       angles 0.91 206.79 -0.657
+      }
+      {
+       coords -209.109 -332.921 -2829.506
+       angles -0.405 204.81 0.692
+      }
+      {
+       coords -273.353 -333.052 -2942.522
+       angles 0.841 217.347 0.598
+      }
+      {
+       coords -365.4 -333.393 -3034.322
+       angles 0.645 225.077 1.243
+      }
+      {
+       coords -457.448 -332.673 -3126.121
+       angles -0.36 225.077 1.16
+      }
+      {
+       coords -549.496 -334.278 -3217.921
+       angles 1.123 229.723 -0.818
+      }
+      {
+       coords -655.155 -334.522 -3293.659
+       angles -0.889 235.613 0.668
+      }
+      {
+       coords -741.083 -337.572 -3349.762
+       angles 0.476 202.284 -0.42
+      }
+      {
+       coords -716.99 -315.976 -3453.451
+       angles -0.712 167.748 -0.223
+      }
+      {
+       coords -694.313 -310.719 -3565.522
+       angles -1.039 168.381 -0.513
+      }
+      {
+       coords -668.966 -316.692 -3686.863
+       angles -0.923 188.163 0.111
+      }
+      {
+       coords -766.848 -199.837 -3843.803
+       angles 1.182 225.684 0.178
+      }
+      {
+       coords -876.197 -198.56 -3914.107
+       angles -1.123 237.262 1.278
+      }
+      {
+       coords -974.095 -198.806 -3977.049
+       angles 1.402 237.456 -0.9
+      }
+      {
+       coords -1071.028 -207.897 -4038.443
+       angles 1.141 235.353 1.06
+      }
+      {
+       coords -1150.034 -203.606 -4097.851
+       angles 1.35 235.879 1.332
+      }
+      {
+       coords -1305.435 -215.87 -4192.328
+       angles 0.346 238.259 0.374
       }
      }
     }
@@ -2310,13 +2149,12 @@ $grp PolylineShapeEntity {
   }
   LineColor 0 0.497 0.831 0
   {
-   SCR_PowerlineGeneratorEntity : "{C28064571B2BCC59}PrefabLibrary/Generators/Powerlines/PG_PowerLine_EHV_01.et" {
+   SCR_PowerlineGeneratorEntity : "{C28064571B2BCC59}PrefabLibrary/DefaultLibrary/Generators/Powerlines/PG_PowerLine_EHV_01.et" {
+    Flags 0x100003 0
     coords 0 0 0
-    Flags 1048579
     {
      $grp PowerlineEntity {
       {
-       _layer 6
        coords 85.457 15.683 178.156
        Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
        Cables {
@@ -2347,7 +2185,6 @@ $grp PolylineShapeEntity {
        }
       }
       {
-       _layer 6
        coords 45.527 9.022 567.974
        Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
        Cables {
@@ -2378,7 +2215,6 @@ $grp PolylineShapeEntity {
        }
       }
       {
-       _layer 6
        coords -26.239 -7.203 660.428
        Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
        Cables {
@@ -2409,7 +2245,6 @@ $grp PolylineShapeEntity {
        }
       }
       {
-       _layer 6
        coords -191.763 -40.256 847.172
        Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
        Cables {
@@ -2440,7 +2275,6 @@ $grp PolylineShapeEntity {
        }
       }
       {
-       _layer 6
        coords -271.663 -70.786 938.087
        Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
        Cables {
@@ -2471,7 +2305,6 @@ $grp PolylineShapeEntity {
        }
       }
       {
-       _layer 6
        coords -486.345 -107.378 1195.888
        Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
        Cables {
@@ -2502,7 +2335,6 @@ $grp PolylineShapeEntity {
        }
       }
       {
-       _layer 6
        coords -536.754 -154.742 1243.416
        Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
        Cables {
@@ -2533,7 +2365,6 @@ $grp PolylineShapeEntity {
        }
       }
       {
-       _layer 6
        coords -536.754 -154.742 1243.416
        Material "{AA7D53B131495BB1}Assets/Structures/Infrastructure/Power/Powerlines/data/EHV_powerline_wire.emat"
        Cables {
@@ -2566,65 +2397,42 @@ $grp PolylineShapeEntity {
      }
      $grp SCR_PowerPole : "{5BC1688321A0EF60}Prefabs/Structures/Infrastructure/Power/TransformerStation110kV_E_01/TransformerStation110kV_E_01_double.et" {
       {
-       _layer 6
        coords 6.119 2.255 -23.894
-       angleY 205.254
+       angles 0 205.254 0
       }
       {
-       _layer 6
        coords -616.877 -189.557 1318.29
-       angleY 314.661
+       angles 0 314.661 0
       }
      }
-     $grp SCR_PowerPole : "{A48B523811F5FE6A}PrefabLibrary/Infrastructure/Powerline/PowerLine_EHV_01_pole.et" {
+     $grp SCR_PowerPole : "{A48B523811F5FE6A}PrefabLibrary/DefaultLibrary/Infrastructure/Powerline/PowerLine_EHV_01_pole.et" {
       {
-       _layer 6
        coords 82.83 -4.365 178.321
-       angleX 1.224
-       angleY 354.225
-       angleZ 0.162
+       angles 1.224 354.225 0.162
       }
       {
-       _layer 6
        coords 43.564 -11.055 566.584
-       angleX 0.32
-       angleY 322.015
-       angleZ -0.392
+       angles 0.32 322.015 -0.392
       }
       {
-       _layer 6
        coords -28.063 -27.229 658.312
-       angleX -1.091
-       angleY 318.611
-       angleZ 0.651
+       angles -1.091 318.611 0.651
       }
       {
-       _layer 6
        coords -193.431 -60.371 845.961
-       angleX 0.575
-       angleY 318.384
-       angleZ -1.393
+       angles 0.575 318.384 -1.393
       }
       {
-       _layer 6
        coords -273.702 -90.826 936.321
-       angleX -0.164
-       angleY 320.315
-       angleZ 0.449
+       angles -0.164 320.315 0.449
       }
       {
-       _layer 6
        coords -488.098 -127.486 1194.701
-       angleX 1.398
-       angleY 312.497
-       angleZ -1.368
+       angles 1.398 312.497 -1.368
       }
       {
-       _layer 6
        coords -539.116 -174.727 1241.445
-       angleX 0.844
-       angleY 314.661
-       angleZ 1.494
+       angles 0.844 314.661 1.494
       }
      }
     }

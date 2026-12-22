@@ -12,6 +12,16 @@ DestructionManager DestructionManager {
  coords 7833.725 1175.753 6418.464
  RegionalDestructionManagerPrefab "{6CE5A45F15803631}Prefabs/Systems/Destruction/RegionalDestructionManager.et"
 }
+GenericEntity RefSphere1 {
+ components {
+  MeshObject "{6B2B13885AD43AF0}" {
+   Object "{FF35BE9795BA3797}system/wbdata/Gizmo3D/sphere.xob"
+  }
+ }
+ Flags 0x100000 0
+ coords 3226.581 712.908 2771.627
+ scale 100
+}
 BasePreloadManager PreloadManager : "{104F8505FD1871EF}Prefabs/World/Game/PreloadManager.et" {
  coords 3052.121 687.255 2435.392
 }

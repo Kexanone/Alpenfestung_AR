@@ -1141,10 +1141,13 @@ $grp PolylineShapeEntity {
     Position -238.218 -20.227 -188.807
    }
    ShapePoint "{60612D6E8740B2C6}" {
-    Position -302.989 -23.122 -245.807
+    Position -302.744 -26.685 -245.426
    }
    ShapePoint "{60612D6E848A9A08}" {
-    Position -374.378 -35.539 -357.2
+    Position -374.923 -41.205 -356.563
+   }
+   ShapePoint "{6B2B3E8D6F8D7BD9}" {
+    Position -385.055 -41.776 -384.824
    }
   }
   LineColor 0 0 0 0
@@ -1153,130 +1156,110 @@ $grp PolylineShapeEntity {
     Flags 0x100003 0
     coords 0 0 0
     {
+     $grp GenericEntity : "{11A731FAF46040FC}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L25_5.et" {
+      {
+       coords -205.171 -19.044 -171.186
+       angles -1.792 -117.756 -5.332
+      }
+      {
+       coords -333.865 -33.523 -292.332
+       angles -5.912 -147.6 -2.906
+      }
+      {
+       coords -360.495 -38.556 -334.304
+       angles -5.756 -147.608 -2.905
+      }
+     }
+     $grp GenericEntity : "{23984E8F14085BF3}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L25_10.et" {
+      {
+       coords -90.258 -11.788 -92.855
+       angles -5.439 -124.952 -5.455
+      }
+      {
+       coords -306.483 -28.014 -250.914
+       angles -6.475 -145.051 -3.196
+      }
+     }
+     $grp GenericEntity : "{2B09C06FB63C0E74}Prefabs/Structures/Infrastructure/Rail/Old/railsN_40.et" {
+      {
+       coords -110.443 -14.108 -107.425
+       angles -3.901 -130.13 -4.946
+      }
+      {
+       coords -243.229 -21.358 -194.77
+       angles -3.88 -130.135 -4.68
+      }
+     }
      GenericEntity : "{4F56E45E805E3A97}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R25_10.et" {
-      coords -160.652 -17.528 -148.583
-      angles -1.787 -120.269 -5.281
+      coords -160.65 -17.526 -148.584
+      angles -1.789 -120.269 -5.281
+     }
+     $grp GenericEntity : "{A7EA934872E9F106}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R30_20.et" {
       {
-       GenericEntity : "{EF380F97E155CAB5}Prefabs/Structures/Infrastructure/Rail/Old/railsN_25.et" {
-        coords 0.758 -0.022 24.967
-        angles -0.505 5 0
-        {
-         GenericEntity : "{11A731FAF46040FC}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L25_5.et" {
-          coords -0.025 0.011 24.994
-          angles 0.268 -2.5 0
-          {
-           GenericEntity : "{CB243999E6BF9062}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L30_20.et" {
-            coords -0.95 0.046 32.504
-            angles 0.263 -7.5 0
-            {
-             GenericEntity : "{EF380F97E155CAB5}Prefabs/Structures/Infrastructure/Rail/Old/railsN_25.et" {
-              coords -0.651 0.023 12.432
-              angles 0.528 -5 0
-              {
-               GenericEntity : "{EF380F97E155CAB5}Prefabs/Structures/Infrastructure/Rail/Old/railsN_25.et" {
-                coords 0 0.017 25.005
-                angles 0.393 0 0
-                {
-                 GenericEntity : "{CB243999E6BF9062}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L30_20.et" {
-                  coords -0.434 -0.348 32.507
-                  angles -2 -5 0
-                  {
-                   GenericEntity : "{11A731FAF46040FC}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L25_5.et" {
-                    coords -0.675 -0.003 12.413
-                    angles -0.068 -7.5 0
-                    {
-                     GenericEntity : "{EF380F97E155CAB5}Prefabs/Structures/Infrastructure/Rail/Old/railsN_25.et" {
-                      coords -0.188 0.003 24.989
-                      angles 0.079 -2.5 0
-                      {
-                       GenericEntity : "{EF380F97E155CAB5}Prefabs/Structures/Infrastructure/Rail/Old/railsN_25.et" {
-                        coords 0 0.003 25.001
-                        angles 0.072 0 0
-                       }
-                      }
-                     }
-                    }
-                   }
-                  }
-                 }
-                }
-               }
-              }
-             }
-            }
-           }
-          }
-         }
-        }
-       }
+       coords 0.774 6.272 -6.341
+       angles -8.505 -165.16 0.253
+      }
+      {
+       coords -5.949 3.329 -24.917
+       angles -8.375 -155.051 -1.238
+      }
+      {
+       coords -15.831 0.452 -42.033
+       angles -8.125 -144.949 -2.684
+      }
+      {
+       coords -28.566 -2.359 -57.152
+       angles -8 -134.839 -4.064
+      }
+      {
+       coords -43.761 -5.125 -69.802
+       angles -7.873 -124.718 -5.404
+      }
+      {
+       coords -60.932 -7.951 -79.56
+       angles -8.355 -114.509 -6.713
       }
      }
-     GenericEntity : "{A7EA934872E9F106}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R30_20.et" {
-      coords 0.772 6.273 -6.341
-      angles -8.504 -165.16 0.252
+     $grp GenericEntity : "{AB80C533B87757D3}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R25_5.et" {
       {
-       GenericEntity : "{A7EA934872E9F106}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R30_20.et" {
-        coords 1.741 0.007 19.898
-        angles 0.042 10 0
-        {
-         GenericEntity : "{A7EA934872E9F106}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R30_20.et" {
-          coords 1.741 -0.016 19.896
-          angles -0.093 10 0
-          {
-           GenericEntity : "{A7EA934872E9F106}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R30_20.et" {
-            coords 1.741 -0.081 19.891
-            angles -0.466 10 0
-            {
-             GenericEntity : "{A7EA934872E9F106}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R30_20.et" {
-              coords 1.741 -0.122 19.887
-              angles -0.703 10 0
-              {
-               GenericEntity : "{A7EA934872E9F106}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R30_20.et" {
-                coords 1.741 -0.27 19.873
-                angles -1.549 10 0
-                {
-                 GenericEntity : "{CB243999E6BF9062}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L30_20.et" {
-                  coords 0.876 0.349 19.993
-                  angles 2 0 0
-                  {
-                   GenericEntity : "{23984E8F14085BF3}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L25_10.et" {
-                    coords -0.705 0.085 12.433
-                    angles 2 -10 0
-                    {
-                     GenericEntity : "{2B09C06FB63C0E74}Prefabs/Structures/Infrastructure/Rail/Old/railsN_40.et" {
-                      coords -0.371 0.086 24.998
-                      angles 2 -5 0
-                      {
-                       GenericEntity : "{AB80C533B87757D3}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R25_5.et" {
-                        coords -0.175 0.086 40.025
-                        angles 2 2.5 0
-                       }
-                      }
-                     }
-                    }
-                   }
-                  }
-                 }
-                }
-               }
-              }
-             }
-            }
-           }
-          }
-         }
-        }
-       }
+       coords -140.861 -16.76 -133.304
+       angles -1.69 -127.812 -5.103
+      }
+      {
+       coords -320.244 -30.844 -271.556
+       angles -6.231 -147.583 -2.908
+      }
+      {
+       coords -346.874 -36.105 -313.507
+       angles -5.664 -147.612 -2.905
       }
      }
-     GenericEntity : "{EF380F97E155CAB5}Prefabs/Structures/Infrastructure/Rail/Old/railsN_25.et" {
-      coords -338.501 -30.13 -302.378
-      angles -4.736 -145.153 -3.889
+     $grp GenericEntity : "{CB243999E6BF9062}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L30_20.et" {
       {
-       GenericEntity : "{11A731FAF46040FC}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L25_5.et" {
-        coords -0.025 0.008 24.994
-        angles 0.196 -2.5 0
-       }
+       coords -79.334 -10.412 -87.039
+       angles -6.369 -114.744 -6.683
+      }
+      {
+       coords -233.457 -20.436 -187.11
+       angles -4.123 -125.084 -5.062
+      }
+      {
+       coords -298.256 -26.647 -241.694
+       angles -6.144 -134.99 -4.333
+      }
+      {
+       coords -377.029 -41.518 -362.17
+       angles -4.087 -155.215 -2.12
+      }
+     }
+     $grp GenericEntity : "{EF380F97E155CAB5}Prefabs/Structures/Infrastructure/Rail/Old/railsN_25.et" {
+      {
+       coords -182.586 -18.258 -160.509
+       angles -1.825 -115.241 -5.417
+      }
+      {
+       coords -273.739 -24.067 -220.494
+       angles -3.93 -130.131 -4.68
       }
      }
     }
@@ -1557,6 +1540,195 @@ $grp PolylineShapeEntity {
    }
   }
  }
+ {
+  coords 2495.15 686 2099.184
+  Points {
+   ShapePoint "{6B2C36E3D16E581E}" {
+    Position -409.022 -13.631 -796.175
+   }
+   ShapePoint "{6B2C36E3D00BDA67}" {
+    Position -340.833 -12.467 -693.629
+   }
+   ShapePoint "{6B2C36E3D3D0517D}" {
+    Position -240.386 -11.705 -542.59
+   }
+   ShapePoint "{6B2C36E3DD51F40D}" {
+    Position -133.903 -11.762 -379.109
+   }
+   ShapePoint "{6B2C36E3DE455DD1}" {
+    Position -54.107 -12.267 -259.195
+   }
+   ShapePoint "{6B2C36EC76124B26}" {
+    Position 7.614 -11.455 -167.098
+   }
+   ShapePoint "{6B2C36EC71284167}" {
+    Position 60.71 -10.612 -82.96
+   }
+   ShapePoint "{60612D61D06D76A6}" {
+    Position 82.28 -7.32 -16.142
+   }
+   ShapePoint "{60612D61D06D6518}" {
+    Position 119.398 -6.423 64.1
+   }
+  }
+  LineColor 0 0 0 0
+  {
+   RER_RailGeneratorEntity : "{760B2E107433312C}Prefabs/WEGenerators/Railway/Old/RWG_OldRailwayHigh.et" {
+    Flags 0x100003 0
+    coords 0 0 0
+    {
+     $grp GenericEntity : "{11A731FAF46040FC}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L25_5.et" {
+      {
+       coords -150.218 -11.761 -406.929
+       angles -0.002 31.122 0
+      }
+      {
+       coords 38.953 -10.968 -118.511
+       angles 0.491 31.122 -0.029
+      }
+     }
+     GenericEntity : "{23984E8F14085BF3}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_L25_10.et" {
+      coords 51.66 -10.71 -96.997
+      angles 1.518 23.621 -0.093
+     }
+     $grp GenericEntity : "{2B09C06FB63C0E74}Prefabs/Structures/Infrastructure/Rail/Old/railsN_40.et" {
+      {
+       coords -393.821 -13.372 -773.315
+       angles 0.542 33.623 0
+      }
+      {
+       coords -330.148 -12.424 -677.56
+       angles 0.252 33.623 0
+      }
+      {
+       coords -294.156 -12.138 -623.435
+       angles 0.255 33.623 0
+      }
+      {
+       coords -244.324 -11.748 -548.495
+       angles -0.007 33.623 0
+      }
+      {
+       coords -222.176 -11.753 -515.187
+       angles -0.005 33.623 0
+      }
+      {
+       coords -172.341 -11.76 -440.244
+       angles -0.002 33.623 0
+      }
+      {
+       coords -124.371 -11.853 -364.169
+       angles -0.189 33.623 -0.008
+      }
+      {
+       coords -60.69 -12.146 -268.404
+       angles 0.204 33.623 -0.008
+      }
+      {
+       coords -24.698 -11.858 -214.276
+       angles 0.408 33.623 -0.008
+      }
+     }
+     $grp GenericEntity : "{AB80C533B87757D3}Prefabs/Structures/Infrastructure/Rail/Old/railsN_curve_R25_5.et" {
+      {
+       coords -137.618 -11.77 -385.359
+       angles -0.191 31.122 0
+      }
+      {
+       coords 69.135 -8.979 -50.235
+       angles 2.616 21.117 -0.123
+      }
+      {
+       coords 108.369 -6.805 41.671
+       angles 0.872 26.12 0.03
+      }
+     }
+     $grp GenericEntity : "{EF380F97E155CAB5}Prefabs/Structures/Infrastructure/Rail/Old/railsN_25.et" {
+      {
+       coords -407.663 -13.608 -794.131
+       angles 0.542 33.623 0
+      }
+      {
+       coords -371.673 -12.994 -740.008
+       angles 0.542 33.623 0
+      }
+      {
+       coords -357.831 -12.757 -719.191
+       angles 0.541 33.623 0
+      }
+      {
+       coords -343.99 -12.534 -698.378
+       angles 0.25 33.623 0
+      }
+      {
+       coords -307.999 -12.248 -644.253
+       angles 0.254 33.623 0
+      }
+      {
+       coords -272.008 -11.959 -590.127
+       angles 0.256 33.623 0
+      }
+      {
+       coords -258.165 -11.848 -569.31
+       angles 0.256 33.623 0
+      }
+      {
+       coords -200.027 -11.756 -481.879
+       angles -0.004 33.623 0
+      }
+      {
+       coords -186.184 -11.758 -461.061
+       angles -0.003 33.623 0
+      }
+      {
+       coords -102.222 -11.985 -330.861
+       angles -0.188 33.623 -0.008
+      }
+      {
+       coords -88.379 -12.067 -310.043
+       angles -0.187 33.623 -0.008
+      }
+      {
+       coords -74.535 -12.142 -289.224
+       angles -0.032 33.623 -0.008
+      }
+      {
+       coords -38.541 -11.998 -235.095
+       angles 0.313 33.623 -0.008
+      }
+      {
+       coords -2.549 -11.572 -180.969
+       angles 0.436 33.623 -0.008
+      }
+      {
+       coords 11.294 -11.381 -160.152
+       angles 0.461 33.623 -0.008
+      }
+      {
+       coords 25.136 -11.179 -139.334
+       angles 0.481 33.623 -0.008
+      }
+      {
+       coords 61.326 -10.013 -73.966
+       angles 2.346 18.615 -0.225
+      }
+      {
+       coords 78.482 -7.915 -27.109
+       angles 0.811 23.62 -0.008
+      }
+      {
+       coords 88.498 -7.56 -4.206
+       angles 0.85 23.62 -0.008
+      }
+      {
+       coords 98.514 -7.188 18.698
+       angles 0.878 23.62 -0.008
+      }
+     }
+    }
+   }
+  }
+ }
 }
 $grp SplineShapeEntity {
  {
@@ -1570,7 +1742,6 @@ $grp SplineShapeEntity {
   {
    RER_RailGeneratorEntity : "{760B2E107433312C}Prefabs/WEGenerators/Railway/Old/RWG_OldRailwayHigh.et" {
     Flags 0x100003 0
-    coords 0 0 0
    }
   }
  }
@@ -2357,7 +2528,7 @@ $grp SplineShapeEntity {
     Position -9.896 3.961 -25.092
    }
    ShapePoint "{60612D7443EF19F1}" {
-    Position -61.936 -7.817 -68.46
+    Position -62.037 -6.977 -68.481
     Data {
      SplinePointData SplinePointData {
       InTangent -105.101 -13.146 -21.267
@@ -2375,13 +2546,16 @@ $grp SplineShapeEntity {
     }
    }
    ShapePoint "{60612D744FCE1DC5}" {
-    Position -224.874 -18.855 -170.782
+    Position -224.902 -18.307 -170.801
    }
    ShapePoint "{60612D744CB67EA7}" {
-    Position -298.374 -21.713 -235.779
+    Position -298.095 -26.212 -235.452
    }
    ShapePoint "{60612D744AB71910}" {
-    Position -369.936 -32.136 -341.077
+    Position -369.936 -38.328 -341.077
+   }
+   ShapePoint "{6B2B3E8AAAD26766}" {
+    Position -387.374 -39.466 -380.355
    }
   }
   {
@@ -2525,6 +2699,16 @@ StaticModelEntity : "{0D3E53CF82073840}Prefabs/Structures/BuildingParts/Doors/Do
   }
  }
 }
+GenericEntity : "{1BA87B43288CD0FC}Prefabs/Structures/Infrastructure/Rail/New/railsN_turnout_L_new.et" {
+ coords 2615.048 679.569 2163.033
+ angles 0 33.028 0
+ {
+  GenericEntity : "{A3C9F8F6A0363667}Prefabs/Structures/Infrastructure/Rail/New/railsN_curve_L30_20_new.et" {
+   coords -5.615 0 31.304
+   angles 0 169.001 0
+  }
+ }
+}
 SCR_DestructibleBuildingEntity : "{25C8430C9EFB0CA9}Prefabs/Structures/Infrastructure/Rail/RailwayTunnelPortal/RailwayTunnelPortal.et" {
  coords 5865.595 0.835 4653.134
  angles 0 -170.286 0
@@ -2665,12 +2849,20 @@ $grp GenericEntity : "{4267D0951DA30B7D}Prefabs/Infrastructure/Railways/Railway 
   angles 0 -167.774 0
  }
  {
-  coords 4489.299 -0.011 4438.492
+  coords 4489.247 -0.009 4439.047
   angles 0 -95.337 0
  }
  {
-  coords 4446.099 0.023 4420.904
+  coords 4446.202 0.029 4420.308
   angles 0 80.167 0
+ }
+ {
+  coords 2707.768 0 2340.24
+  angles 0 -101.974 0
+ }
+ {
+  coords 2690.973 0 2326.397
+  angles 0 90.215 0
  }
 }
 $grp SCR_IndestructibleEnvironmentalEntity : "{533CDABD77C4C43E}Prefabs/Rocks/Granite/GraniteCliff_02.et" {
@@ -2796,6 +2988,16 @@ GenericEntity : "{83A56A2E7E84243E}Prefabs/Structures/Infrastructure/Rail/New/ra
  coords 4524.741 1019.287 4378.106
  angles -8.53 -77.043 0.523
 }
+SCR_DestructibleBuildingEntity : "{87637EF4459695E6}Prefabs/Structures/Commerical/Railwaystation.et" {
+ coords 2640.623 1.413 2238.508
+ angles 0 -60.792 0
+ {
+  GenericEntity : "{25B473F35DCBDA7A}Prefabs/Props/Civilian/ClockUniversal_01.et" {
+   coords -0.074 4.014 7.123
+   scale 3
+  }
+ }
+}
 SCR_DestructibleBuildingEntity : "{8A8A7A558772D718}Prefabs/Structures/Military/Bunkers/AirfieldBunker_E_01/AirfieldBunker_E_01_small.et" {
  components {
   RplComponent "{50A4E7C9B5728062}" {
@@ -2856,6 +3058,172 @@ $grp GenericEntity : "{A3C9F8F6A0363667}Prefabs/Structures/Infrastructure/Rail/N
 GenericEntity : "{A419F4547954DA05}Prefabs/Props/Construction/CableReel/CableReelWooden_01.et" {
  coords 3439.927 877.174 4019.566
 }
+$grp GenericEntity : "{A84A12E4E2723CFA}Prefabs/Structures/Infrastructure/Rail/New/platform_start_new.et" {
+ {
+  coords 2670.969 680 2268.824
+  angles 0 -157.228 0
+  {
+   GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+    coords 0 0 6.3
+    {
+     GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+      coords 0 0 5.4
+      {
+       GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+        coords 0 0 5.4
+        {
+         GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+          coords 0.188 0 5.387
+          angles 0 3.063 0
+          {
+           GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+            coords 0 0 5.4
+            {
+             GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+              coords 0 0 5.4
+              {
+               GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                coords 0.212 0 5.364
+                angles 0 3.236 0
+                {
+                 GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                  coords 0 0 5.4
+                  {
+                   GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                    coords 0 0 5.4
+                    {
+                     GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                      coords 0 0 5.394
+                      {
+                       GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                        coords 0.212 0 5.364
+                        angles 0 3.236 0
+                        {
+                         GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                          coords 0 0 5.4
+                          {
+                           GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                            coords 0 0 5.4
+                            {
+                             GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                              coords 0 0 5.4
+                              {
+                               GenericEntity : "{A84A12E4E2723CFA}Prefabs/Structures/Infrastructure/Rail/New/platform_start_new.et" {
+                                coords 0 0 4.8
+                                angles 0 180 0
+                               }
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2665.176 680 2271.603
+  angles 0 -156.576 0
+  {
+   GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+    coords 0 0 6.3
+    {
+     GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+      coords 0 0 5.4
+      {
+       GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+        coords 0 0 5.4
+        {
+         GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+          coords 0.188 0 5.387
+          angles 0 3.063 0
+          {
+           GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+            coords 0 0 5.4
+            {
+             GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+              coords 0 0 5.4
+              {
+               GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                coords 0.212 0 5.364
+                angles 0 3.236 0
+                {
+                 GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                  coords 0 0 5.4
+                  {
+                   GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                    coords 0 0 5.4
+                    {
+                     GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                      coords 0 0 5.394
+                      {
+                       GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                        coords 0.102 0 5.367
+                        angles 0 1.949 0
+                        {
+                         GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                          coords 0 0 5.4
+                          {
+                           GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                            coords 0 0 5.4
+                            {
+                             GenericEntity : "{79CBA4546D72F18B}Prefabs/Structures/Infrastructure/Rail/New/platform_segment_new.et" {
+                              coords 0 0 5.4
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2626.825 680.062 2200.033
+  angles 0 31.327 0
+ }
+}
 $grp GenericEntity : "{B09EE7A15155FEAC}Prefabs/Structures/Infrastructure/Rail/New/rails_passing_10_new.et" {
  {
   coords 3394.52 878.02 3957.82
@@ -2880,6 +3248,113 @@ $grp GenericEntity : "{B09EE7A15155FEAC}Prefabs/Structures/Infrastructure/Rail/N
     {
      coords 0 0 27
     }
+   }
+  }
+ }
+ {
+  coords 2701.557 680.149 2339.59
+  angles 0 -158.795 0
+  {
+   GenericEntity : "{2D7A41912BBD3DBB}Prefabs/Structures/Infrastructure/Rail/Old/rails_v_SP.et" {
+    coords 4.597 0 -23.396
+   }
+   GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
+    coords 0 0 18.821
+    {
+     GenericEntity : "{2C9CC27684410631}Prefabs/Structures/Infrastructure/Rail/New/rails_v_LB_RE_new.et" {
+      coords 0 0 32.869
+      {
+       GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
+        coords -4.562 0 15.615
+        {
+         GenericEntity : "{639CC5BB071E4933}Prefabs/Structures/Infrastructure/Rail/New/railsN_curve_R25_5_new.et" {
+          coords -0.158 -0.558 24.729
+          angles 0 3 0
+          {
+           GenericEntity : "{639CC5BB071E4933}Prefabs/Structures/Infrastructure/Rail/New/railsN_curve_R25_5_new.et" {
+            coords 0.204 0 24.733
+            angles 0 5 0
+            {
+             GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
+              coords 0.407 0.546 24.889
+              angles 0 3.113 0
+              {
+               GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
+                coords 0 0 24.862
+                {
+                 GenericEntity : "{5AD24E919D9083D4}Prefabs/Structures/Infrastructure/Rail/New/rails_linebreak_iron_new.et" {
+                  coords 0 0 20.933
+                  angles 0 180 0
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+     GenericEntity : "{A18F8F8A649BC7D3}Prefabs/Structures/Infrastructure/Rail/New/railsN_turnout_R_new.et" {
+      coords 0 -0.556 19.932
+      {
+       GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
+        coords 0 0.526 25
+        {
+         GenericEntity : "{639CC5BB071E4933}Prefabs/Structures/Infrastructure/Rail/New/railsN_curve_R25_5_new.et" {
+          coords -0.158 -0.558 24.729
+          angles 0 3 0
+          {
+           GenericEntity : "{639CC5BB071E4933}Prefabs/Structures/Infrastructure/Rail/New/railsN_curve_R25_5_new.et" {
+            coords 0.204 0 24.733
+            angles 0 5 0
+            {
+             GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
+              coords 0.407 0.546 24.889
+              angles 0 3.113 0
+              {
+               GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
+                coords 0 0 24.862
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+       GenericEntity : "{A3C9F8F6A0363667}Prefabs/Structures/Infrastructure/Rail/New/railsN_curve_L30_20_new.et" {
+        coords 5.345 0 31.889
+        angles 0 8.383 0
+        {
+         GenericEntity : "{639CC5BB071E4933}Prefabs/Structures/Infrastructure/Rail/New/railsN_curve_R25_5_new.et" {
+          coords -0.97 0 12.25
+          angles 0 -5.638 0
+          {
+           GenericEntity : "{639CC5BB071E4933}Prefabs/Structures/Infrastructure/Rail/New/railsN_curve_R25_5_new.et" {
+            coords 0.204 0 24.733
+            angles 0 5 0
+            {
+             GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
+              coords 0.383 0.571 24.677
+              angles 0 2.457 0
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+   GenericEntity : "{B09EE7A15155FEAC}Prefabs/Structures/Infrastructure/Rail/New/rails_passing_10_new.et" {
+    coords 0 0 9
    }
   }
  }

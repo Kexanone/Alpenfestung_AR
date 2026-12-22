@@ -2565,12 +2565,452 @@ $grp SplineShapeEntity {
    }
   }
  }
+ {
+  coords 2939.445 680.045 2307.801
+  Points {
+   ShapePoint "{6B2B3EA675876BF9}" {
+    Position 6.802 1.046 10.299
+   }
+   ShapePoint "{6B2B3EA67478894A}" {
+    Position -182.084 -0.483 -284.832
+   }
+  }
+  {
+   RoadGeneratorEntity : "{F49A6A9439B063BB}Prefabs/WEGenerators/Roads/Dirt/RG_TrailGravel_01.et" {
+    coords 107.289 3.162 19.655
+    AdjustHeightMap 0
+    {
+     RoadEntity {
+      ID "5262CB47BB2B3833"
+      SplinePoints {
+       ShapePoint "{5256DA7852E4536F}" {
+        Position -100.487 -2.116 -9.356
+       }
+       ShapePoint "{5256DA7852E450A5}" {
+        Position -289.373 -3.645 -304.487
+       }
+      }
+      IsClosedSpline 0
+      Width 1.75
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 3045.039 683.877 2227.776
+  Points {
+   ShapePoint "{6B2B3EA675876BF9}" {
+    Position 15.679 0 17.749
+   }
+   ShapePoint "{6B2B3EA67478894A}" {
+    Position -81.139 -3.931 -83.406
+   }
+   ShapePoint "{6B2B3EA7A0636162}" {
+    Position -116.604 -3.974 -109.533
+    Data {
+     SplinePointData SplinePointData {
+      InTangent -15.364 -0.017 -9.571
+      OutTangent -15.364 -0.017 -9.571
+     }
+    }
+   }
+   ShapePoint "{6B2B3EA7A639CAAF}" {
+    Position -145.708 -4.003 -127.663
+    Data {
+     SplinePointData SplinePointData {
+      InTangent -24.822 -0.073 -16.386
+      OutTangent -24.822 -0.073 -16.386
+     }
+    }
+   }
+   ShapePoint "{6B2B3EA7A70A2967}" {
+    Position -171.762 -4.126 -135.795
+   }
+  }
+  {
+   RoadGeneratorEntity : "{8E83BBD5CEC42A11}Prefabs/WEGenerators/Roads/Dirt/RG_Road_Dirt_01.et" {
+    coords 0 0 0
+    {
+     RoadEntity {
+      ID "523EAA80CAA6C6B5"
+      SplinePoints {
+       ShapePoint "{52346539D885C296}" {
+        Position 15.679 0 17.749
+       }
+       ShapePoint "{52346539D885C1A2}" {
+        Position -81.139 -3.931 -83.406
+       }
+       ShapePoint "{6B2B3EBA2CF6D600}" {
+        Position -116.604 -3.974 -109.533
+        Data {
+         SplinePointData "{00000000D8F1BA4F}" {
+          InTangent -15.364 -0.017 -9.571
+          OutTangent -15.364 -0.017 -9.571
+         }
+        }
+       }
+       ShapePoint "{6B2B3EBA2CF6DBD0}" {
+        Position -145.708 -4.003 -127.663
+        Data {
+         SplinePointData "{00000000D8F1BA4F}" {
+          InTangent -24.822 -0.073 -16.386
+          OutTangent -24.822 -0.073 -16.386
+         }
+        }
+       }
+       ShapePoint "{6B2B3EBA2CF6DA39}" {
+        Position -171.762 -4.126 -135.795
+       }
+      }
+      IsClosedSpline 0
+      Width 4
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 3064.805 684.331 2239.292
+  Points {
+   ShapePoint "{6B2B3EA675876BF9}" {
+    Position 1.166 1.264 6.155
+   }
+   ShapePoint "{6B2B3EA67478894A}" {
+    Position 12.636 -3.931 -7.407
+   }
+   ShapePoint "{6B2B3EB180B37483}" {
+    Position 7.177 0 -19.177
+   }
+  }
+  {
+   RoadGeneratorEntity : "{8E83BBD5CEC42A11}Prefabs/WEGenerators/Roads/Dirt/RG_Road_Dirt_01.et" {
+    coords 0 0 0
+    AdjustHeightMap 0
+    {
+     RoadEntity {
+      ID "523EAA80CAA6C6B5"
+      SplinePoints {
+       ShapePoint "{52346539D885C296}" {
+        Position 1.166 1.264 6.156
+       }
+       ShapePoint "{52346539D885C1A2}" {
+        Position 12.636 -3.931 -7.407
+       }
+       ShapePoint "{6B2B3EB180B3DC94}" {
+        Position 7.177 0 -19.177
+       }
+      }
+      IsClosedSpline 0
+      Width 4
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2948.994 680.322 2313.607
+  {
+   RoadGeneratorEntity : "{F49A6A9439B063BB}Prefabs/WEGenerators/Roads/Dirt/RG_TrailGravel_01.et" {
+    coords 107.289 3.162 19.655
+    AdjustHeightMap 0
+    {
+     RoadEntity {
+      ID "5262CB47BB2B3833"
+      IsClosedSpline 0
+      Width 1.75
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2928.848 680.036 2378.567
+  Points {
+   ShapePoint "{6B2B3EA675876BF9}" {
+    Position -3.321 -0.019 -4.526
+   }
+   ShapePoint "{6B2B3EA67478894A}" {
+    Position 8.439 -0.23 15.843
+   }
+   ShapePoint "{6B2B3EB122D50093}" {
+    Position 26.947 -0.195 39.415
+   }
+   ShapePoint "{6B2B3EB12305E3A9}" {
+    Position 47.305 -0.065 44.817
+   }
+   ShapePoint "{6B2B3EB1201D3AAC}" {
+    Position 59.23 0.095 51.171
+   }
+   ShapePoint "{6B2B3EB1423E537D}" {
+    Position 106.485 1.04 71.902
+   }
+   ShapePoint "{6B2B3EB147E20F80}" {
+    Position 131.913 1.708 80.722
+   }
+   ShapePoint "{6B2B3EB1442FD322}" {
+    Position 162.75 2.469 89.471
+   }
+   ShapePoint "{6B2B3EB17AC7E38D}" {
+    Position 215.592 2.878 92.485
+   }
+   ShapePoint "{6B2B3EB17B612596}" {
+    Position 245.119 3.339 94.171
+   }
+  }
+  {
+   RoadGeneratorEntity : "{F49A6A9439B063BB}Prefabs/WEGenerators/Roads/Dirt/RG_TrailGravel_01.et" {
+    coords 107.289 3.162 19.655
+    RoadClearance 2
+    {
+     RoadEntity {
+      ID "5262CB47BB2B3833"
+      SplinePoints {
+       ShapePoint "{5256DA7852E4536F}" {
+        Position -110.61 -3.181 -24.181
+       }
+       ShapePoint "{5256DA7852E450A5}" {
+        Position -98.85 -3.392 -3.812
+       }
+       ShapePoint "{6B2B3EB122D5829E}" {
+        Position -80.342 -3.357 19.76
+       }
+       ShapePoint "{6B2B3EB12304575E}" {
+        Position -59.984 -3.227 25.162
+       }
+       ShapePoint "{6B2B3EB1201DA88E}" {
+        Position -48.059 -3.067 31.516
+       }
+       ShapePoint "{6B2B3EB1423D7B63}" {
+        Position -0.804 -2.122 52.247
+       }
+       ShapePoint "{6B2B3EB147E1420C}" {
+        Position 24.624 -1.454 61.067
+       }
+       ShapePoint "{6B2B3EB1442E3B7B}" {
+        Position 55.461 -0.693 69.816
+       }
+       ShapePoint "{6B2B3EB17AC63F96}" {
+        Position 108.303 -0.284 72.83
+       }
+       ShapePoint "{6B2B3EB17B6187AF}" {
+        Position 137.83 0.177 74.516
+       }
+      }
+      IsClosedSpline 0
+      Width 1.75
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 3174.332 683.399 2469.386
+  Points {
+   ShapePoint "{6B2B3E8E374A589A}" {
+    Position -11.12 -0.808 60.235
+   }
+   ShapePoint "{6B2B3E8E36EC3441}" {
+    Position -6.097 -0.548 38.844
+   }
+   ShapePoint "{6B2B3E8E310CC2F9}" {
+    Position -3.25 -0.397 31.277
+   }
+   ShapePoint "{6B2B3EA67478894A}" {
+    Position -0.77 -0.257 22.288
+   }
+   ShapePoint "{6B2B3EA675876BF9}" {
+    Position -0.104 -0.036 5.616
+    Data {
+     SplinePointData SplinePointData {
+      InTangent 0.156 0.073 -7.812
+      OutTangent 0.156 0.073 -7.812
+     }
+    }
+   }
+   ShapePoint "{6B2B3E8E59C549D0}" {
+    Position -6.043 -0.114 3.219
+   }
+  }
+  {
+   RoadGeneratorEntity : "{F49A6A9439B063BB}Prefabs/WEGenerators/Roads/Dirt/RG_TrailGravel_01.et" {
+    coords 107.289 3.162 19.655
+    AdjustHeightMap 0
+    RoadClearance 2
+    {
+     RoadEntity {
+      ID "5262CB47BB2B3833"
+      SplinePoints {
+       ShapePoint "{5256DA7852E4536F}" {
+        Position -118.409 -3.97 40.58
+       }
+       ShapePoint "{5256DA7852E450A5}" {
+        Position -113.386 -3.71 19.189
+       }
+       ShapePoint "{6B2B3E8E310B2B2C}" {
+        Position -110.539 -3.559 11.622
+       }
+       ShapePoint "{6B2B3E8E36ECA9F6}" {
+        Position -108.059 -3.419 2.633
+       }
+       ShapePoint "{6B2B3E8E374AB0F3}" {
+        Position -107.393 -3.198 -14.039
+        Data {
+         SplinePointData "{00000000D8F1BA4F}" {
+          InTangent 0.156 0.073 -7.812
+          OutTangent 0.156 0.073 -7.812
+         }
+        }
+       }
+       ShapePoint "{6B2B3E8E59C5DB31}" {
+        Position -113.332 -3.276 -16.436
+       }
+      }
+      IsClosedSpline 0
+      Width 1.75
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 3164.79 685.997 2301.889
+  Points {
+   ShapePoint "{6B2B3E8CD9AEB441}" {
+    Position 9.494 -2.672 175.612
+   }
+   ShapePoint "{6B2B3E8CDB1C1611}" {
+    Position 10.548 -2.194 147.56
+   }
+   ShapePoint "{6B2B3E8CDAEE54DF}" {
+    Position 11.342 -1.88 127.195
+   }
+   ShapePoint "{6B2B3E8CA5D85FF1}" {
+    Position 11.627 -1.257 105.972
+   }
+   ShapePoint "{6B2B3E8CA4DF1409}" {
+    Position 11.504 -0.804 87.214
+   }
+   ShapePoint "{6B2B3E8CA7FEADB8}" {
+    Position 10.998 -0.479 67.972
+   }
+   ShapePoint "{6B2B3E8CA6F5742D}" {
+    Position 10.698 0.671 49.465
+   }
+   ShapePoint "{6B2B3E8CA0AB317B}" {
+    Position 9.208 1.064 34.944
+   }
+   ShapePoint "{6B2B3E8CADECDFB4}" {
+    Position 8.51 1.065 22.252
+   }
+   ShapePoint "{6B2B3E8CACF29BD6}" {
+    Position 4.409 -0.194 10.809
+   }
+   ShapePoint "{6B2B3E8E310CC2F9}" {
+    Position 0.865 -0.006 0.667
+   }
+   ShapePoint "{6B2B3E8E36EC3441}" {
+    Position -0.923 0.316 -6.531
+   }
+   ShapePoint "{6B2C28C4F79A3F3D}" {
+    Position -3.275 0.652 -10.173
+   }
+   ShapePoint "{6B2C28C4F7742C69}" {
+    Position -8.688 0.973 -14.505
+   }
+   ShapePoint "{6B2C28C4F5883F3D}" {
+    Position -16.876 1.065 -17.554
+   }
+   ShapePoint "{6B2C28C4EB1E9373}" {
+    Position -26.028 1.116 -19.806
+   }
+   ShapePoint "{6B2C28C4EE65596C}" {
+    Position -33.021 1.159 -20.924
+   }
+   ShapePoint "{6B2C28C4ECEF6CD1}" {
+    Position -43.48 1.096 -21.718
+   }
+   ShapePoint "{6B2C28C4EDD31CF2}" {
+    Position -54.289 0.441 -21.505
+   }
+  }
+  {
+   RoadGeneratorEntity : "{F49A6A9439B063BB}Prefabs/WEGenerators/Roads/Dirt/RG_TrailGravel_01.et" {
+    coords 107.289 3.162 19.655
+    RoadClearance 2
+    {
+     RoadEntity {
+      ID "5262CB47BB2B3833"
+      SplinePoints {
+       ShapePoint "{5256DA7852E4536F}" {
+        Position -97.795 -5.834 155.957
+       }
+       ShapePoint "{5256DA7852E450A5}" {
+        Position -96.741 -5.356 127.905
+       }
+       ShapePoint "{6B2B3E8CACF10DBE}" {
+        Position -95.947 -5.042 107.54
+       }
+       ShapePoint "{6B2B3E8CADEB2123}" {
+        Position -95.662 -4.419 86.317
+       }
+       ShapePoint "{6B2B3E8CA0ABBB6D}" {
+        Position -95.785 -3.966 67.559
+       }
+       ShapePoint "{6B2B3E8CA6F5C490}" {
+        Position -96.291 -3.641 48.317
+       }
+       ShapePoint "{6B2B3E8CA7FD1D6A}" {
+        Position -96.591 -2.491 29.81
+       }
+       ShapePoint "{6B2B3E8CA4DF86F5}" {
+        Position -98.081 -2.098 15.289
+       }
+       ShapePoint "{6B2B3E8CA5D8B4A8}" {
+        Position -98.779 -2.097 2.597
+       }
+       ShapePoint "{6B2B3E8CDAEED962}" {
+        Position -102.88 -3.356 -8.846
+       }
+       ShapePoint "{6B2B3E8CDB1B5725}" {
+        Position -106.425 -3.168 -18.988
+       }
+       ShapePoint "{6B2B3E8CD9AD20B2}" {
+        Position -108.212 -2.846 -26.186
+       }
+       ShapePoint "{6B2C28C4F79AB664}" {
+        Position -110.564 -2.51 -29.828
+       }
+       ShapePoint "{6B2C28C4F77496A6}" {
+        Position -115.977 -2.189 -34.16
+       }
+       ShapePoint "{6B2C28C4F588ACD4}" {
+        Position -124.165 -2.096 -37.209
+       }
+       ShapePoint "{6B2C28C4EB1D05F9}" {
+        Position -133.317 -2.046 -39.461
+       }
+       ShapePoint "{6B2C28C4EE65BE3C}" {
+        Position -140.31 -2.003 -40.579
+       }
+       ShapePoint "{6B2C28C4ECEFDA69}" {
+        Position -150.769 -2.066 -41.373
+       }
+       ShapePoint "{6B2C28C4EDD279C5}" {
+        Position -161.578 -2.721 -41.16
+       }
+      }
+      IsClosedSpline 0
+      Width 1.75
+     }
+    }
+   }
+  }
+ }
 }
 DecalEntity : "{47DAA77873B9320C}Prefabs/Decals/Markings/AF_Decal_CrossWalk_01.et" {
  coords 2940.001 0.005 4080.164
- angleX -89.98
- angleY 180
- angleZ -115.738
+ angles -89.98 180 -115.738
  scale 5
  {
   DecalEntity : "{47DAA77873B9320C}Prefabs/Decals/Markings/AF_Decal_CrossWalk_01.et" {
@@ -2580,20 +3020,30 @@ DecalEntity : "{47DAA77873B9320C}Prefabs/Decals/Markings/AF_Decal_CrossWalk_01.e
   $grp GenericEntity : "{BA2DBE572FF5FB8D}Prefabs/Structures/Signs/Warnings/SignPedCrossing_01_pole.et" {
    {
     coords 0.574 -0.5 0
-    angleX -90
-    angleY 90
-    angleZ 90
+    angles -90 90 90
     scale 0.2
    }
    {
     coords -1.512 0.48 -0.023
-    angleX 90
-    angleY 90
-    angleZ 90
+    angles 90 90 90
     scale 0.2
    }
   }
  }
+}
+SCR_DestructibleBuildingEntity : "{4D6D06CAD0439114}Prefabs/Structures/Cultural/Fountains/Fountain_01.et" {
+ coords 3085.67 0.129 2297.309
+ angles 0 -53.896 0
+ {
+  StaticModelEntity : "{F713FD9DE834D14C}Prefabs/Structures/Cultural/Statues/StatueStPeter_01.et" {
+   coords 0 2.238 0
+   angles 0 -180 0
+  }
+ }
+}
+SCR_DestructibleEntity : "{6DAB49CC150E7792}Prefabs/Structures/Cultural/Statues/MemorialTown_01/MemorialTown_01.et" {
+ coords 3082.178 -0.026 2275.832
+ angles 0 51.047 0
 }
 SCR_IndestructibleEnvironmentalEntity : "{6FDC70C8E32A8254}Prefabs/Rocks/Granite/GraniteStone_02.et" {
  coords 3156.95 0.095 3683.727
@@ -2601,54 +3051,60 @@ SCR_IndestructibleEnvironmentalEntity : "{6FDC70C8E32A8254}Prefabs/Rocks/Granite
 $grp GenericEntity : "{81F8EB6BEB22ECA9}Prefabs/Structures/Signs/Tourist/TrackSign_01/TrackSign_01_Flat_rectangle_red.et" {
  {
   coords 3578.927 881.091 4074.836
-  angleX 46.814
-  angleY -72.834
-  angleZ 13.48
+  angles 46.814 -72.834 13.48
  }
  {
   coords 3583.189 881.456 4076.556
-  angleX 15.174
-  angleY 16.817
-  angleZ -2.326
+  angles 15.174 16.817 -2.326
  }
  {
   coords 3157.244 857.481 3684.206
-  angleX -3.057
-  angleY 0.334
-  angleZ 0.274
+  angles -3.057 0.334 0.274
  }
  {
   coords 3159.28 851.127 3663.261
-  angleX 26.762
-  angleY -149.626
-  angleZ -6.54
+  angles 26.762 -149.626 -6.54
  }
  {
   coords 2942.767 1052.562 4072.341
-  angleX -2.638
-  angleY -25.29
-  angleZ 1.569
+  angles -2.638 -25.29 1.569
+ }
+}
+$grp GenericEntity : "{9BC9DD2AB2B9ACB4}Prefabs/Structures/Signs/Tourist/TrackSign_01/TrackSign_01_Curve_Medium_rectangle_red.et" {
+ {
+  coords 3000.171 681.785 2437.039
+  angles 0 -111.65 0
+ }
+ {
+  coords 3000.775 681.701 2437.222
+  angles 0 77.732 0
+ }
+ {
+  coords 3137.975 684.363 2468.555
+  angles 0 77.732 0
+ }
+ {
+  coords 3137.454 684.447 2468.391
+  angles 0 -111.65 0
  }
 }
 SCR_DestructibleBuildingEntity : "{E8C4D8095BADC7E4}Prefabs/Structures/Walls/Stone/StoneRetainingWall_01/StoneRetainingWall_01_8m.et" {
  coords 2942.105 1040.029 4074.528
- angleX -0.069
- angleY -26.137
- angleZ 4.049
+ angles -0.069 -26.137 4.049
  scale 3
  {
   $grp SCR_DestructibleBuildingEntity : "{E8C4D8095BADC7E4}Prefabs/Structures/Walls/Stone/StoneRetainingWall_01/StoneRetainingWall_01_8m.et" {
    {
     coords 7.886 0 -0.127
-    angleY 1.783
+    angles 0 1.783 0
     {
      GenericEntity : "{B9A4A24602EF1039}Prefabs/Structures/Signs/Tourist/TouristSign_01/TouristSign_Pole_01_Base.et" {
       coords -90.442 6.131 -8.848
-      angleY 24.294
+      angles 0 24.294 0
       {
        GenericEntity : "{7144C1BD37B857B1}Prefabs/Structures/Signs/Tourist/TouristSign_01/TouristSign_01_Right_red.et" {
         coords 0.003 1.774 -0.001
-        angleY -171.52
+        angles 0 -171.52 0
        }
       }
      }
@@ -2657,11 +3113,11 @@ SCR_DestructibleBuildingEntity : "{E8C4D8095BADC7E4}Prefabs/Structures/Walls/Sto
       {
        GenericEntity : "{B9A4A24602EF1039}Prefabs/Structures/Signs/Tourist/TouristSign_01/TouristSign_Pole_01_Base.et" {
         coords -90.442 6.131 -8.848
-        angleY 24.294
+        angles 0 24.294 0
         {
          GenericEntity : "{7144C1BD37B857B1}Prefabs/Structures/Signs/Tourist/TouristSign_01/TouristSign_01_Right_red.et" {
           coords 0.003 1.774 -0.001
-          angleY -171.52
+          angles 0 -171.52 0
          }
         }
        }
@@ -2671,21 +3127,25 @@ SCR_DestructibleBuildingEntity : "{E8C4D8095BADC7E4}Prefabs/Structures/Walls/Sto
    }
    {
     coords -7.986 0 -0.136
-    angleY -1.821
+    angles 0 -1.821 0
    }
   }
  }
 }
-GenericEntity : "{F5589597452FE918}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_Narrow.et" {
+GenericEntity : "{F212973369A16DBA}Prefabs/Structures/Signs/Tourist/TrackSign_01/TrackSign_01_Flat_arrow_red.et" {
+ coords 2927.33 681.07 2382.963
+ angles 0 -150.196 0
+}
+StaticModelEntity : "{F5589597452FE918}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_Narrow.et" {
  coords 2944.765 1051.974 4072.177
- angleY 64.6
+ angles 0 64.6 0
  {
-  $grp GenericEntity : "{32300543F3DBA4C9}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareWide.et" {
+  $grp StaticModelEntity : "{32300543F3DBA4C9}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareWide.et" {
    {
     coords -1.042 -1.285 1.712
-    angleX -3.94
+    angles -3.94 0 0
     {
-     GenericEntity : "{32300543F3DBA4C9}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareWide.et" {
+     StaticModelEntity : "{32300543F3DBA4C9}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareWide.et" {
       coords 0 0 3.709
      }
     }
@@ -2693,36 +3153,36 @@ GenericEntity : "{F5589597452FE918}PrefabLibrary/Infrastructure/Stairs/ConcreteS
    {
     coords 1.09 -5.208 3.464
     {
-     GenericEntity : "{32300543F3DBA4C9}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareWide.et" {
+     StaticModelEntity : "{32300543F3DBA4C9}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareWide.et" {
       coords 0 0 -3.475
      }
     }
    }
   }
-  GenericEntity : "{CB228FDEA1146C60}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideLong.et" {
+  StaticModelEntity : "{CB228FDEA1146C60}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideLong.et" {
    coords 1.09 0.512 0
   }
-  GenericEntity : "{E30CE01FF01AE490}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareNarrow.et" {
+  StaticModelEntity : "{E30CE01FF01AE490}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareNarrow.et" {
    coords 1.085 0.512 -0.923
    {
-    GenericEntity : "{E30CE01FF01AE490}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareNarrow.et" {
+    StaticModelEntity : "{E30CE01FF01AE490}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareNarrow.et" {
      coords -1.11 0 -0.805
-     angleY 90
+     angles 0 90 0
     }
    }
   }
-  GenericEntity : "{F5589597452FE918}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_Narrow.et" {
+  StaticModelEntity : "{F5589597452FE918}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_Narrow.et" {
    coords 0 -3.228 7.2
    {
-    GenericEntity : "{CB228FDEA1146C60}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideLong.et" {
+    StaticModelEntity : "{CB228FDEA1146C60}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideLong.et" {
      coords 1.09 0.512 0
      {
-      GenericEntity : "{CB228FDEA1146C60}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideLong.et" {
+      StaticModelEntity : "{CB228FDEA1146C60}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideLong.et" {
        coords -2.143 0 0
       }
      }
     }
-    GenericEntity : "{E30CE01FF01AE490}PrefabLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareNarrow.et" {
+    StaticModelEntity : "{E30CE01FF01AE490}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareNarrow.et" {
      coords 1.09 0.512 -0.944
     }
    }

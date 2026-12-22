@@ -400,8 +400,50 @@ $grp SplineShapeEntity {
  {
   coords 3253.695 800.998 3405.259
   Points {
+   ShapePoint "{6B2B3EA915C7EC66}" {
+    Position -1111.493 -129.564 -2084.448
+   }
+   ShapePoint "{6B2B3EA9175D18E8}" {
+    Position -1074.183 -129.252 -2032.419
+   }
+   ShapePoint "{6B2B3EA917BAEA63}" {
+    Position -1062.632 -129.127 -1991.277
+   }
+   ShapePoint "{6B2B3EA910F3F762}" {
+    Position -1046.086 -128.877 -1965.242
+   }
+   ShapePoint "{6B2B3EA913281C34}" {
+    Position -982.578 -128.471 -1912.12
+   }
+   ShapePoint "{6B2B3EA913AFA165}" {
+    Position -962.18 -128.564 -1879.534
+   }
+   ShapePoint "{6B2B3EA91D18C4DB}" {
+    Position -932.293 -128.658 -1799.108
+   }
+   ShapePoint "{6B2B3EA91C5EE61E}" {
+    Position -902.492 -128.658 -1730.833
+   }
+   ShapePoint "{6B2B3EA91FD3D8A0}" {
+    Position -851.95 -128.814 -1648.583
+   }
+   ShapePoint "{6B2B3EA918A5D879}" {
+    Position -767.872 -128.814 -1540.647
+   }
+   ShapePoint "{6B2B3EA91A23557D}" {
+    Position -720.187 -127.854 -1479.854
+   }
+   ShapePoint "{6B2B3EA9E513945F}" {
+    Position -694.095 -127.268 -1429.889
+   }
    ShapePoint "{608427F775363C36}" {
     Position -679.858 -127.795 -1399.093
+    Data {
+     SplinePointData SplinePointData {
+      InTangent 16.526 0.494 25.893
+      OutTangent 16.526 0.494 25.893
+     }
+    }
    }
    ShapePoint "{608427F77AC2AC37}" {
     Position -561.79 -125.679 -1222.586
@@ -410,7 +452,7 @@ $grp SplineShapeEntity {
     Position -451.784 -124.603 -1048.535
    }
    ShapePoint "{608427F76B5C35DC}" {
-    Position -392.863 -124.99 -1004.044
+    Position -389.348 -124.99 -1008.315
    }
    ShapePoint "{608427F76C017E9F}" {
     Position -352.605 -125.842 -966.911
@@ -1721,6 +1763,500 @@ $grp SplineShapeEntity {
    }
   }
  }
+ {
+  coords 3160.133 682.388 2560.682
+  Points {
+   ShapePoint "{6B2B3EACAF5BA8E2}" {
+    Position -3.334 -3.126 3.303
+   }
+   ShapePoint "{6B2B3EACAF5BBF23}" {
+    Position 6.512 -2.641 -10.991
+   }
+   ShapePoint "{6B2B3EACA205926B}" {
+    Position 15.485 -2.298 -52.133
+   }
+   ShapePoint "{6B2B3EACA7D656DD}" {
+    Position 21.117 -1.117 -76.82
+   }
+   ShapePoint "{6B2B3EACA4F9648E}" {
+    Position 23.151 1.93 -221.985
+    Data {
+     SplinePointData SplinePointData {
+      InTangent -0.062 0.793 -24.556
+      OutTangent -0.062 0.793 -24.556
+     }
+    }
+   }
+   ShapePoint "{6B2B3EADAD7F1799}" {
+    Position 27.775 1.307 -256.736
+    Data {
+     SplinePointData SplinePointData {
+      InTangent 18.094 3.138 -34.559
+      OutTangent 18.094 3.138 -34.559
+     }
+    }
+   }
+   ShapePoint "{6B2B3EADC05C9283}" {
+    Position 60.686 3.3 -291.291
+   }
+   ShapePoint "{6B2B3EADFA75EFB0}" {
+    Position 76.563 5.875 -297.932
+   }
+   ShapePoint "{6B2B3EADF8D51525}" {
+    Position 85.693 6.346 -310.391
+   }
+   ShapePoint "{6B2B3EADF873F553}" {
+    Position 87.366 6.132 -323.899
+   }
+   ShapePoint "{6B2B3EADFE8D542A}" {
+    Position 90.131 6.513 -331.894
+   }
+   ShapePoint "{6B2B3EADFE59639E}" {
+    Position 105.106 7.464 -340.732
+   }
+   ShapePoint "{6B2B3EADFC8840A7}" {
+    Position 147.817 9.362 -364.782
+   }
+   ShapePoint "{6B2B3EADFD89E23E}" {
+    Position 162.357 10.762 -368.781
+   }
+   ShapePoint "{6B2B3EADFD056114}" {
+    Position 175.799 11.929 -378.816
+   }
+   ShapePoint "{6B2B3EADF25CFF58}" {
+    Position 187.659 13.363 -386.859
+   }
+   ShapePoint "{6B2B3EADF33D7909}" {
+    Position 199.691 15.98 -398.163
+   }
+   ShapePoint "{6B2B3EADF029B94A}" {
+    Position 210.959 18.075 -419.931
+   }
+   ShapePoint "{6B2B3EADF1091065}" {
+    Position 214.353 20.232 -431.872
+   }
+   ShapePoint "{6B2B3EADF6F76E6A}" {
+    Position 229.138 22.519 -441.745
+   }
+   ShapePoint "{6B2B3EADF7D6BCB6}" {
+    Position 246.995 22.64 -439.983
+   }
+   ShapePoint "{6B2B3EADF499F68B}" {
+    Position 264.266 23.218 -441.243
+   }
+   ShapePoint "{6B2B3EADF5AF3381}" {
+    Position 272.2 23.436 -450.979
+   }
+   ShapePoint "{6B2B3EADF53039B8}" {
+    Position 270.674 25.149 -466.428
+   }
+   ShapePoint "{6B2B3EADEA1086E8}" {
+    Position 287.996 27.589 -480.2
+   }
+   ShapePoint "{6B2B3EADEB09AD63}" {
+    Position 304.821 29.32 -494.617
+   }
+   ShapePoint "{6B2B3EADE814F108}" {
+    Position 325.09 32.054 -506.959
+   }
+   ShapePoint "{6B2B3EADE87179EF}" {
+    Position 337.349 34.122 -519.559
+   }
+   ShapePoint "{6B2B3EADEE99CBCD}" {
+    Position 364.741 36.872 -529.836
+   }
+   ShapePoint "{6B2B3EADEE29AC9E}" {
+    Position 383.924 39.091 -533.109
+   }
+   ShapePoint "{6B2B3EADEF6BC996}" {
+    Position 401.732 40.961 -522.156
+   }
+   ShapePoint "{6B2B3EADEC60AAE0}" {
+    Position 420.684 42.586 -519.433
+   }
+   ShapePoint "{6B2B3EADEDC8C55F}" {
+    Position 439.604 42.571 -514.528
+   }
+   ShapePoint "{6B2B3EADE20D1DFA}" {
+    Position 464.542 47.038 -502.726
+   }
+   ShapePoint "{6B2B3EADE38110E0}" {
+    Position 484.555 51.313 -495.221
+   }
+   ShapePoint "{6B2B3EADE0961E9B}" {
+    Position 507.166 52.464 -486.407
+   }
+   ShapePoint "{6B2B3EADE730896D}" {
+    Position 521.009 56.939 -471.417
+   }
+   ShapePoint "{6B2B3EADE42AA10D}" {
+    Position 548.04 60.231 -456.287
+   }
+   ShapePoint "{6B2B3EADE51917A4}" {
+    Position 581.481 62.249 -433.949
+   }
+   ShapePoint "{6B2B3EAD18C97CB6}" {
+    Position 605.94 62.545 -420.915
+   }
+   ShapePoint "{6B2B3EAD192327C5}" {
+    Position 622.892 63.539 -400.957
+   }
+   ShapePoint "{6B2B3EAD1E497807}" {
+    Position 624.657 65.876 -387.22
+   }
+   ShapePoint "{6B2B3EAD1FEFB5B1}" {
+    Position 634.289 67.744 -373.062
+   }
+   ShapePoint "{6B2B3EAD1CD16A8A}" {
+    Position 666.056 69.928 -359.724
+   }
+   ShapePoint "{6B2B3EAD1238A9E6}" {
+    Position 693.132 71.778 -342.309
+   }
+   ShapePoint "{6B2B3EAD13DBC65E}" {
+    Position 726.834 72.943 -339.564
+   }
+   ShapePoint "{6B2B3EAD1055CA43}" {
+    Position 774.156 79.7 -305.292
+   }
+   ShapePoint "{6B2B3EAD17232FA9}" {
+    Position 803.369 81.688 -289.528
+   }
+   ShapePoint "{6B2B3EAD14A85F27}" {
+    Position 832.887 86.12 -286.271
+   }
+   ShapePoint "{6B2B3EA9ACC07A0D}" {
+    Position 847.141 89.464 -279.264
+   }
+   ShapePoint "{6B2B3EA9AC78076E}" {
+    Position 873.965 94.678 -278.863
+   }
+   ShapePoint "{6B2B3EA9ADF05030}" {
+    Position 883.901 96.036 -289.45
+   }
+   ShapePoint "{6B2B3EA9A266E6C0}" {
+    Position 899.197 98.747 -294.421
+   }
+   ShapePoint "{6B2B3EA9A3FF701A}" {
+    Position 930.151 103.474 -299.786
+   }
+  }
+  {
+   RoadGeneratorEntity {
+    AdjustHeightMap 1
+    RoadWidth 3
+    FalloffStartWidth 1
+    RoadFalloffWidth 3
+   }
+   RiverEntity : "{66A876E34820F4E2}PrefabLibrary/Generators/Water/River/AF_R_GlacialRiver_01.et" {
+    coords 0 0 0
+    Width 10
+    SplineOffsetUp 1
+    GUID "6B2B3EACD7BE371B"
+   }
+  }
+ }
+ {
+  coords 3199.603 688.384 2335.93
+  Points {
+   ShapePoint "{6B2B3EAAFE0312FF}" {
+    Position 2.25 0 3.947
+   }
+   ShapePoint "{6B2B3EAAFE033DD8}" {
+    Position -4.437 0.126 -5.376
+    Data {
+     SplinePointData SplinePointData {
+      InTangent -11.563 0 -5.001
+      OutTangent -11.563 0 -5.001
+     }
+    }
+   }
+   ShapePoint "{6B2B3EAAFDDA3FED}" {
+    Position -14.696 0 -6.177
+   }
+  }
+  {
+   RoadGeneratorEntity : "{8E689EDC77E2A3DC}Prefabs/WEGenerators/Roads/Asphalt/RG_Road_Asphalt_E_01_Narrow.et" {
+    coords 16.093 -2.555 -18.937
+    AdjustHeightMap 0
+    {
+     RoadEntity {
+      ID "556C6554AF23997E"
+      SplinePoints {
+       ShapePoint "{556C6554868CB1B0}" {
+        Position -13.843 2.555 22.884
+       }
+       ShapePoint "{556C6554868CB0CE}" {
+        Position -20.53 2.681 13.561
+        Data {
+         SplinePointData "{00000000D8F1BA4F}" {
+          InTangent -11.563 0 -5.001
+          OutTangent -11.563 0 -5.001
+         }
+        }
+       }
+       ShapePoint "{608427F56B26A9B5}" {
+        Position -30.789 2.555 12.76
+       }
+      }
+      IsClosedSpline 0
+      Width 8
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 3168.484 687.008 2322.766
+  Points {
+   ShapePoint "{6B2B3EAAFE0312FF}" {
+    Position 9.612 0 5.978
+   }
+   ShapePoint "{6B2B3EAAFE033DD8}" {
+    Position 1.986 0.126 7.202
+    Data {
+     SplinePointData SplinePointData {
+      InTangent -15.164 0 -3.803
+      OutTangent -15.164 0 -3.803
+     }
+    }
+   }
+   ShapePoint "{6B2B3EAAFDDA3FED}" {
+    Position -9.166 0 -6.294
+   }
+   ShapePoint "{6B2B3EABF88FBD17}" {
+    Position -11.519 -0.564 -28.849
+    Data {
+     SplinePointData SplinePointData {
+      InTangent -16.201 -0.215 -10.773
+      OutTangent -16.201 -0.215 -10.773
+     }
+    }
+   }
+   ShapePoint "{6B2B3EABF9B2C34A}" {
+    Position -34.938 -0.347 -36.589
+   }
+   ShapePoint "{6B2B3EABFE02D7FD}" {
+    Position -68.226 -1.527 -37.58
+   }
+   ShapePoint "{6B2B3EABFFE25AE9}" {
+    Position -81.911 -2.088 -36.508
+   }
+  }
+  {
+   RoadGeneratorEntity : "{8E689EDC77E2A3DC}Prefabs/WEGenerators/Roads/Asphalt/RG_Road_Asphalt_E_01_Narrow.et" {
+    coords 16.093 -2.555 -18.937
+    AdjustHeightMap 0
+    {
+     RoadEntity {
+      ID "556C6554AF23997E"
+      SplinePoints {
+       ShapePoint "{556C6554868CB1B0}" {
+        Position -6.481 2.555 24.915
+       }
+       ShapePoint "{556C6554868CB0CE}" {
+        Position -14.107 2.681 26.139
+        Data {
+         SplinePointData "{00000000D8F1BA4F}" {
+          InTangent -15.164 0 -3.803
+          OutTangent -15.164 0 -3.803
+         }
+        }
+       }
+       ShapePoint "{608427F56B26A9B5}" {
+        Position -25.259 2.555 12.643
+       }
+       ShapePoint "{6B2B3EAB9F8A7DE7}" {
+        Position -27.612 1.991 -9.912
+        Data {
+         SplinePointData "{00000000D8F1BA4F}" {
+          InTangent -16.201 -0.215 -10.773
+          OutTangent -16.201 -0.215 -10.773
+         }
+        }
+       }
+       ShapePoint "{6B2B3EABF88E58D5}" {
+        Position -51.031 2.208 -17.652
+       }
+       ShapePoint "{6B2B3EABF9B29724}" {
+        Position -84.319 1.028 -18.643
+       }
+       ShapePoint "{6B2B3EABFE0283AC}" {
+        Position -98.004 0.467 -17.571
+       }
+      }
+      IsClosedSpline 0
+      Width 8
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2878.864 679.268 2380.902
+  Points {
+   ShapePoint "{6B2B3EA60E5BD009}" {
+    Position -417.799 -4.361 -635.69
+   }
+   ShapePoint "{6B2B3EAAFDDA3FED}" {
+    Position -345.274 -4.674 -545.478
+    Data {
+     SplinePointData SplinePointData {
+      InTangent 37.693 0 58.217
+      OutTangent 37.693 0 58.217
+     }
+    }
+   }
+   ShapePoint "{6B2B3EAAFE0312FF}" {
+    Position 8.686 0 11.999
+   }
+  }
+  {
+   RoadGeneratorEntity : "{8E689EDC77E2A3DC}Prefabs/WEGenerators/Roads/Asphalt/RG_Road_Asphalt_E_01_Narrow.et" {
+    coords 16.093 -2.555 -18.937
+    AdjustHeightMap 0
+    {
+     RoadEntity {
+      ID "556C6554AF23997E"
+      SplinePoints {
+       ShapePoint "{556C6554868CB1B0}" {
+        Position -433.892 -1.806 -616.753
+       }
+       ShapePoint "{556C6554868CB0CE}" {
+        Position -361.367 -2.119 -526.541
+        Data {
+         SplinePointData "{00000000D8F1BA4F}" {
+          InTangent 37.693 0 58.217
+          OutTangent 37.693 0 58.217
+         }
+        }
+       }
+       ShapePoint "{6B2B3EA608593E40}" {
+        Position -7.407 2.555 30.936
+       }
+      }
+      IsClosedSpline 0
+      Width 8
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2878.864 679.268 2380.902
+  Points {
+   ShapePoint "{6B2B3EA60E5BD009}" {
+    Position -412.92 -4.361 -630.619
+   }
+   ShapePoint "{6B2B3EA71FB53294}" {
+    Position -460.02 -3.816 -676.995
+   }
+   ShapePoint "{6B2B3EA71C3D2D49}" {
+    Position -470.659 -3.029 -712.96
+   }
+   ShapePoint "{6B2B3EA712B50980}" {
+    Position -476.201 -1.653 -785.413
+   }
+   ShapePoint "{6B2B3EA71338AC72}" {
+    Position -491.279 -2.318 -823.636
+   }
+   ShapePoint "{6B2B3EA710688C86}" {
+    Position -495.87 -2.023 -855.77
+   }
+   ShapePoint "{6B2B3EA7167F49E8}" {
+    Position -520.385 -1.97 -902.214
+   }
+   ShapePoint "{6B2B3EA7177A8F06}" {
+    Position -541.273 -2.343 -917.709
+   }
+   ShapePoint "{6B2B3EA715D01141}" {
+    Position -556.149 -2.188 -945.924
+   }
+   ShapePoint "{6B2B3EA4E282BE5C}" {
+    Position -579.122 -2.343 -939.843
+   }
+   ShapePoint "{6B2B3EA4E1C9647B}" {
+    Position -602.593 -3.564 -954.339
+   }
+   ShapePoint "{6B2B3EA4E78E77C9}" {
+    Position -641.833 -4.135 -979.375
+   }
+   ShapePoint "{6B2B3EA41A9B3A56}" {
+    Position -657.815 -4.318 -1013.614
+   }
+   ShapePoint "{6B2B3EA418F9D3F3}" {
+    Position -678.266 -4.549 -1036.159
+   }
+   ShapePoint "{6B2B3EA419E1D8E1}" {
+    Position -694.313 -4.381 -1062.474
+   }
+   ShapePoint "{6B2B3EA41C9EFCCC}" {
+    Position -721.475 -4.685 -1084.872
+   }
+  }
+  {
+   RoadGeneratorEntity : "{8E689EDC77E2A3DC}Prefabs/WEGenerators/Roads/Asphalt/RG_Road_Asphalt_E_01_Narrow.et" {
+    coords 16.093 -2.555 -18.937
+    {
+     RoadEntity {
+      ID "556C6554AF23997E"
+      SplinePoints {
+       ShapePoint "{556C6554868CB1B0}" {
+        Position -429.013 -1.806 -611.682
+       }
+       ShapePoint "{556C6554868CB0CE}" {
+        Position -476.113 -1.261 -658.058
+       }
+       ShapePoint "{6B2B3EA75051CF79}" {
+        Position -486.752 -0.474 -694.023
+       }
+       ShapePoint "{6B2B3EA75051CEB6}" {
+        Position -492.294 0.902 -766.476
+       }
+       ShapePoint "{6B2B3EA75051CE8B}" {
+        Position -507.372 0.237 -804.699
+       }
+       ShapePoint "{6B2B3EA75051CED1}" {
+        Position -511.963 0.532 -836.833
+       }
+       ShapePoint "{6B2B3EA75051CE3E}" {
+        Position -536.478 0.585 -883.277
+       }
+       ShapePoint "{6B2B3EA75051CE09}" {
+        Position -557.366 0.212 -898.772
+       }
+       ShapePoint "{6B2B3EA75051CE50}" {
+        Position -572.242 0.367 -926.987
+       }
+       ShapePoint "{6B2B3EA4E28139E7}" {
+        Position -595.215 0.212 -920.906
+       }
+       ShapePoint "{6B2B3EA4E1C9DD8C}" {
+        Position -618.686 -1.009 -935.402
+       }
+       ShapePoint "{6B2B3EA4E78EF99F}" {
+        Position -657.926 -1.58 -960.438
+       }
+       ShapePoint "{6B2B3EA41A9BA38C}" {
+        Position -673.908 -1.763 -994.677
+       }
+       ShapePoint "{6B2B3EA41B630869}" {
+        Position -694.359 -1.994 -1017.22
+       }
+       ShapePoint "{6B2B3EA418F84171}" {
+        Position -710.406 -1.826 -1043.54
+       }
+       ShapePoint "{6B2B3EA419E0491B}" {
+        Position -737.568 -2.13 -1065.94
+       }
+      }
+      IsClosedSpline 0
+      Width 8
+     }
+    }
+   }
+  }
+ }
 }
 $grp SCR_IndestructibleEnvironmentalEntity : "{3CB20A890FB1B6F5}Prefabs/Rocks/Granite/GraniteSurfaceStone_02.et" {
  {
@@ -1894,4 +2430,8 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{7813FBBE77324674}Prefabs/Rocks/Gr
   coords 4209.175 1120.283 4900.673
   angles 13.97 -111.776 -41.299
  }
+}
+SCR_DestructibleBuildingEntity : "{9B69E8736502C4B2}Prefabs/Structures/Infrastructure/Bridges/ConcreteBridge_01/ConcreteBridge_01_Narrow_PillarSmall.et" {
+ coords 3175.03 687.122 2330.283
+ angles 0 2.672 -1.785
 }
