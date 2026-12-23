@@ -1,14 +1,14 @@
 ForestGeneratorEntity {
  ID "608427F833570602"
+ Flags 0x100003 0
  coords 0 0 0
- Flags 1048579
  GeneratorType GeneratorTypeVegetation "{608427F833570608}" {
  }
+ m_iSeed 150
  m_bAvoidObjects 1
  m_bAvoidRoads 1
  m_bAvoidRivers 1
  m_bAvoidPowerLines 1
- m_iSeed 150
  m_aLevels {
   ForestGeneratorBottomLevel Salix {
    m_aTreeGroups {
@@ -23,7 +23,7 @@ ForestGeneratorEntity {
      }
     }
    }
-   m_fDensity 900
+   m_fDensity 150
   }
  }
  m_aClusters {
@@ -31,7 +31,7 @@ ForestGeneratorEntity {
    m_aObjects {
     SmallForestGeneratorClusterObject Stone_01 {
      m_fMinScale 0.6
-     m_Prefab "{926C09375D2DAA4D}PrefabLibrary/Rocks/Granite/GraniteStone_01.et"
+     m_Prefab "{926C09375D2DAA4D}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteStone_01.et"
      m_fBotDistance 0.65
      m_iMaxCount 4
      m_fMinRadius 0
@@ -39,7 +39,7 @@ ForestGeneratorEntity {
     }
     SmallForestGeneratorClusterObject Stone_02 {
      m_fMinScale 0.6
-     m_Prefab "{1BA4712EED0CB208}PrefabLibrary/Rocks/Granite/GraniteStone_03.et"
+     m_Prefab "{1BA4712EED0CB208}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteStone_03.et"
      m_fBotDistance 0.65
      m_iMinCount 0
      m_iMaxCount 4
@@ -49,7 +49,7 @@ ForestGeneratorEntity {
     SmallForestGeneratorClusterObject Stone_03 {
      m_fMinScale 0.5
      m_fMaxScale 1.2
-     m_Prefab "{1BA4712EED0CB208}PrefabLibrary/Rocks/Granite/GraniteStone_03.et"
+     m_Prefab "{1BA4712EED0CB208}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteStone_03.et"
      m_fBotDistance 0.65
      m_iMaxCount 3
      m_fMinRadius 0
@@ -58,7 +58,7 @@ ForestGeneratorEntity {
     SmallForestGeneratorClusterObject Stone_small {
      m_fMinScale 0.2
      m_fMaxScale 0.6
-     m_Prefab "{926C09375D2DAA4D}PrefabLibrary/Rocks/Granite/GraniteStone_01.et"
+     m_Prefab "{926C09375D2DAA4D}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteStone_01.et"
      m_iMinCount 0
      m_iMaxCount 5
      m_fMinRadius 2
@@ -73,7 +73,7 @@ ForestGeneratorEntity {
    m_aObjects {
     SmallForestGeneratorClusterObject Stone_01 {
      m_fMinScale 0.6
-     m_Prefab "{926C09375D2DAA4D}PrefabLibrary/Rocks/Granite/GraniteStone_01.et"
+     m_Prefab "{926C09375D2DAA4D}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteStone_01.et"
      m_fBotDistance 0.65
      m_iMaxCount 4
      m_fMinRadius 0
@@ -81,7 +81,7 @@ ForestGeneratorEntity {
     }
     SmallForestGeneratorClusterObject Stone_02 {
      m_fMinScale 0.6
-     m_Prefab "{1BA4712EED0CB208}PrefabLibrary/Rocks/Granite/GraniteStone_03.et"
+     m_Prefab "{1BA4712EED0CB208}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteStone_03.et"
      m_fBotDistance 0.65
      m_iMinCount 0
      m_iMaxCount 4
@@ -91,7 +91,7 @@ ForestGeneratorEntity {
     SmallForestGeneratorClusterObject Stone_03 {
      m_fMinScale 0.5
      m_fMaxScale 1.2
-     m_Prefab "{1BA4712EED0CB208}PrefabLibrary/Rocks/Granite/GraniteStone_03.et"
+     m_Prefab "{1BA4712EED0CB208}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteStone_03.et"
      m_fBotDistance 0.65
      m_iMaxCount 3
      m_fMinRadius 0
@@ -100,7 +100,7 @@ ForestGeneratorEntity {
     SmallForestGeneratorClusterObject Stone_small {
      m_fMinScale 0.2
      m_fMaxScale 0.6
-     m_Prefab "{926C09375D2DAA4D}PrefabLibrary/Rocks/Granite/GraniteStone_01.et"
+     m_Prefab "{926C09375D2DAA4D}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteStone_01.et"
      m_iMinCount 0
      m_iMaxCount 5
      m_fMinRadius 2
