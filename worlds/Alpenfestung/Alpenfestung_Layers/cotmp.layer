@@ -1,107 +1,3 @@
-$grp SCR_DestructibleBuildingEntity : "{199055B8C3E11E40}Prefabs/Structures/Cultural/Cemeteries/Tombstones/GraveStone_E_01_C.et" {
- {
-  coords 2933.339 0.017 2349.581
-  angles 0 30.897 0
- }
- {
-  coords 2923.042 0.016 2355.744
-  angles 0 30.897 0
- }
- {
-  coords 2922.536 0.016 2349.055
-  angles 0 30.897 0
- }
- {
-  coords 2924.602 0.026 2340.823
-  angles 0 30.897 0
- }
-}
-$grp GenericEntity : "{21412366D258AC4C}Prefabs/Props/Forest/WoodPile/WoodPile_02_B.et" {
- {
-  coords 2948.561 679.977 2387.234
-  angles 0 -149 0
- }
- {
-  coords 3010.12 681.671 2363.212
-  angles 0 120.876 0
- }
- {
-  coords 3019.532 682.938 2225.833
-  angles 0 -45.986 0
- }
- {
-  coords 2994.829 681.483 2208.446
-  angles 0 33 0
- }
-}
-$grp SCR_DestructibleBuildingEntity : "{2EE11A7DE2CC2F30}Prefabs/Structures/Cultural/Cemeteries/Graves/Grave_E_01_Frame.et" {
- {
-  coords 2933.981 0.017 2350.654
-  angles 0 -149.103 0
- }
- {
-  coords 2931.407 0.017 2352.195
-  angles 0 -149.103 0
- }
- {
-  coords 2926.259 0.017 2355.275
-  angles 0 -149.103 0
- }
- {
-  coords 2923.684 0.017 2356.816
-  angles 0 -149.103 0
- }
- {
-  coords 2930.9 0.017 2345.506
-  angles 0 -149.103 0
- }
- {
-  coords 2928.326 0.017 2347.046
-  angles 0 -149.103 0
- }
- {
-  coords 2923.177 0.016 2350.126
-  angles 0 -149.103 0
- }
- {
-  coords 2920.603 0.016 2351.667
-  angles 0 -149.103 0
- }
- {
-  coords 2927.819 0.046 2340.357
-  angles 0 -149.103 0
- }
- {
-  coords 2925.244 0.047 2341.897
-  angles 0 -149.103 0
- }
- {
-  coords 2920.096 0.017 2344.978
-  angles 0 -149.103 0
- }
- {
-  coords 2917.522 0.01 2346.519
-  angles 0 -149.103 0
- }
-}
-$grp GenericEntity : "{2F2A173F7B28DF65}Prefabs/Structures/Signs/Warnings/SignParking_01_pole.et" {
- {
-  coords 2987.491 681.131 2364.462
-  angles 0 -149.793 0
- }
- {
-  coords 3019.904 682.849 2326.914
-  angles 0 -149.393 0
- }
-}
-SCR_DestructibleBuildingEntity : "{2F830B9B3A7D4855}Prefabs/Structures/Commercial/Shops/ShopHouse_E_2l01/ShopHouse_E_2I01t_foodstore.et" {
- coords 3018.472 0.132 2337.12
- angles 0 211 0
-}
-SCR_DestructibleBuildingEntity : "{363A616E6C64BB7F}Prefabs/Structures/Services/Government/MunicipalOffice_E_01/MunicipalOffice_E_01.et" {
- coords 2977 0.02 2379
- angles 0 211 0
-}
 $grp SCR_IndestructibleEnvironmentalEntity : "{3B3F46AE50FE582D}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteSurfaceStone_02/GraniteSurfaceStone_02.et" {
  {
   coords 3339.487 745.023 3092.933
@@ -1847,88 +1743,6 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{576B724EEC3AD703}PrefabLibrary/De
   scale 1.2
  }
 }
-SCR_DestructibleBuildingEntity : "{5943A8F87263D906}Prefabs/Structures/Agriculture/Barn/Barn_E_01/Barn_E_01_old.et" {
- coords 3041.358 0.154 2242.726
- angles 0 133.69 0
-}
-GenericEntity : "{6105032F794BA64B}Prefabs/Props/Civilian/LogChopping_01.et" {
- coords 2947.224 679.953 2388.262
- angles 0 85 0
-}
-$grp SCR_DestructibleBuildingEntity : "{678574044F58E1CA}Prefabs/Structures/Houses/Village/House_Mountain_E_1I01/House_Mountain_E_1I01_short.et" {
- {
-  coords 2995 0.02 2349
-  angles 0 -149.79 0
- }
- {
-  coords 2987 0.375 2312
-  angles 0 33 0
- }
- {
-  coords 2752.539 0.528 2382.77
-  angles 0 131.478 0
- }
- {
-  coords 2910.508 -0.073 2398.221
-  angles 0 31 0
- }
- {
-  coords 2921.468 0.515 2413.133
-  angles 0 36.481 0
- }
- {
-  coords 3067.479 0.691 2310.98
-  angles 0 211 0
- }
- {
-  coords 3093.233 0.549 2230.665
-  angles 0 -41.505 0
- }
-}
-GenericEntity : "{7FCD4E7C25D886A8}Prefabs/Structures/Signs/Traffic/SignBusStop_01.et" {
- coords 2957.112 680.935 2360.857
- angles 0 31 0
-}
-SCR_DestructibleBuildingEntity : "{8ACC8A8EB87A28FF}Prefabs/Structures/Houses/Village/House_Village_E_1I03/House_Village_E_1I03.et" {
- coords 2963.757 -0.097 2325.625
- angles 0 31.997 0
-}
-$grp SCR_DestructibleBuildingEntity : "{90582DA173C00605}Prefabs/Structures/Cultural/Cemeteries/Tombstones/GraveStone_E_01_A.et" {
- {
-  coords 2925.617 0.016 2354.203
-  angles 0 30.897 0
- }
- {
-  coords 2927.684 0.017 2345.973
-  angles 0 30.897 0
- }
- {
-  coords 2927.177 0.034 2339.284
-  angles 0 30.897 0
- }
- {
-  coords 2916.88 0 2345.446
-  angles 0 30.897 0
- }
-}
-$grp SCR_DestructibleBuildingEntity : "{92AC652FED0FC35A}Prefabs/Structures/Houses/Village/House_Village_E_1I02/House_Village_E_1I02_white.et" {
- {
-  coords 3015 0.02 2299
-  angles 0 31 0
- }
- {
-  coords 3127.998 0.398 2266.699
-  angles 0 -99.159 0
- }
- {
-  coords 3065.992 0.857 2268.153
-  angles 0 -127.848 0
- }
-}
-SCR_DestructibleBuildingEntity : "{97380F89AA02D20B}Prefabs/Structures/Infrastructure/Bus/BusShed_E_01/BusShed_E_01_blue.et" {
- coords 2955.97 -0.064 2364.16
- angles 0 -152.117 0
-}
 $grp GenericEntity : "{A16F1D32EF399775}Prefabs/Rocks/Granite/GraniteSurfaceCliff_02_rough.et" {
  {
   coords 2837.075 1017.419 3611.566
@@ -2211,50 +2025,6 @@ $grp GenericEntity : "{A16F1D32EF399775}Prefabs/Rocks/Granite/GraniteSurfaceClif
   angles -33.408 48 -15.497
   scale 0.81
  }
-}
-$grp SCR_DestructibleBuildingEntity : "{BEF9077AF9F93AE7}Prefabs/Structures/Houses/Village/House_Mountain_E_1I01/House_Mountain_E_1I01.et" {
- {
-  coords 2944 0.503 2378
-  angles 0 -150 0
- }
- {
-  coords 3048 0.02 2322
-  angles 0 209 0
- }
- {
-  coords 2928.312 0.675 2316.67
-  angles 0 -57.604 0
- }
- {
-  coords 3043 0.51 2284
-  angles 0 29 0
- }
- {
-  coords 2970.484 0.692 2282.619
-  angles 0 32 0
- }
-}
-$grp StaticModelEntity : "{C01F4E10982254F3}Prefabs/Structures/Cultural/Cemeteries/Tombstones/CrossSmall_E_01.et" {
- {
-  coords 2930.765 0.017 2351.122
-  angles 0 30.897 0
- }
- {
-  coords 2930.258 0.017 2344.433
-  angles 0 30.897 0
- }
- {
-  coords 2919.961 0.017 2350.594
-  angles 0 30.897 0
- }
- {
-  coords 2919.454 0.017 2343.906
-  angles 0 30.897 0
- }
-}
-SCR_DestructibleBuildingEntity : "{DD6953233EB10B88}Prefabs/Structures/Commercial/Pubs/PubVillage_E_1L01/PubVillage_E_1L01.et" {
- coords 2924.739 -0.099 2392.348
- angles 0 211 0
 }
 $grp SCR_IndestructibleEnvironmentalEntity : "{DEA30A575C1BCF46}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteSurfaceStone_03.et" {
  {
@@ -2763,40 +2533,6 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{DEA30A575C1BCF46}PrefabLibrary/De
   angles -0.552 52 -25.386
  }
 }
-$grp SCR_DestructibleBuildingEntity : "{EDBC0E94793BA9F1}Prefabs/Structures/Houses/Village/House_Village_E_1I01/House_Village_E_1I01.et" {
- {
-  coords 3106.895 0.416 2310.71
-  angles 0 -31.074 0
- }
- {
-  coords 2813.485 0.02 2421.086
-  angles 0 78.775 0
- }
- {
-  coords 2735.44 0.67 2365.476
-  angles 0 49.862 0
- }
- {
-  coords 2773.213 0.02 2404.133
-  angles 0 43.412 0
- }
- {
-  coords 3020.741 0.843 2251.791
-  angles 0 122.467 0
- }
- {
-  coords 3104.95 0.501 2261.067
-  angles 0 45.903 0
- }
- {
-  coords 3087.878 -0.194 2246.883
-  angles 0 -131.268 0
- }
- {
-  coords 3126.367 0.521 2300.374
-  angles 0 -96.759 0
- }
-}
 $grp GenericEntity : "{F4230D008132EFB6}Prefabs/Rocks/Granite/GraniteSurfaceCliff_01_rough.et" {
  {
   coords 2784 1037.263 3780
@@ -3077,8 +2813,4 @@ $grp GenericEntity : "{F4230D008132EFB6}Prefabs/Rocks/Granite/GraniteSurfaceClif
   angles -5.077 138 30.576
   scale 0.862
  }
-}
-SCR_DestructibleBuildingEntity : "{F5A2DC0597B53E19}Prefabs/Structures/Agriculture/Barn/Barn_E_02/Barn_E_02.et" {
- coords 2932.059 -0.056 2104.471
- angles 0 142.508 0
 }
