@@ -12,15 +12,27 @@ DestructionManager DestructionManager {
  coords 7833.725 1175.753 6418.464
  RegionalDestructionManagerPrefab "{6CE5A45F15803631}Prefabs/Systems/Destruction/RegionalDestructionManager.et"
 }
-GenericEntity RefSphere1 {
- components {
-  MeshObject "{6B2B13885AD43AF0}" {
-   Object "{FF35BE9795BA3797}system/wbdata/Gizmo3D/sphere.xob"
+$grp GenericEntity {
+ RefSphere1 {
+  components {
+   MeshObject "{6B2B13885AD43AF0}" {
+    Object "{FF35BE9795BA3797}system/wbdata/Gizmo3D/sphere.xob"
+   }
   }
+  Flags 0x100000 0
+  coords 2390.5 1124.961 3492.5
+  scale 100
  }
- Flags 0x100000 0
- coords 3226.581 712.908 2771.627
- scale 100
+ RefSphere2 {
+  components {
+   MeshObject "{6B2B13885AD43AF0}" {
+    Object "{FF35BE9795BA3797}system/wbdata/Gizmo3D/sphere.xob"
+   }
+  }
+  Flags 0x100000 0
+  coords 2877.769 676.279 2408.983
+  scale 100
+ }
 }
 BasePreloadManager PreloadManager : "{104F8505FD1871EF}Prefabs/World/Game/PreloadManager.et" {
  coords 3052.121 687.255 2435.392
@@ -37,7 +49,7 @@ GenericEntity AmbientSounds : "{434AFBBE90F2B078}Prefabs/Sounds/Environment/Ambi
    }
   }
  }
- coords 0 702.5 0
+ coords 2 702.5 1.772
 }
 GenericEntity : "{649C68D69EFEBC16}Prefabs/Structures/Military/Bunkers/ArtilleryFortress_Grim/ArtilleryFortress_Grim_Enterance01.et" {
  coords 2104.313 959.3 4548.814
@@ -47,26 +59,9 @@ RadioBroadcastManager RadioBroadcastManager : "{66B93BC296E2F977}Prefabs/Systems
  coords 3057.089 688.779 2440.413
 }
 SoundWorld : "{8A8604E158704937}Prefabs/Sounds/SoundWorld/SoundWorld_Eden.et" {
- coords 0 702.5 0
+ coords 2.669 702.5 1.881
  Soundmap "{8A6A4CC74AF59868}worlds/Alpenfestung/GM_Alpenfestung.smap"
 }
-StaticModelEntity : "{B03F9691E961C4CA}Prefabs/Structures/Military/Fortifications/DirtCover_01/DirtCover_01_long_v3.et" {
- components {
-  MeshObject "{5272E314F6439B95}" {
-   Materials {
-    MaterialAssignClass "{6644D5C0D3B72556}" {
-     SourceMaterial "Color_palette_02"
-     AssignedMaterial "{E0078B932EB17D28}Common/Materials/default_MatTerrainObj.emat"
-    }
-    MaterialAssignClass "{6644D5C0D3B7254E}" {
-     SourceMaterial "DirtCover_01"
-     AssignedMaterial "{E0078B932EB17D28}Common/Materials/default_MatTerrainObj.emat"
-    }
-   }
-  }
- }
- coords 2584.776 0 3600.568
-}
 GameEnvironmentProbeEntity : "{B6B6A21399C5571B}Prefabs/World/DefaultWorld/EnvProbe_Default.et" {
- coords 3478.604 885.316 4086.094
+ coords 2888.891 691.849 2281.771
 }

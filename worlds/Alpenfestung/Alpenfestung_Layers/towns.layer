@@ -1499,7 +1499,7 @@ $grp SplineShapeEntity {
     Position -14.964 0 9.508
    }
    ShapePoint "{6B2B3E8329A9558F}" {
-    Position 25.576 0.101 -12.474
+    Position 25.49 0.672 -12.63
    }
    ShapePoint "{6B2B3E834F931E91}" {
     Position 45.121 1.195 -23.882
@@ -1542,248 +1542,244 @@ $grp SplineShapeEntity {
   {
    WallGeneratorEntity : "{DC93F35150DEE082}Prefabs/WEGenerators/Pavements/Asphalt/WG_AsphaltPavement_01_Narrow.et" {
     Flags 0x100003 0
-    m_iSeed 9402
+    m_iSeed 25589
     {
      $grp StaticModelEntity : "{17DD16896208D407}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_C.et" {
       {
-       coords -4.417 -0.137 3.821
-       angles 0 28.332 0
+       coords -0.932 -0.029 1.856
+       angles 0 28.626 0
       }
       {
-       coords 23.707 0.616 -11.446
-       angles 0 29.06 0
+       coords 13.107 0.348 -5.819
+       angles 0 28.754 0
       }
       {
-       coords 58.471 1.549 -31.225
-       angles 0 29.242 0
+       coords 16.614 0.435 -7.743
+       angles 0 28.838 0
       }
       {
-       coords 65.444 1.72 -35.147
-       angles 0 29.471 0
+       coords 68.931 1.811 -37.117
+       angles 0 29.472 0
       }
       {
-       coords 93.379 2.462 -50.755
-       angles 0 28.362 0
+       coords 89.863 2.378 -48.859
+       angles 0 28.34 0
       }
       {
-       coords 114.357 3.035 -62.414
-       angles 0 29.955 0
-      }
-      {
-       coords 124.745 3.367 -68.422
-       angles 0 30.22 0
-      }
-      {
-       coords 131.656 3.586 -72.453
-       angles 0 30.295 0
-      }
-      {
-       coords 155.807 4.432 -86.621
-       angles 0 30.865 0
+       coords 128.206 3.476 -70.438
+       angles 0 30.294 0
       }
      }
      $grp StaticModelEntity : "{199181163F247657}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_A.et" {
       {
-       coords -7.938 -0.222 5.719
-       angles 0 28.332 0
+       coords -11.468 -0.306 7.602
+       angles 0 28.604 0
       }
       {
-       coords -0.896 -0.028 1.923
-       angles 0 28.367 0
+       coords -7.956 -0.221 5.687
+       angles 0 28.604 0
       }
       {
-       coords 9.658 0.239 -3.789
-       angles 0 28.447 0
+       coords -4.444 -0.136 3.771
+       angles 0 28.604 0
       }
       {
-       coords 13.175 0.349 -5.694
-       angles 0 28.522 0
+       coords 2.579 0.064 -0.06
+       angles 0 28.676 0
       }
       {
-       coords 16.69 0.434 -7.604
-       angles 0 28.605 0
+       coords 23.622 0.614 -11.602
+       angles 0 29.018 0
       }
       {
-       coords 20.202 0.518 -9.519
-       angles 0 28.787 0
+       coords 30.606 0.806 -15.505
+       angles 0 29.833 0
       }
       {
-       coords 27.204 0.72 -13.388
-       angles 0 29.566 0
+       coords 34.076 0.892 -17.494
+       angles 0 30.057 0
       }
       {
-       coords 30.683 0.805 -15.362
-       angles 0 30.156 0
+       coords 40.993 1.094 -21.515
+       angles 0 29.832 0
       }
       {
-       coords 34.142 0.89 -17.372
-       angles 0 30.754 0
+       coords 44.463 1.179 -23.505
+       angles 0 29.228 0
       }
       {
-       coords 51.451 1.348 -27.388
-       angles 0 28.483 0
+       coords 47.953 1.264 -25.458
+       angles 0 28.726 0
       }
       {
-       coords 68.926 1.81 -37.115
-       angles 0 29.471 0
+       coords 51.461 1.349 -27.38
+       angles 0 28.565 0
       }
       {
-       coords 75.891 2.006 -41.051
-       angles 0 29.471 0
+       coords 54.975 1.453 -29.293
+       angles 0 28.896 0
       }
       {
-       coords 79.374 2.091 -43.019
-       angles 0 29.471 0
+       coords 58.477 1.55 -31.226
+       angles 0 29.264 0
       }
       {
-       coords 82.856 2.183 -44.987
-       angles 0 29.102 0
+       coords 61.966 1.635 -33.181
+       angles 0 29.472 0
       }
       {
-       coords 86.352 2.292 -46.933
+       coords 65.449 1.72 -35.149
+       angles 0 29.472 0
+      }
+      {
+       coords 72.414 1.92 -39.085
+       angles 0 29.472 0
+      }
+      {
+       coords 75.896 2.007 -41.053
+       angles 0 29.472 0
+      }
+      {
+       coords 79.378 2.092 -43.021
+       angles 0 29.472 0
+      }
+      {
+       coords 82.861 2.184 -44.99
+       angles 0 29.101 0
+      }
+      {
+       coords 86.356 2.293 -46.935
        angles 0 28.749 0
       }
       {
-       coords 89.859 2.378 -48.857
-       angles 0 28.338 0
+       coords 93.384 2.463 -50.758
+       angles 0 28.365 0
       }
       {
-       coords 100.413 2.663 -54.567
-       angles 0 28.885 0
+       coords 96.904 2.56 -52.658
+       angles 0 28.552 0
       }
       {
-       coords 103.916 2.748 -56.5
-       angles 0 29.355 0
+       coords 100.417 2.664 -54.57
+       angles 0 28.887 0
       }
       {
-       coords 128.202 3.475 -70.435
-       angles 0 30.295 0
+       coords 103.92 2.749 -56.503
+       angles 0 29.356 0
       }
       {
-       coords 142.017 3.91 -78.507
-       angles 0 30.334 0
-      }
-      {
-       coords 148.917 4.158 -82.556
-       angles 0 30.479 0
-      }
-      {
-       coords 152.364 4.298 -84.584
-       angles 0 30.601 0
-      }
-      {
-       coords 159.241 4.545 -88.673
-       angles 0 30.099 0
-      }
-      {
-       coords 170.31 4.947 -92.99
-       angles 0 8.595 0
-      }
-      {
-       coords 178.223 5.202 -94.17
-       angles 0 8.288 0
-      }
-      {
-       coords 182.181 5.35 -94.746
-       angles 0 8.254 0
-      }
-     }
-     $grp StaticModelEntity : "{2AE933B117645D30}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_D.et" {
-      {
-       coords -11.459 -0.307 7.618
-       angles 0 28.332 0
-      }
-      {
-       coords 2.624 0.063 0.022
-       angles 0 28.447 0
-      }
-      {
-       coords 72.409 1.919 -39.083
-       angles 0 29.471 0
-      }
-      {
-       coords 138.563 3.802 -76.489
-       angles 0 30.295 0
-      }
-      {
-       coords 174.266 5.083 -93.588
-       angles 0 8.361 0
-      }
-     }
-     $grp StaticModelEntity : "{CF757F481B81CA5B}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_E.et" {
-      {
-       coords 37.579 0.987 -19.417
-       angles 0 30.989 0
-      }
-      {
-       coords 54.967 1.453 -29.296
-       angles 0 28.835 0
-      }
-     }
-     StaticModelEntity : "{CF9D640E00DB1F85}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_End_Right.et" {
-      coords 185.781 5.493 -95.268
-      angles 0 8.254 0
-     }
-     StaticModelEntity : "{E50084D6609B9F59}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_End_Left.et" {
-      coords -14.964 -0.38 9.508
-      angles 0 28.332 0
-     }
-     $grp StaticModelEntity : "{F2415A706EED436C}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_B.et" {
-      {
-       coords 6.141 0.148 -1.883
-       angles 0 28.447 0
-      }
-      {
-       coords 41.009 1.093 -21.477
-       angles 0 30.387 0
-      }
-      {
-       coords 44.459 1.178 -23.5
-       angles 0 29.397 0
-      }
-      {
-       coords 47.944 1.264 -25.464
-       angles 0 28.758 0
-      }
-      {
-       coords 61.961 1.634 -33.179
-       angles 0 29.471 0
-      }
-      {
-       coords 96.899 2.559 -52.656
-       angles 0 28.549 0
-      }
-      {
-       coords 107.402 2.833 -58.46
+       coords 107.406 2.834 -58.464
        angles 0 29.533 0
       }
       {
-       coords 110.882 2.934 -60.432
-       angles 0 29.698 0
+       coords 110.887 2.934 -60.435
+       angles 0 29.697 0
       }
       {
-       coords 117.823 3.151 -64.411
-       angles 0 30.027 0
+       coords 114.361 3.035 -62.417
+       angles 0 29.955 0
       }
       {
-       coords 121.286 3.259 -66.413
-       angles 0 30.141 0
+       coords 121.29 3.26 -66.416
+       angles 0 30.139 0
       }
       {
-       coords 135.109 3.694 -74.471
-       angles 0 30.295 0
+       coords 131.66 3.586 -72.456
+       angles 0 30.294 0
       }
       {
-       coords 145.47 4.027 -80.527
+       coords 135.114 3.695 -74.473
+       angles 0 30.294 0
+      }
+      {
+       coords 138.568 3.803 -76.491
+       angles 0 30.294 0
+      }
+      {
+       coords 142.022 3.911 -78.509
+       angles 0 30.334 0
+      }
+      {
+       coords 148.922 4.159 -82.558
        angles 0 30.479 0
       }
       {
-       coords 162.702 4.685 -90.679
-       angles 0 23.201 0
+       coords 152.369 4.298 -84.587
+       angles 0 30.601 0
       }
       {
-       coords 166.378 4.793 -92.255
-       angles 0 10.592 0
+       coords 166.384 4.794 -92.256
+       angles 0 10.582 0
+      }
+      {
+       coords 170.316 4.948 -92.991
+       angles 0 8.595 0
+      }
+      {
+       coords 174.271 5.084 -93.589
+       angles 0 8.365 0
+      }
+      {
+       coords 178.228 5.203 -94.171
+       angles 0 8.29 0
+      }
+      {
+       coords 182.187 5.35 -94.747
+       angles 0 8.255 0
+      }
+     }
+     StaticModelEntity : "{CF757F481B81CA5B}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_E.et" {
+      coords 37.538 0.986 -19.498
+      angles 0 30.276 0
+     }
+     StaticModelEntity : "{CF9D640E00DB1F85}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_End_Right.et" {
+      coords 185.786 5.494 -95.27
+      angles 0 8.256 0
+     }
+     StaticModelEntity : "{E50084D6609B9F59}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_End_Left.et" {
+      coords -14.964 -0.38 9.508
+      angles 0 28.604 0
+     }
+     $grp StaticModelEntity : "{F2415A706EED436C}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_B.et" {
+      {
+       coords 6.088 0.149 -1.979
+       angles 0 28.677 0
+      }
+      {
+       coords 9.598 0.238 -3.899
+       angles 0 28.676 0
+      }
+      {
+       coords 20.118 0.52 -9.672
+       angles 0 28.838 0
+      }
+      {
+       coords 27.12 0.721 -13.542
+       angles 0 29.383 0
+      }
+      {
+       coords 117.827 3.151 -64.414
+       angles 0 30.027 0
+      }
+      {
+       coords 124.75 3.368 -68.425
+       angles 0 30.219 0
+      }
+      {
+       coords 145.474 4.027 -80.529
+       angles 0 30.479 0
+      }
+      {
+       coords 155.812 4.432 -86.623
+       angles 0 30.865 0
+      }
+      {
+       coords 159.246 4.546 -88.676
+       angles 0 30.095 0
+      }
+      {
+       coords 162.707 4.685 -90.681
+       angles 0 23.185 0
       }
      }
     }
@@ -2396,6 +2392,411 @@ $grp SplineShapeEntity {
    }
   }
  }
+ {
+  coords 2849.795 679.719 2404.357
+  angles 0 24.994 0
+  Points {
+   ShapePoint "{6B2D57EB657814F9}" {
+    Position -26.67 0.079 -34.812
+   }
+   ShapePoint "{6B2D57EB660DECB0}" {
+    Position -16.704 -0.04 -17.515
+   }
+   ShapePoint "{6B2B3E81F67CF0DE}" {
+    Position -10.66 0 -7.683
+   }
+   ShapePoint "{6B2B3E8329A9558F}" {
+    Position -0.89 -0.041 0.461
+   }
+   ShapePoint "{6B2B3E8329A930A0}" {
+    Position 6.658 0.031 9.709
+   }
+  }
+  LineColor 0 0 0 0
+  {
+   WallGeneratorEntity : "{DC93F35150DEE082}Prefabs/WEGenerators/Pavements/Asphalt/WG_AsphaltPavement_01_Narrow.et" {
+    Flags 0x100003 0
+    m_iSeed 23850
+    {
+     StaticModelEntity : "{17DD16896208D407}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_C.et" {
+      coords 4.108 0 6.357
+      angles 0 307.286 0
+     }
+     $grp StaticModelEntity : "{199181163F247657}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_A.et" {
+      {
+       coords -24.691 0.06 -31.356
+       angles 0 299.802 0
+      }
+      {
+       coords -18.706 -0.031 -20.955
+       angles 0 300.196 0
+      }
+      {
+       coords -16.694 -0.04 -17.497
+       angles 0 299.22 0
+      }
+      {
+       coords -12.774 0.003 -10.523
+       angles 0 307.368 0
+      }
+      {
+       coords -4.152 -0.031 -2.292
+       angles 0 320.091 0
+      }
+      {
+       coords -1.084 -0.031 0.275
+       angles 0 312.124 0
+      }
+      {
+       coords 1.6 -0.022 3.241
+       angles 0 308.843 0
+      }
+     }
+     StaticModelEntity : "{2AE933B117645D30}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_D.et" {
+      coords -14.742 0.018 -14.006
+      angles 0 299.459 0
+     }
+     StaticModelEntity : "{CF757F481B81CA5B}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_E.et" {
+      coords -22.703 0.031 -27.885
+      angles 0 299.926 0
+     }
+     StaticModelEntity : "{CF9D640E00DB1F85}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_End_Right.et" {
+      coords 6.315 0.029 9.249
+      angles 0 306.715 0
+     }
+     StaticModelEntity : "{E50084D6609B9F59}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_End_Left.et" {
+      coords -26.67 0.079 -34.812
+      angles 0 299.802 0
+     }
+     $grp StaticModelEntity : "{F2415A706EED436C}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_B.et" {
+      {
+       coords -20.707 0 -24.418
+       angles 0 300.019 0
+      }
+      {
+       coords -10.347 0 -7.344
+       angles 0 318.532 0
+      }
+      {
+       coords -7.349 -0.018 -4.695
+       angles 0 323.067 0
+      }
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2820.763 679.781 2411.742
+  angles 0 24.994 0
+  Points {
+   ShapePoint "{6B2D57EB660DECB0}" {
+    Position 5.626 -0.091 9.339
+   }
+   ShapePoint "{6B2D57EB657814F9}" {
+    Position 4.468 -0.031 3.783
+   }
+   ShapePoint "{6B2D57E95B44FB7C}" {
+    Position -0.973 0 -1.486
+   }
+   ShapePoint "{6B2D57E95E88E8A0}" {
+    Position -7.706 0.073 -5.288
+    Data {
+     SplinePointData SplinePointData {
+      InTangent -14.638 0.119 -5.528
+      OutTangent -14.638 0.119 -5.528
+     }
+    }
+   }
+   ShapePoint "{6B2D57E95FD4AA35}" {
+    Position -18.963 0.162 -12.53
+   }
+   ShapePoint "{6B2D57E95D031E57}" {
+    Position -23.858 0.225 -19.183
+   }
+   ShapePoint "{6B2D57E9525BAA33}" {
+    Position -28.368 0.265 -27.975
+   }
+   ShapePoint "{6B2D57E9537D9758}" {
+    Position -32.166 0.25 -39.967
+   }
+   ShapePoint "{6B2D57E95191A8CD}" {
+    Position -36.727 0.25 -54.713
+   }
+   ShapePoint "{6B2D57E956B5A136}" {
+    Position -40.723 0.281 -68.584
+   }
+   ShapePoint "{6B2D57E95706C7BB}" {
+    Position -44.652 0.281 -78.678
+   }
+   ShapePoint "{6B2D57E94A94C3A1}" {
+    Position -48.642 0.312 -86.156
+   }
+  }
+  LineColor 0 0 0 0
+  {
+   WallGeneratorEntity : "{DC93F35150DEE082}Prefabs/WEGenerators/Pavements/Asphalt/WG_AsphaltPavement_01_Narrow.et" {
+    Flags 0x100003 0
+    m_iSeed 178
+    {
+     $grp StaticModelEntity : "{17DD16896208D407}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_C.et" {
+      {
+       coords -22.437 0.194 -16.742
+       angles 0 120.346 0
+      }
+      {
+       coords -28.094 0.249 -27.314
+       angles 0 110.189 0
+      }
+      {
+       coords -36.515 0.267 -54.013
+       angles 0 106.193 0
+      }
+      {
+       coords -40.99 0.281 -69.374
+       angles 0 109.875 0
+      }
+     }
+     $grp StaticModelEntity : "{199181163F247657}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_A.et" {
+      {
+       coords 3.031 -0.016 1.971
+       angles 0 138.134 0
+      }
+      {
+       coords 0.052 0 -0.698
+       angles 0 142.205 0
+      }
+      {
+       coords -3.109 0.022 -3.15
+       angles 0 154.112 0
+      }
+      {
+       coords -6.708 0.057 -4.896
+       angles 0 156.794 0
+      }
+      {
+       coords -10.384 0.098 -6.472
+       angles 0 149.374 0
+      }
+      {
+       coords -17.029 0.156 -10.907
+       angles 0 138.856 0
+      }
+      {
+       coords -20.041 0.175 -13.539
+       angles 0 126.797 0
+      }
+      {
+       coords -29.474 0.24 -31.069
+       angles 0 107.042 0
+      }
+      {
+       coords -30.646 0.25 -34.893
+       angles 0 106.636 0
+      }
+      {
+       coords -31.792 0.265 -38.726
+       angles 0 107.178 0
+      }
+      {
+       coords -32.973 0.25 -42.547
+       angles 0 107.358 0
+      }
+      {
+       coords -35.35 0.265 -50.186
+       angles 0 106.931 0
+      }
+      {
+       coords -37.631 0.25 -57.855
+       angles 0 105.522 0
+      }
+      {
+       coords -38.701 0.302 -61.709
+       angles 0 105.776 0
+      }
+      {
+       coords -39.789 0.281 -65.558
+       angles 0 107.481 0
+      }
+      {
+       coords -43.849 0.281 -76.844
+       angles 0 114.764 0
+      }
+      {
+       coords -45.525 0.286 -80.476
+       angles 0 118.239 0
+      }
+     }
+     $grp StaticModelEntity : "{CF757F481B81CA5B}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_E.et" {
+      {
+       coords -13.826 0.125 -8.51
+       angles 0 143.193 0
+      }
+      {
+       coords -42.35 0.281 -73.136
+       angles 0 112.011 0
+      }
+     }
+     StaticModelEntity : "{CF9D640E00DB1F85}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_End_Right.et" {
+      coords -47.238 0.302 -83.685
+      angles 0 119.603 0
+     }
+     StaticModelEntity : "{E50084D6609B9F59}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_End_Left.et" {
+      coords 5.626 -0.091 9.339
+      angles 0 97.491 0
+     }
+     $grp StaticModelEntity : "{F2415A706EED436C}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_B.et" {
+      {
+       coords 5.107 -0.046 5.391
+       angles 0 121.265 0
+      }
+      {
+       coords -24.458 0.219 -20.194
+       angles 0 119.162 0
+      }
+      {
+       coords -26.408 0.219 -23.687
+       angles 0 114.929 0
+      }
+      {
+       coords -34.167 0.25 -46.365
+       angles 0 107.213 0
+      }
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2802.616 679.955 2396.262
+  LineColor 0 0 0 0
+  {
+   WallGeneratorEntity : "{DC93F35150DEE082}Prefabs/WEGenerators/Pavements/Asphalt/WG_AsphaltPavement_01_Narrow.et" {
+    Flags 0x100003 0
+    m_iSeed 19365
+   }
+  }
+ }
+ {
+  coords 2886.429 679.302 2382.674
+  Points {
+   ShapePoint "{6B2B3E81F67CF0DE}" {
+    Position -21.327 0.09 -33.805
+   }
+   ShapePoint "{6B2B3E8329A930A0}" {
+    Position 1.22 -0.152 1.708
+   }
+  }
+  LineColor 0 0 0 0
+  {
+   WallGeneratorEntity : "{DC93F35150DEE082}Prefabs/WEGenerators/Pavements/Asphalt/WG_AsphaltPavement_01_Narrow.et" {
+    Flags 0x100003 0
+    m_iSeed 17521
+    {
+     StaticModelEntity : "{17DD16896208D407}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_C.et" {
+      coords -2.04 0.017 -3.427
+      angles 0 302.411 0
+     }
+     $grp StaticModelEntity : "{199181163F247657}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_A.et" {
+      {
+       coords -14.904 0.073 -23.689
+       angles 0 302.411 0
+      }
+      {
+       coords -12.76 0.068 -20.312
+       angles 0 302.411 0
+      }
+      {
+       coords -10.616 0.046 -16.935
+       angles 0 302.411 0
+      }
+      {
+       coords -8.472 0.042 -13.558
+       angles 0 302.411 0
+      }
+     }
+     StaticModelEntity : "{CF9D640E00DB1F85}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_End_Right.et" {
+      coords -0.091 -0.138 -0.357
+      angles 0 302.411 0
+     }
+     StaticModelEntity : "{E50084D6609B9F59}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_End_Left.et" {
+      coords -21.327 0.09 -33.805
+      angles 0 302.411 0
+     }
+     $grp StaticModelEntity : "{F2415A706EED436C}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Narrow_4m_B.et" {
+      {
+       coords -19.192 0.073 -30.443
+       angles 0 302.411 0
+      }
+      {
+       coords -17.048 0.073 -27.066
+       angles 0 302.411 0
+      }
+      {
+       coords -6.328 0.043 -10.181
+       angles 0 302.411 0
+      }
+      {
+       coords -4.184 0.042 -6.804
+       angles 0 302.411 0
+      }
+     }
+    }
+   }
+  }
+ }
+}
+SCR_DestructibleBuildingEntity : "{00FD2B4A0BDEC271}Prefabs/Structures/Commercial/FuelStations/FuelStation_E_01/HouseAddons/FuelStation_E_01_building.et" {
+ coords 2803.317 0.256 2384.969
+ angles 0 -28.895 0
+ {
+  GenericEntity {
+  }
+  SCR_DestructibleEntity : "{32CDE9FE3FB35D51}Prefabs/Props/Garbage/Bins/BinStreet_01.et" {
+   coords 4.058 0.033 2.488
+   angles 0 -90.848 0
+  }
+  SCR_DestructibleEntity : "{33C0565C5FE1ED74}Prefabs/Props/Civilian/BenchStreet/BenchStreet_02.et" {
+   coords 9.413 0.148 -2.814
+   angles 0 -0.287 0
+  }
+  $grp StaticModelEntity : "{85C71F17C37D274C}Prefabs/Structures/BuildingParts/Entry/Entry_Block_Platform_01_3x6.et" {
+   {
+    coords 9.284 0.062 -0.21
+    angles 0 89.679 0
+   }
+   {
+    coords 6.409 0.039 -2.466
+    angles 0 89.679 0
+   }
+   {
+    coords -7.067 -0.032 -2.542
+    angles 0 89.679 0
+   }
+   {
+    coords -7.12 -0.031 0.794
+    angles 0 -0.321 0
+   }
+  }
+  GenericEntity : "{A4D0B331414901A5}Prefabs/Structures/Commercial/FuelStations/FuelStation_E_01/HouseAddons/FuelStation_E_01_tankpistol.et" {
+   coords 8.939 0.068 2.539
+   angles 0 0.429 0
+  }
+  $grp StaticModelEntity : "{AE73676ABA995907}Prefabs/Structures/BuildingParts/Entry/Entry_Block_Platform_01_3x12.et" {
+   {
+    coords 1.75 0 1.12
+    angles 0 178.59 0
+   }
+   {
+    coords -1.139 -0.031 -3.964
+    angles 0 -179.996 0
+   }
+  }
+  SCR_DestructibleBuildingEntity : "{E9F0814557EC3DA9}Prefabs/Structures/Commercial/FuelStations/FuelStation_E_01/HouseAddons/FuelStation_E_01_roof.et" {
+   coords 7.182 0.062 2.388
+   angles 0 178.466 0
+  }
+ }
 }
 $grp SCR_DestructibleBuildingEntity : "{0281C8310F67BD81}Prefabs/Structures/Houses/Village/House_Village_E_1I08/House_Village_E_1I08_Base.et" {
  {
@@ -2403,8 +2804,8 @@ $grp SCR_DestructibleBuildingEntity : "{0281C8310F67BD81}Prefabs/Structures/Hous
   angles 0 32.51 0
  }
  {
-  coords 2801.957 0.2 2385.055
-  angles 0 -41.292 0
+  coords 2759.469 0.138 2342.889
+  angles 0 -40.204 0
  }
 }
 StaticModelEntity : "{03EB5B0650087E0C}Prefabs/Structures/Cultural/Calvaries/CalvaryLarge_01_12.et" {
@@ -3405,6 +3806,22 @@ $grp GenericEntity : "{72E42BEAFED9B5A7}Prefabs/Props/Garbage/Bins/GarbageContai
    }
   }
  }
+ {
+  coords 3009.34 682.148 2335.193
+  angles 0 -59.687 0
+ }
+ {
+  coords 3010.387 682.153 2336.991
+  angles 0 -59.687 0
+ }
+ {
+  coords 2955.958 680.167 2377.292
+  angles 0 32.554 0
+ }
+ {
+  coords 3036.411 682.964 2326.065
+  angles 0 -61.63 0
+ }
 }
 GenericEntity : "{7E8CF7366D10C7C4}Prefabs/Props/Recreation/Beach/Lounger_01/Lounger_01_blue.et" {
  coords 2393.165 1074.964 3906.387
@@ -3431,6 +3848,10 @@ $grp GenericEntity : "{7FCD4E7C25D886A8}Prefabs/Structures/Signs/Traffic/SignBus
   coords 2481.247 1075.906 3965.066
   angles 0 152.843 0
  }
+}
+GenericEntity : "{84B029EBE9BD61C8}Prefabs/Props/Industrial/Pallets/MarsBoxContainer_01.et" {
+ coords 3038.38 682.976 2329.95
+ angles 0 -61.037 0
 }
 $grp StaticModelEntity : "{84CB4C5EC2DAFE91}PrefabLibrary/DefaultLibrary/Infrastructure/Roads/ConcreteKerb_01_2m_v2.et" {
  {
@@ -3514,6 +3935,10 @@ $grp SCR_DestructibleBuildingEntity : "{92AC652FED0FC35A}Prefabs/Structures/Hous
  {
   coords 3088.703 0.106 2330.609
   angles 0 127.868 0
+ }
+ {
+  coords 2888.809 0 2369.006
+  angles 0 32.034 0
  }
 }
 SCR_DestructibleBuildingEntity : "{9606669975C97DC9}Prefabs/Structures/Military/Houses/GuardHouse_02/GuardHouse_02_civilian.et" {
@@ -4057,8 +4482,8 @@ $grp SCR_DestructibleBuildingEntity : "{E8C4D8095BADC7E4}Prefabs/Structures/Wall
 }
 $grp SCR_DestructibleBuildingEntity : "{EDBC0E94793BA9F1}Prefabs/Structures/Houses/Village/House_Village_E_1I01/House_Village_E_1I01.et" {
  {
-  coords 2876.548 -0.039 2347.923
-  angles 0 -151.056 0
+  coords 2876.742 -0.041 2348.793
+  angles 0 31.006 0
  }
  {
   coords 3006.258 0.209 2367.102

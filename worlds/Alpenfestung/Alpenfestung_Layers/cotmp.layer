@@ -633,6 +633,51 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{3B3F46AE50FE582D}PrefabLibrary/De
   angles 5.281 85 -6.212
   scale 1.04
  }
+ {
+  coords 3265.388 682.907 2625.863
+  angles -14.896 -56.036 -2.029
+  scale 1
+ }
+ {
+  coords 3258.002 682.287 2602.626
+  angles -15.026 -65.272 0.36
+  scale 1
+ }
+ {
+  coords 3240.875 682.005 2580.043
+  angles 33.493 144.104 8.675
+  scale 1
+ }
+ {
+  coords 3205.984 681.376 2562.53
+  angles -1.879 147.528 -2.32
+  scale 1.1
+ }
+ {
+  coords 3192.103 681.008 2561.037
+  angles -18.023 2.833 -0.863
+  scale 1.1
+ }
+ {
+  coords 3255.646 681.577 2618.702
+  angles 2.116 -33.422 2.349
+  scale 1.2
+ }
+ {
+  coords 3244.097 680.881 2613.584
+  angles 25.553 148.439 5.766
+  scale 1.2
+ }
+ {
+  coords 3229.855 681.045 2598.897
+  angles 4.17 146.325 5.897
+  scale 1.2
+ }
+ {
+  coords 3206.015 679.841 2584.71
+  angles -15.775 144.227 6.113
+  scale 1.2
+ }
 }
 $grp GenericEntity : "{44F351CBE3DC001E}Prefabs/Rocks/Granite/GraniteSurfaceCliff_03_rough.et" {
  {
@@ -1705,6 +1750,102 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{576B724EEC3AD703}PrefabLibrary/De
   angles -13.297 -41.88 -0.743
   scale 0.9
  }
+ {
+  coords 3260.254 681.544 2618.255
+  angles -5.666 -58.05 -12.507
+  scale 0.91
+ }
+ {
+  coords 3261.616 681.709 2611.015
+  angles -9.169 -87.385 1.495
+ }
+ {
+  coords 3255.48 681.248 2592.138
+  angles -10.675 118.729 3.999
+ }
+ {
+  coords 3250.901 682.084 2586.632
+  angles 8.913 -49.899 -1.831
+ }
+ {
+  coords 3234.228 681.778 2575.639
+  angles -16.107 -27.923 -4.769
+  scale 0.8
+ }
+ {
+  coords 3226.202 681.232 2572.213
+  angles 13.204 163.557 -1.526
+  scale 1.1
+ }
+ {
+  coords 3216.187 681.35 2565.145
+  angles -7.106 151.306 3.089
+ }
+ {
+  coords 3198.974 680.745 2557.093
+  angles -5.247 -127.586 -4.119
+ }
+ {
+  coords 3181.792 680.781 2560.348
+  angles -3.084 -148.85 -1.649
+  scale 0.8
+ }
+ {
+  coords 3176.755 680.189 2555.774
+  angles -4.12 -152.104 -3.13
+  scale 1.2
+ }
+ {
+  coords 3254.1 680.734 2612.172
+  angles 0.522 -67.967 -8.673
+ }
+ {
+  coords 3248.965 681.45 2610.927
+  angles 14.052 -34.965 -3.961
+  scale 0.8
+ }
+ {
+  coords 3239.688 681.215 2604.956
+  angles 13.189 -44.829 -0.361
+  scale 0.8
+ }
+ {
+  coords 3222.788 680.887 2593.831
+  angles 2.22 141.891 -1.695
+  scale 0.8
+ }
+ {
+  coords 3215.743 680.659 2585.713
+  angles 1.743 94.847 3.602
+ }
+ {
+  coords 3197.84 679.545 2578.668
+  angles 2.196 128.785 1.478
+  scale 0.8
+ }
+ {
+  coords 3171.108 679.174 2564.938
+  angles 2.834 -24.404 -1.376
+  scale 0.8
+ }
+ {
+  coords 3190.834 678.932 2575.265
+  angles -2.48 143.422 3.54
+ }
+ {
+  coords 3182.721 678.158 2564.341
+  angles 2.956 65.341 3.154
+  scale 1.3
+ }
+ {
+  coords 3169.196 678.445 2561.313
+  angles -9.58 56.953 0.147
+ }
+ {
+  coords 3274.854 682.448 2633.27
+  angles -1.007 -35.308 -8.13
+  scale 1.2
+ }
 }
 SCR_DestructibleBuildingEntity : "{5943A8F87263D906}Prefabs/Structures/Agriculture/Barn/Barn_E_01/Barn_E_01_old.et" {
  coords 3041.358 0.154 2242.726
@@ -2071,10 +2212,6 @@ $grp GenericEntity : "{A16F1D32EF399775}Prefabs/Rocks/Granite/GraniteSurfaceClif
   scale 0.81
  }
 }
-SCR_DestructibleBuildingEntity : "{A548C1C5370D0734}Prefabs/Structures/Houses/Garage/Garage_E_01/Garage_E_01.et" {
- coords 2783.599 0.02 2413.246
- angles 0 121 0
-}
 $grp SCR_DestructibleBuildingEntity : "{BEF9077AF9F93AE7}Prefabs/Structures/Houses/Village/House_Mountain_E_1I01/House_Mountain_E_1I01.et" {
  {
   coords 2944 0.503 2378
@@ -2323,7 +2460,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{DEA30A575C1BCF46}PrefabLibrary/De
   scale 1.04
  }
  {
-  coords 3279.048 683.432 2705.613
+  coords 3280.154 682.612 2705.151
   angles -1.014 22 34.38
   scale 0.88
  }
@@ -2630,10 +2767,6 @@ $grp SCR_DestructibleBuildingEntity : "{EDBC0E94793BA9F1}Prefabs/Structures/Hous
  {
   coords 3106.895 0.416 2310.71
   angles 0 -31.074 0
- }
- {
-  coords 2765.916 -0.026 2343.648
-  angles 0 45.047 0
  }
  {
   coords 2813.485 0.02 2421.086

@@ -2625,7 +2625,7 @@ $grp SplineShapeEntity {
     }
    }
    ShapePoint "{6B2B3EA7A70A2967}" {
-    Position -171.762 -4.126 -135.795
+    Position -173.09 -4.127 -136.44
    }
   }
   {
@@ -2660,7 +2660,7 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{6B2B3EBA2CF6DA39}" {
-        Position -171.762 -4.126 -135.795
+        Position -173.09 -4.127 -136.44
        }
       }
       IsClosedSpline 0
