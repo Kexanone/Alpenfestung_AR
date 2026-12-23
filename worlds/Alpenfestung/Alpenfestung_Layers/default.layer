@@ -3,14 +3,8 @@ SCR_MapEntity MapEntity : "{21C189074DAB7E90}Prefabs/World/DefaultWorld/MapEntit
  "Map Geometry Data" "{C22AF54E161D50EB}worlds/Alpenfestung/GM_Alpenfestung.topo"
  "Satellite background image" "{65BB9F264BEA3891}UI/Textures/AF_SatMap.edds"
 }
-DestructionManager DestructionManager {
- components {
-  RplComponent "{5A20EB91AC631BE6}" {
-   Streamable Disabled
-  }
- }
- coords 7833.725 1175.753 6418.464
- RegionalDestructionManagerPrefab "{6CE5A45F15803631}Prefabs/Systems/Destruction/RegionalDestructionManager.et"
+SCR_DestructionManager DestructionManager : "{E5B570B5F32A7BAE}Prefabs/Systems/Destruction/DestructionManager.et" {
+ coords 3.857 702.273 4.806
 }
 $grp GenericEntity {
  RefSphere1 {
@@ -58,10 +52,43 @@ GenericEntity : "{649C68D69EFEBC16}Prefabs/Structures/Military/Bunkers/Artillery
 RadioBroadcastManager RadioBroadcastManager : "{66B93BC296E2F977}Prefabs/Systems/Radio/RadioBroadcastManager_Everon.et" {
  coords 3057.089 688.779 2440.413
 }
-SoundWorld : "{8A8604E158704937}Prefabs/Sounds/SoundWorld/SoundWorld_Eden.et" {
+$grp SCR_IndestructibleEnvironmentalEntity : "{735E970ACBB1B473}Prefabs/Rocks/Granite/Granite_Boulder_01.et" {
+ BorderBoulder1 {
+  coords 9980.728 -2.525 1.387
+  angles 1.745 156.415 -2.712
+  scale 0.658
+ }
+ BorderBoulder2 {
+  coords 4.77 -2.697 9979.634
+  angles 1.745 156.415 -2.712
+  scale 0.658
+ }
+ BorderBoulder3 {
+  coords 5550.847 -1.92 8494.845
+  angles 1.745 156.415 -2.712
+  scale 0.658
+ }
+ BorderBoulder4 {
+  coords 9978.248 -1.943 9978.997
+  angles 1.745 156.415 -2.712
+  scale 0.658
+ }
+ BorderBoulder5 {
+  coords 0.569 -2.955 0.561
+  angles 1.745 156.415 -2.712
+  scale 0.658
+ }
+}
+GenericEntity ForestSyncManager : "{7699E66077068406}Prefabs/World/Game/ForestSyncManager.et" {
+ coords 8.698 701.816 9.036
+}
+SoundWorld SoundWorld : "{8A8604E158704937}Prefabs/Sounds/SoundWorld/SoundWorld_Eden.et" {
  coords 2.669 702.5 1.881
  Soundmap "{8A6A4CC74AF59868}worlds/Alpenfestung/GM_Alpenfestung.smap"
 }
-GameEnvironmentProbeEntity : "{B6B6A21399C5571B}Prefabs/World/DefaultWorld/EnvProbe_Default.et" {
+SCR_MPDestructionManager MPDestructionManager : "{9BB369F2803C6F71}Prefabs/MP/MPDestructionManager.et" {
+ coords 3.729 702.16 3.111
+}
+GameEnvironmentProbeEntity Probe : "{B6B6A21399C5571B}Prefabs/World/DefaultWorld/EnvProbe_Default.et" {
  coords 2888.891 691.849 2281.771
 }

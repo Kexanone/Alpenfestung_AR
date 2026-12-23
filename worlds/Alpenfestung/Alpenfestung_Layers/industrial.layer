@@ -364,9 +364,6 @@ GenericEntity : "{754BF6213A318556}Prefabs/Props/Industrial/ConcretePanel_01_D.e
  coords 3203.017 685.599 2436.698
  angles 0 0 41.298
 }
-GenericEntity : "{7699E66077068406}Prefabs/World/Game/ForestSyncManager.et" {
- coords 8.698 701.816 9.036
-}
 $grp GenericEntity : "{795552B887CD50E7}Prefabs/Props/Industrial/ConcretePanel_01_stack.et" {
  {
   coords 3200.039 684.23 2434.357
