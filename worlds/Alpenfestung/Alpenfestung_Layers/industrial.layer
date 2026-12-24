@@ -271,6 +271,382 @@ $grp PolylineShapeEntity {
    }
   }
  }
+ {
+  coords 2709.236 230.094 2325.344
+  Points {
+   ShapePoint "{6B3013E85D503BC6}" {
+    Position -25.642 -0.001 -56.641
+   }
+   ShapePoint "{6B3013E821C56397}" {
+    Position -28.111 -0.001 -55.232
+   }
+   ShapePoint "{6B3013E82A112B23}" {
+    Position -16.572 -0.293 -37.561
+   }
+   ShapePoint "{6B3013E80F844D0E}" {
+    Position -22.148 -0.001 -35.207
+   }
+   ShapePoint "{6B3013E80B996F4C}" {
+    Position -3.196 -0.082 -5.055
+   }
+   ShapePoint "{6B3013E8C44C2719}" {
+    Position -6.199 0.015 0.17
+   }
+   ShapePoint "{6B3013E8C44C07C0}" {
+    Position 3.568 0.033 1.604
+   }
+  }
+  LineColor 0 0 0 0
+  {
+   WallGeneratorEntity : "{2F2706D3952846F0}Prefabs/WEGenerators/Walls/Wooden/WG_WoodenWall_02.et" {
+    Flags 0x100003 0
+    m_iSeed 9732
+    {
+     $grp SCR_DestructibleEntity : "{13219FE011DD3FEF}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_4m_A.et" {
+      {
+       coords -22.151 -0 -35.241
+       angles 0 -57.874 0
+      }
+      {
+       coords -2.978 0.01 -4.759
+       angles 0 -123.169 0
+      }
+      {
+       coords -6.312 0.011 0.294
+       angles 0 -7.55 0
+      }
+     }
+     $grp SCR_DestructibleEntity : "{13449740EE495C79}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_8m_A.et" {
+      {
+       coords -23.286 -0 -48.811
+       angles 0 -59.171 0
+      }
+      {
+       coords -15.758 -0.166 -25.061
+       angles 0 -57.874 0
+      }
+      {
+       coords -9.384 -0.078 -14.91
+       angles 0 -57.874 0
+      }
+     }
+     $grp SCR_DestructibleEntity : "{5585E2968ACE1D4B}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_4m_B.et" {
+      {
+       coords -19.197 -0.334 -41.96
+       angles 0 -59.171 0
+      }
+      {
+       coords -17.104 -0.396 -38.51
+       angles 0 -146.78 0
+      }
+      {
+       coords -11.515 -0.136 -18.303
+       angles 0 -57.874 0
+      }
+      {
+       coords -5.141 0.034 -8.152
+       angles 0 -57.874 0
+      }
+      {
+       coords -2.326 0.011 0.822
+       angles 0 -7.55 0
+      }
+     }
+     $grp SCR_DestructibleEntity : "{63EC0D3983F96A5C}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_2m.et" {
+      {
+       coords -25.616 -0 -56.656
+       angles 0 -150.284 0
+      }
+      {
+       coords -20.449 -0.16 -36.32
+       angles 0 -146.78 0
+      }
+      {
+       coords -5.177 0.062 -1.393
+       angles 0 -123.169 0
+      }
+      {
+       coords 1.646 0.031 1.349
+       angles 0 -7.55 0
+      }
+     }
+     SCR_DestructibleEntity : "{6BB2540CAAD4120B}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_Pole.et" {
+      coords 3.629 0.032 1.612
+      angles 0 -7.55 0
+     }
+     $grp SCR_DestructibleEntity : "{7F10A3A0528DD357}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_8m_B.et" {
+      {
+       coords -27.386 -0 -55.68
+       angles 0 -59.171 0
+      }
+      {
+       coords -20.013 -0.132 -31.836
+       angles 0 -57.874 0
+      }
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2714.861 230.112 2326.83
+  Points {
+   ShapePoint "{6B3013E846927669}" {
+    Position 4.808 -0.005 2.125
+   }
+   ShapePoint "{6B3013E84693A859}" {
+    Position 13 -0.01 4.919
+   }
+   ShapePoint "{6B3013EF926BB614}" {
+    Position 44.646 -0.448 -13.497
+   }
+   ShapePoint "{6B3013EF865EC988}" {
+    Position 3.897 -0.326 -79.038
+   }
+   ShapePoint "{6B3013EFB3FCDEE9}" {
+    Position -25.172 -0.268 -61.526
+   }
+  }
+  LineColor 0 0 0 0
+  {
+   WallGeneratorEntity : "{2F2706D3952846F0}Prefabs/WEGenerators/Walls/Wooden/WG_WoodenWall_02.et" {
+    Flags 0x100003 0
+    m_iSeed 3399
+    {
+     $grp SCR_DestructibleEntity : "{13219FE011DD3FEF}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_4m_A.et" {
+      {
+       coords 19.303 -0.212 0.801
+       angles 0 29.432 0
+      }
+      {
+       coords 36.703 -0.365 -9.016
+       angles 0 29.432 0
+      }
+      {
+       coords 40.204 -0.396 -10.991
+       angles 0 29.432 0
+      }
+      {
+       coords 31.375 -0.622 -33.473
+       angles 0 -238.908 0
+      }
+      {
+       coords 6.583 -0.268 -74.584
+       angles 0 -238.908 0
+      }
+      {
+       coords 1.005 -0.268 -76.11
+       angles 0 -150.876 0
+      }
+      {
+       coords -2.507 -0.268 -74.153
+       angles 0 -150.876 0
+      }
+      {
+       coords -6.019 -0.268 -72.196
+       angles 0 -150.876 0
+      }
+     }
+     $grp SCR_DestructibleEntity : "{13449740EE495C79}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_8m_A.et" {
+      {
+       coords 12.354 -0.029 4.722
+       angles 0 29.432 0
+      }
+      {
+       coords 22.805 -0.242 -1.174
+       angles 0 29.432 0
+      }
+      {
+       coords 29.754 -0.299 -5.095
+       angles 0 29.432 0
+      }
+      {
+       coords 39.616 -0.502 -19.807
+       angles 0 -238.908 0
+      }
+      {
+       coords 35.496 -0.578 -26.64
+       angles 0 -238.908 0
+      }
+      {
+       coords 10.704 -0.757 -67.751
+       angles 0 -238.908 0
+      }
+      {
+       coords -9.532 -0.268 -70.24
+       angles 0 -150.876 0
+      }
+     }
+     SCR_DestructibleEntity : "{5585E2968ACE1D4B}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_4m_B.et" {
+      coords 12.773 -0.713 -64.319
+      angles 0 -238.908 0
+     }
+     SCR_DestructibleEntity : "{63EC0D3983F96A5C}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_2m.et" {
+      coords -23.491 -0.222 -62.462
+      angles 0 -150.876 0
+     }
+     SCR_DestructibleEntity : "{6BB2540CAAD4120B}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_Pole.et" {
+      coords -25.239 -0.101 -61.489
+      angles 0 -150.876 0
+     }
+     SCR_DestructibleEntity : "{7A3449DF32A16042}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_D.et" {
+      coords 4.518 -0.268 -78.067
+      angles 0 -150.876 0
+     }
+     $grp SCR_DestructibleEntity : "{7F10A3A0528DD357}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_8m_B.et" {
+      {
+       coords 4.78 -0.005 2.115
+       angles 0 -18.833 0
+      }
+      {
+       coords 43.748 -0.434 -12.956
+       angles 0 -238.908 0
+      }
+      {
+       coords 29.299 -0.645 -36.916
+       angles 0 -238.908 0
+      }
+      {
+       coords 25.167 -0.689 -43.767
+       angles 0 -238.908 0
+      }
+      {
+       coords 21.036 -0.765 -50.618
+       angles 0 -238.908 0
+      }
+      {
+       coords 16.904 -0.373 -57.468
+       angles 0 -238.908 0
+      }
+      {
+       coords -16.502 -0.268 -66.356
+       angles 0 -150.876 0
+      }
+     }
+    }
+   }
+  }
+ }
+}
+$grp SplineShapeEntity {
+ {
+  coords 2717.699 230.13 2328.302
+  Points {
+   ShapePoint "{6B3013E94726779A}" {
+    Position -1.371 0.021 0.914
+   }
+   ShapePoint "{6B3013E9472795A1}" {
+    Position -3.08 -0.186 -5.882
+    Data {
+     SplinePointData SplinePointData {
+      InTangent -8.194 -0.145 -13.891
+      OutTangent -8.194 -0.145 -13.891
+     }
+    }
+   }
+   ShapePoint "{6B3013E97707F7F2}" {
+    Position -21.943 -0.329 -32.829
+   }
+  }
+  {
+   RoadGeneratorEntity : "{8E83BBD5CEC42A11}Prefabs/WEGenerators/Roads/Dirt/RG_Road_Dirt_01.et" {
+    coords 0 0 0
+    AdjustHeightMap 0
+    {
+     RoadEntity {
+      ID "523EAA80CAA6C6B5"
+      SplinePoints {
+       ShapePoint "{52346539D885C296}" {
+        Position -1.371 0.021 0.914
+       }
+       ShapePoint "{52346539D885C1A2}" {
+        Position -3.08 -0.186 -5.882
+        Data {
+         SplinePointData "{00000000D8F1BA4F}" {
+          InTangent -8.194 -0.145 -13.891
+          OutTangent -8.194 -0.145 -13.891
+         }
+        }
+       }
+       ShapePoint "{6B3013E967064FA0}" {
+        Position -21.943 -0.329 -32.829
+       }
+      }
+      IsClosedSpline 0
+      Width 4
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 2706.849 230.017 2315.19
+  Points {
+   ShapePoint "{6B3013E94726779A}" {
+    Position 9.28 0.137 13.677
+   }
+   ShapePoint "{6B3013E9472795A1}" {
+    Position 14.32 -0.129 8.368
+    Data {
+     SplinePointData SplinePointData {
+      InTangent 13.365 0.015 -6.249
+      OutTangent 13.365 0.015 -6.249
+     }
+    }
+   }
+   ShapePoint "{6B3013ED5C3E7714}" {
+    Position 26.889 -0.18 8.417
+    Data {
+     SplinePointData SplinePointData {
+      InTangent 18.036 -0.132 -10.059
+      OutTangent 18.036 -0.132 -10.059
+     }
+    }
+   }
+   ShapePoint "{6B3013ED520B3290}" {
+    Position 45.171 -0.33 -2.456
+   }
+  }
+  {
+   RoadGeneratorEntity : "{8E83BBD5CEC42A11}Prefabs/WEGenerators/Roads/Dirt/RG_Road_Dirt_01.et" {
+    coords 0 0 0
+    AdjustHeightMap 0
+    {
+     RoadEntity {
+      ID "523EAA80CAA6C6B5"
+      SplinePoints {
+       ShapePoint "{52346539D885C296}" {
+        Position 9.28 0.137 13.677
+       }
+       ShapePoint "{52346539D885C1A2}" {
+        Position 14.32 -0.129 8.368
+        Data {
+         SplinePointData "{00000000D8F1BA4F}" {
+          InTangent 13.365 0.015 -6.249
+          OutTangent 13.365 0.015 -6.249
+         }
+        }
+       }
+       ShapePoint "{6B3013ED5C3EDEBF}" {
+        Position 26.889 -0.18 8.417
+        Data {
+         SplinePointData "{00000000D8F1BA4F}" {
+          InTangent 18.036 -0.132 -10.059
+          OutTangent 18.036 -0.132 -10.059
+         }
+        }
+       }
+       ShapePoint "{6B3013ED520B91F8}" {
+        Position 45.171 -0.33 -2.456
+       }
+      }
+      IsClosedSpline 0
+      Width 4
+     }
+    }
+   }
+  }
+ }
 }
 $grp StaticModelEntity : "{0D3E53CF82073840}Prefabs/Structures/BuildingParts/Doors/DoorSet_TinWall_01_Gate.et" {
  {
@@ -281,9 +657,6 @@ $grp StaticModelEntity : "{0D3E53CF82073840}Prefabs/Structures/BuildingParts/Doo
   coords 3202.941 -0.063 2405.056
   angles 0 -169.118 0
  }
-}
-GenericEntity : "{13FD3EC5D111AD6D}Prefabs/Props/Forest/WoodPile/WoodPile_01_A.et" {
- coords 2708.291 229.924 2313.401
 }
 GenericEntity : "{14225F5BB48F0C00}Prefabs/Props/Construction/ContainerMetal_01/ContainerMetal_01_base.et" {
  coords 3199.688 234.338 2428.699
@@ -304,12 +677,64 @@ SCR_DestructibleBuildingEntity : "{1A18A755842DCA36}Prefabs/Structures/Industria
  coords 2730.125 0.425 2296.554
  angles 0 -148.903 0
 }
+$grp GenericEntity : "{1D1BBD7F52F71839}Prefabs/Props/Forest/WoodPile/WoodPile_02_scattered.et" {
+ {
+  coords 2744.112 229.689 2310.491
+  angles 0 31.097 0
+  scale 1.2
+ }
+ {
+  coords 2735.844 229.791 2315.712
+  angles 0 31.097 0
+  scale 1.191
+ }
+}
 GenericEntity : "{22E2462FA3AE0849}Prefabs/Props/Construction/ConcretePipe/ConcretePipe_01_Long_Pile.et" {
  coords 3199.828 234.176 2443.812
+}
+GenericEntity : "{29AC23F2168181A9}Prefabs/Structures/BuildingParts/Industrial/Sawmill_E_01_LogFeeder.et" {
+ coords 2711.222 229.844 2281.71
+ angles 0 121.097 0
+}
+GenericEntity : "{2AE32F7E8BCF68EE}Prefabs/Props/Forest/WoodPile/WoodPile_01_End_A.et" {
+ coords 2719.412 229.844 2259.119
+ angles 0 29.884 0
+}
+$grp GenericEntity : "{2BF58454BEAB913D}Prefabs/Props/Industrial/Pallets/WoodenPalletBox_01_Wood.et" {
+ {
+  coords 2724.668 229.844 2274.021
+  angles 0 142.327 0
+ }
+ {
+  coords 2726.856 229.844 2276.483
+  angles 0 -148.561 0
+ }
 }
 StaticModelEntity : "{35E14C4C60C4A4F3}Prefabs/Structures/Agriculture/WeightStation/WeightStation_01/BuildingAddons/WeightStation_01_platform.et" {
  coords 3215.93 234.519 2435.331
  angles 0 45.761 0
+}
+GenericEntity : "{46B71B9E370BE7C0}Prefabs/Props/Forest/WoodPile/WoodPile_01_End_B.et" {
+ coords 2717.286 229.844 2260.282
+ angles 0 -150.143 0
+}
+$grp GenericEntity : "{51B08BDA20AF8FF7}Prefabs/Props/Industrial/Pallets/WoodenPalletBox_01.et" {
+ {
+  coords 2724.102 229.844 2272.411
+  angles 0 -148.561 0
+ }
+ {
+  coords 2728.761 229.844 2274.566
+  angles -0.633 76.459 0.633
+ }
+ {
+  coords 2725.677 229.844 2275.49
+  angles 0 -148.561 0
+ }
+ {
+  coords 2725.289 229.844 2277.451
+  angles 0 -148.547 0
+ }
 }
 $grp GenericEntity : "{5E249786B7A6896D}Prefabs/Props/Construction/ConcretePipe/ConcretePipe_01_Large.et" {
  {
@@ -340,6 +765,23 @@ $grp GenericEntity : "{6720CD0D5B7B7768}Prefabs/Props/Construction/ConcretePipe/
  {
   coords 3200.045 234.542 2421.365
   angles 0 83.654 0
+ }
+}
+StaticModelEntity : "{68623AC9D30FA00F}Prefabs/Structures/Infrastructure/Railways/SawmillRail_01/SawmillRail_01_10m.et" {
+ coords 2721.801 0.152 2282.81
+ angles 0 31.097 0
+ {
+  StaticModelEntity : "{7B8C5BEA97D7F955}Prefabs/Structures/Infrastructure/Railways/SawmillRail_01/SawmillRail_01_5m.et" {
+   coords 0 0 -19.969
+  }
+  $grp StaticModelEntity : "{D3B53A6470B57541}Prefabs/Structures/Infrastructure/Railways/SawmillRail_01/SawmillRail_01_5m_crossing.et" {
+   {
+    coords 0 0 -9.996
+   }
+   {
+    coords 0 0 -14.985
+   }
+  }
  }
 }
 GenericEntity : "{6DD0648BB7A52420}Prefabs/Props/Civilian/Wheelbarrow_01.et" {
@@ -376,6 +818,50 @@ $grp GenericEntity : "{795552B887CD50E7}Prefabs/Props/Industrial/ConcretePanel_0
   angles 0 180 0
  }
 }
+$grp GenericEntity : "{7FA90A256DD52243}Prefabs/Props/Forest/WoodPile/WoodPile_01_B.et" {
+ {
+  coords 2708.445 229.844 2275.135
+  angles 0 31.097 0
+  {
+   GenericEntity : "{2AE32F7E8BCF68EE}Prefabs/Props/Forest/WoodPile/WoodPile_01_End_A.et" {
+    coords -1.854 0 0.029
+    angles 0 179.979 0
+   }
+   GenericEntity : "{46B71B9E370BE7C0}Prefabs/Props/Forest/WoodPile/WoodPile_01_End_B.et" {
+    coords 2.508 0 0
+    angles 0 -0.008 0
+   }
+  }
+ }
+ {
+  coords 2704.556 229.844 2267.816
+  angles 0 31.097 0
+  {
+   GenericEntity : "{13FD3EC5D111AD6D}Prefabs/Props/Forest/WoodPile/WoodPile_01_A.et" {
+    coords -1.781 0 0
+    angles 0 0.001 0
+   }
+   GenericEntity : "{2AE32F7E8BCF68EE}Prefabs/Props/Forest/WoodPile/WoodPile_01_End_A.et" {
+    coords -3.587 0 0
+    angles 0 179.993 0
+   }
+   GenericEntity : "{46B71B9E370BE7C0}Prefabs/Props/Forest/WoodPile/WoodPile_01_End_B.et" {
+    coords 2.507 0 0.001
+    angles 0 0.007 0
+   }
+  }
+ }
+ {
+  coords 2717.583 230.094 2312.164
+  angles -0.766 -148.897 -0.462
+  {
+   GenericEntity : "{46B71B9E370BE7C0}Prefabs/Props/Forest/WoodPile/WoodPile_01_End_B.et" {
+    coords 2.506 -0.002 0.007
+    angles 0.045 -0.085 0.894
+   }
+  }
+ }
+}
 StaticModelEntity : "{80DF3BD810D032AF}Prefabs/Structures/Industrial/Towers/LightTower_01/LightTower_01.et" {
  coords 3214.951 234.472 2427.297
  angles 0 136.167 0
@@ -409,8 +895,8 @@ GenericEntity : "{C51A49ACBB2EF063}Prefabs/Props/Construction/ContainerMetal_01/
  angles 0 180 0
 }
 SCR_DestructibleBuildingEntity : "{CEB6E8467F10EBD2}Prefabs/Structures/BuildingParts/Industrial/Sawmill_E_01_Silo_Green.et" {
- coords 2685.87 230.354 2266.653
- angles 0 30.853 0
+ coords 2695.088 230.354 2280.881
+ angles 0 32.605 0
  {
   $grp SCR_DestructibleBuildingEntity : "{CEB6E8467F10EBD2}Prefabs/Structures/BuildingParts/Industrial/Sawmill_E_01_Silo_Green.et" {
    {
@@ -505,6 +991,9 @@ StaticModelEntity : "{E2971F2C529A6F83}Prefabs/Structures/Walls/Concrete/SilageW
    }
   }
  }
+}
+GenericEntity : "{EEAAF12B4DCCB30B}Prefabs/World/Locations/Cain/Urban/Soumont_Sawmill_01.et" {
+ coords 2721.283 230 2281.612
 }
 $grp GenericEntity : "{FD016719F98775F9}Prefabs/Props/Industrial/CargoContainers/CargoContainer_01/CargoContainer_02_20ft_SZD.et" {
  {

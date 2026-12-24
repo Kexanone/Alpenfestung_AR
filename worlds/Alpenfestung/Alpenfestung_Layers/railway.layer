@@ -2857,8 +2857,8 @@ $grp GenericEntity : "{4267D0951DA30B7D}Prefabs/Infrastructure/Railways/Railway 
   angles 0 80.167 0
  }
  {
-  coords 2707.768 0 2340.24
-  angles 0 -101.974 0
+  coords 2706.519 0.043 2339.975
+  angles 0 -97.16 0
  }
  {
   coords 2690.966 -0.015 2324.45
@@ -2914,11 +2914,25 @@ GenericEntity : "{67B5336A6D63CCA4}Prefabs/Props/Construction/PlankPile/PlankPil
  angles 0 40.61 0
 }
 GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
- coords 2626.991 230.115 2174.196
+ coords 2634.524 230.115 2185.761
  angles 0 32.484 0
  {
   GenericEntity : "{5AD24E919D9083D4}Prefabs/Structures/Infrastructure/Rail/New/rails_linebreak_iron_new.et" {
-   coords 0 0 143.94
+   components {
+    MeshObject "{5E10F32677BF2BCA}" {
+     Materials {
+      MaterialAssignClass "{5E1206D75E8ADF12}" {
+       SourceMaterial "embankment"
+       AssignedMaterial "{E0078B932EB17D28}Common/Materials/default_MatTerrainObj.emat"
+      }
+      MaterialAssignClass "{5E1206D75E8ADF2D}" {
+       SourceMaterial "linebreak_iron"
+       AssignedMaterial "{5EC99DD6EC959FA3}Assets/Structures/Infrastructure/Rail/Data/new/linebreak_iron_new.emat"
+      }
+     }
+    }
+   }
+   coords -0.001 0 143.94
    angles 0 -180 0
   }
   $grp GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
@@ -2926,13 +2940,13 @@ GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/ra
     coords 0 0 24.862
    }
    {
-    coords 0 0 49.85
+    coords -0.001 0 49.85
    }
    {
-    coords 0 0 74.712
+    coords -0.001 0 74.712
    }
    {
-    coords 0 0 99.639
+    coords -0.001 0 99.639
    }
    {
     coords 0 0 124.408
@@ -3715,6 +3729,6 @@ $grp SCR_DestructibleBuildingEntity : "{E8C4D8095BADC7E4}Prefabs/Structures/Wall
  }
 }
 GenericEntity : "{E98B956D7F51BAD0}Prefabs/Structures/Infrastructure/Rail/New/rails_v_LE_RB_new.et" {
- coords 2620.477 230.115 2172.331
+ coords 2628.01 230.115 2183.896
  angles 0 -149.147 0
 }
