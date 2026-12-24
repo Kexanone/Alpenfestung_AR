@@ -1,5 +1,5 @@
 GenericEntity {
- coords 1749.25 875.839 5467.903
+ coords 1749.25 425.839 5467.903
 }
 SCR_DestructibleBuildingEntity {
  components {
@@ -11,6 +11,6 @@ SCR_DestructibleBuildingEntity {
    Static 1
   }
  }
- coords 3373.493 1574.694 5614.833
+ coords 3373.493 1124.694 5614.833
  angleY -95.235
 }

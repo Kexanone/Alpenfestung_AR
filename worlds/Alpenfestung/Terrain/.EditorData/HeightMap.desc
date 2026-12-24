@@ -1,7 +1,10 @@
 HeightMapImportDescClass {
- FileName "C:/Users/sebas/Documents/My Games/ArmaReforgerWorkbench/addons/Alpenfestung_AR/gfx/satmap_dark.png"
- Flags 5
+ FileName "C:/Users/sebas/Documents/My Games/ArmaReforgerWorkbench/addons/Alpenfestung_AR/addons/Alpenfestung/UI/Textures/tmp.png"
+ "Invert X Direction" 0
+ "Invert Z Direction" 1
+ "Resample Heights" 1
  MinHeight -1000000
- ResampleMinHeight 452
- ResampleMaxHeight 1800
+ ResampleMinHeight 2
+ ResampleMaxHeight 1350
+ Flags 0
 }

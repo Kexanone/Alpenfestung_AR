@@ -1,26 +1,26 @@
 $grp WorldOccluderEntity {
  {
-  coords 2711.49 835.362 4087.45
+  coords 2711.49 385.362 4087.45
   angles 0 41.064 0
   Box BoundingVolume "{604E08E718052A75}" {
    Size 249.689 467.427 1491.723
   }
  }
  {
-  coords 615.148 938.298 2828.43
+  coords 615.148 488.298 2828.43
   angles 0 59.548 0
   Box BoundingVolume "{604E08E718052A75}" {
    Size 219.842 648.337 2132.212
   }
  }
  {
-  coords 2124.42 708.595 3613.488
+  coords 2124.42 258.595 3613.488
   Box BoundingVolume "{6B2F0A39504771E1}" {
    Size 1017.275 669.097 775.625
   }
  }
  {
-  coords 4743.554 774.097 3669.924
+  coords 4743.554 324.097 3669.924
   Box BoundingVolume "{6B2F0A39504771E1}" {
    Size 2105.234 645.352 187.865
   }

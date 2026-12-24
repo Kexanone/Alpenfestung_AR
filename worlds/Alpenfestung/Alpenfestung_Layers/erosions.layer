@@ -1,5 +1,5 @@
 SCR_IndestructibleEnvironmentalEntity : "{019E4E540652B141}Prefabs/Rocks/Granite/GraniteRock_02_Forest.et" {
- coords 3494.003 805.596 2362.925
+ coords 3494.003 355.596 2362.925
  angles 5.32 -8.809 -36.987
 }
 StaticModelEntity : "{19A3C48FC2665A3F}Prefabs/Props/Construction/GravelPile_01/GravelPile_01_large.et" {
@@ -21,7 +21,7 @@ StaticModelEntity : "{19A3C48FC2665A3F}Prefabs/Props/Construction/GravelPile_01/
    }
   }
  }
- coords 3607.182 863.228 2431.954
+ coords 3607.182 413.228 2431.954
  angles -11.916 -75.193 -11.835
  scale 2
 }
@@ -39,52 +39,52 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{28B3BD910DA69CD5}Prefabs/Rocks/Gr
 }
 $grp SCR_IndestructibleEnvironmentalEntity : "{2BBA69F7F0BCD76E}Prefabs/Rocks/Granite/GraniteRock_01_Forest.et" {
  {
-  coords 3555.937 833.292 2390.816
+  coords 3555.937 383.292 2390.816
   angles -12.68 55.221 0
  }
  {
-  coords 3485.539 800.871 2363.583
+  coords 3485.539 350.871 2363.583
   angles 0 0 -31.909
  }
 }
 $grp StaticModelEntity : "{2CF6244D6C76F560}Prefabs/Terrain/Erosion/ErodedEmbankment_01/ErodedEmbankment_01_dirt_straight.et" {
  {
-  coords 4236.181 1238.388 2988.591
+  coords 4236.181 788.388 2988.591
   angles 12.981 54.518 0
   scale 2
  }
  {
-  coords 4232.923 1239.162 3008.139
+  coords 4232.923 789.162 3008.139
   angles 8.637 103.723 3.141
   scale 2
  }
  {
-  coords 4247.249 1238.9 2977.885
+  coords 4247.249 788.9 2977.885
   angles 6.598 29.306 -2.234
   scale 2
  }
  {
-  coords 4225.82 1226.654 2971.749
+  coords 4225.82 776.654 2971.749
   angles 18.279 58.756 0.074
   scale 2
  }
  {
-  coords 3279.896 706.511 2413.226
+  coords 3279.896 256.511 2413.226
   angles 8.962 109.151 -6.425
   scale 2
  }
  {
-  coords 3273.208 707.193 2395.698
+  coords 3273.208 257.193 2395.698
   angles 8.962 109.151 1.012
   scale 2
  }
  {
-  coords 3267.647 707.512 2378.227
+  coords 3267.647 257.512 2378.227
   angles 9.003 99.217 -0.543
   scale 2
  }
  {
-  coords 3284.427 704.586 2422.377
+  coords 3284.427 254.586 2422.377
   angles 4.365 87.834 -13.263
   scale 2
  }
@@ -96,39 +96,39 @@ SCR_IndestructibleEnvironmentalEntity : "{44E78971B16213FB}Prefabs/Rocks/Granite
 }
 $grp StaticModelEntity : "{528AB2322A646026}Prefabs/Terrain/Erosion/ErodedEmbankment_01/ErodedEmbankment_01_forest_wave.et" {
  {
-  coords 3496.727 806.25 2314.906
+  coords 3496.727 356.25 2314.906
   angles 9.297 81.83 0
   scale 2
  }
  {
-  coords 3566.521 840.933 2390.524
+  coords 3566.521 390.933 2390.524
   angles 15.076 71.137 -2.798
   scale 2
  }
  {
-  coords 3494.395 803.58 2287.348
+  coords 3494.395 353.58 2287.348
   angles 14.156 97.323 6.419
   scale 2
  }
 }
 $grp StaticModelEntity : "{53CF78A46139AA55}Prefabs/Terrain/Erosion/ErodedEmbankment_01/ErodedEmbankment_01_dirt_wave.et" {
  {
-  coords 4237.722 1227.09 2957.692
+  coords 4237.722 777.09 2957.692
   angles 16.451 40.072 -3.941
   scale 2
  }
  {
-  coords 3265.199 709.366 2339.897
+  coords 3265.199 259.366 2339.897
   angles 7.545 96.979 -10.942
   scale 2
  }
 }
 StaticModelEntity : "{5C2E29ECFAD48807}Prefabs/Terrain/Erosion/ErodedEmbankment_01/ErodedEmbankment_01_dirt_turnin.et" {
- coords 4243.663 1242.809 3004.01
+ coords 4243.663 792.809 3004.01
  angles 0 105.928 0
 }
 SCR_IndestructibleEnvironmentalEntity : "{5F799252A82209D2}Prefabs/Rocks/Granite/GraniteSurfaceStone_01_Forest.et" {
- coords 3479.171 800.067 2358.158
+ coords 3479.171 350.067 2358.158
  angles -15.316 -30.563 -29.351
 }
 $grp SCR_IndestructibleEnvironmentalEntity : "{76AF1688C649DC10}Prefabs/Rocks/Granite/Granite_ForestStone_03.et" {
@@ -164,37 +164,37 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{93335A71CAAC4B7B}Prefabs/Rocks/Gr
 }
 $grp StaticModelEntity : "{9C7477A3F066F74F}Prefabs/Terrain/Erosion/ErodedEmbankment_01/ErodedEmbankment_01_forest_straight.et" {
  {
-  coords 3495.021 807.246 2332.194
+  coords 3495.021 357.246 2332.194
   angles 11.603 86.693 4.29
   scale 2
  }
  {
-  coords 3562.874 840.982 2403.263
+  coords 3562.874 390.982 2403.263
   angles 18.416 77.941 -0.536
   scale 2
  }
  {
-  coords 3558.041 836.971 2438.209
+  coords 3558.041 386.971 2438.209
   angles 8.851 88.316 -8.043
   scale 2
  }
  {
-  coords 3492.698 800.243 2262.946
+  coords 3492.698 350.243 2262.946
   angles 7.886 94.888 6.46
   scale 2
  }
  {
-  coords 3493.582 797.979 2245.193
+  coords 3493.582 347.979 2245.193
   angles 8.17 84.852 9.731
   scale 2
  }
  {
-  coords 3511.481 819.324 2383.643
+  coords 3511.481 369.324 2383.643
   angles 1.631 106.974 10.12
   scale 2
  }
  {
-  coords 3511.145 797.355 2234.149
+  coords 3511.145 347.355 2234.149
   angles 16.93 -10.304 -8.981
   scale 2
  }
@@ -218,27 +218,27 @@ DecalEntity : "{BAA55688399B3545}Prefabs/Decals/Dirt/Decal_Dirt_Patch_01.et" {
 }
 $grp SCR_IndestructibleEnvironmentalEntity : "{D9D20C6C33517ED5}Prefabs/Rocks/Granite/GraniteRock_03_Forest.et" {
  {
-  coords 3499.693 804.557 2300.432
+  coords 3499.693 354.557 2300.432
   angles 7.826 92.103 1.242
   scale 0.75
  }
  {
-  coords 3503.716 808.714 2349.303
+  coords 3503.716 358.714 2349.303
   angles -5.774 123.598 7.951
  }
  {
-  coords 3487.674 802.298 2346.397
+  coords 3487.674 352.298 2346.397
   angles -9.769 102.023 2.437
  }
 }
 $grp StaticModelEntity : "{E87BCD612EEDAC6D}Prefabs/Terrain/Erosion/ErodedEmbankment_01/ErodedEmbankment_01_forest_turnin.et" {
  {
-  coords 3512.263 816.08 2361.024
+  coords 3512.263 366.08 2361.024
   angles 9.808 111.142 11.869
   scale 2
  }
  {
-  coords 3269.493 708.724 2359.643
+  coords 3269.493 258.724 2359.643
   angles 0 92.425 -2.562
   scale 2
  }

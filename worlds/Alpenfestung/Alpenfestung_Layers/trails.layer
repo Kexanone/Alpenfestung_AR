@@ -1,6 +1,6 @@
 $grp SplineShapeEntity {
  {
-  coords 3807.639 953.37 3199.767
+  coords 3807.639 503.37 3199.767
   Points {
    ShapePoint "{60837354BB02BE1F}" {
     Position -3.612 -0.87 -2.117
@@ -223,7 +223,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 4071.005 1050.502 3403.899
+  coords 4071.005 600.502 3403.899
   Points {
    ShapePoint "{608373547AE1D3FF}" {
     Position 0 -0.01 0
@@ -770,7 +770,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 3158.934 859.536 3678.64
+  coords 3158.934 409.536 3678.64
   Points {
    ShapePoint "{65E4106404A8DCBA}" {
     Position 0.076 -2.612 8.971
@@ -1173,7 +1173,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 3324.606 756.647 3119.835
+  coords 3324.606 306.647 3119.835
   Points {
    ShapePoint "{65EABCA4E722A7BD}" {
     Position 0 -1.086 0
@@ -1354,7 +1354,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 3084.322 853.406 3723.199
+  coords 3084.322 403.406 3723.199
   Points {
    ShapePoint "{65EAC842F2E58BAB}" {
     Position 0.922 -0.732 -2.558
@@ -1427,7 +1427,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 3232.042 878.476 3894.256
+  coords 3232.042 428.476 3894.256
   Points {
    ShapePoint "{65EAC845DC8D00F6}" {
     Position 4.717 -0.355 1.731
@@ -1614,7 +1614,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 2729.939 1076 3948.293
+  coords 2729.939 626 3948.293
   Points {
    ShapePoint "{6645335A55FFFD01}" {
     Position -2.68 -0.14 0.625
@@ -1981,7 +1981,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 2675.348 1084.489 3815.584
+  coords 2675.348 634.489 3815.584
   Points {
    ShapePoint "{6645335714F95429}" {
     Position 0.361 0 0.881
@@ -2180,7 +2180,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 3060.087 1010.728 4081.948
+  coords 3060.087 560.728 4081.948
   Points {
    ShapePoint "{664533548B3C3120}" {
     Position -104.923 35.607 -4.657
@@ -2445,7 +2445,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 2474.219 1106.993 3524.342
+  coords 2474.219 656.993 3524.342
   Points {
    ShapePoint "{6645582E7C688A79}" {
     Position 0 0 0
@@ -2566,7 +2566,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 2939.445 680.045 2307.801
+  coords 2939.445 230.045 2307.801
   Points {
    ShapePoint "{6B2B3EA675876BF9}" {
     Position 6.802 1.046 10.299
@@ -2598,7 +2598,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 3045.039 683.877 2227.776
+  coords 3045.039 233.877 2227.776
   Points {
    ShapePoint "{6B2B3EA675876BF9}" {
     Position 15.679 0 17.749
@@ -2671,7 +2671,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 3064.805 684.331 2239.292
+  coords 3064.805 234.331 2239.292
   Points {
    ShapePoint "{6B2B3EA675876BF9}" {
     Position 1.166 1.264 6.155
@@ -2709,7 +2709,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 2948.994 680.322 2313.607
+  coords 2948.994 230.322 2313.607
   {
    RoadGeneratorEntity : "{F49A6A9439B063BB}Prefabs/WEGenerators/Roads/Dirt/RG_TrailGravel_01.et" {
     coords 107.289 3.162 19.655
@@ -2725,7 +2725,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 2928.848 680.036 2378.567
+  coords 2928.848 230.036 2378.567
   Points {
    ShapePoint "{6B2B3EA675876BF9}" {
     Position -3.321 -0.019 -4.526
@@ -2805,7 +2805,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 3174.332 683.399 2469.386
+  coords 3174.332 233.399 2469.386
   Points {
    ShapePoint "{6B2B3E8E374A589A}" {
     Position -11.12 -0.808 60.235
@@ -2874,7 +2874,7 @@ $grp SplineShapeEntity {
   }
  }
  {
-  coords 3164.79 685.997 2301.889
+  coords 3164.79 235.997 2301.889
   Points {
    ShapePoint "{6B2B3E8CD9AEB441}" {
     Position 9.494 -2.672 175.612
@@ -3050,46 +3050,46 @@ SCR_IndestructibleEnvironmentalEntity : "{6FDC70C8E32A8254}Prefabs/Rocks/Granite
 }
 $grp GenericEntity : "{81F8EB6BEB22ECA9}Prefabs/Structures/Signs/Tourist/TrackSign_01/TrackSign_01_Flat_rectangle_red.et" {
  {
-  coords 3578.927 881.091 4074.836
+  coords 3578.927 431.091 4074.836
   angles 46.814 -72.834 13.48
  }
  {
-  coords 3583.189 881.456 4076.556
+  coords 3583.189 431.456 4076.556
   angles 15.174 16.817 -2.326
  }
  {
-  coords 3157.244 857.481 3684.206
+  coords 3157.244 407.481 3684.206
   angles -3.057 0.334 0.274
  }
  {
-  coords 3159.28 851.127 3663.261
+  coords 3159.28 401.127 3663.261
   angles 26.762 -149.626 -6.54
  }
  {
-  coords 2942.767 1052.562 4072.341
+  coords 2942.767 602.562 4072.341
   angles -2.638 -25.29 1.569
  }
 }
 $grp GenericEntity : "{9BC9DD2AB2B9ACB4}Prefabs/Structures/Signs/Tourist/TrackSign_01/TrackSign_01_Curve_Medium_rectangle_red.et" {
  {
-  coords 3000.171 681.785 2437.039
+  coords 3000.171 231.785 2437.039
   angles 0 -111.65 0
  }
  {
-  coords 3000.775 681.701 2437.222
+  coords 3000.775 231.701 2437.222
   angles 0 77.732 0
  }
  {
-  coords 3137.975 684.363 2468.555
+  coords 3137.975 234.363 2468.555
   angles 0 77.732 0
  }
  {
-  coords 3137.454 684.447 2468.391
+  coords 3137.454 234.447 2468.391
   angles 0 -111.65 0
  }
 }
 SCR_DestructibleBuildingEntity : "{E8C4D8095BADC7E4}Prefabs/Structures/Walls/Stone/StoneRetainingWall_01/StoneRetainingWall_01_8m.et" {
- coords 2942.105 1040.029 4074.528
+ coords 2942.105 590.029 4074.528
  angles -0.069 -26.137 4.049
  scale 3
  {
@@ -3133,11 +3133,11 @@ SCR_DestructibleBuildingEntity : "{E8C4D8095BADC7E4}Prefabs/Structures/Walls/Sto
  }
 }
 GenericEntity : "{F212973369A16DBA}Prefabs/Structures/Signs/Tourist/TrackSign_01/TrackSign_01_Flat_arrow_red.et" {
- coords 2927.33 681.07 2382.963
+ coords 2927.33 231.07 2382.963
  angles 0 -150.196 0
 }
 StaticModelEntity : "{F5589597452FE918}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_Narrow.et" {
- coords 2944.765 1051.974 4072.177
+ coords 2944.765 601.974 4072.177
  angles 0 64.6 0
  {
   $grp StaticModelEntity : "{32300543F3DBA4C9}PrefabLibrary/DefaultLibrary/Infrastructure/Stairs/ConcreteStairs_02_SideSquareWide.et" {

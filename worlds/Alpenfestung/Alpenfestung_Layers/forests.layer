@@ -1,6 +1,6 @@
 $grp PolylineShapeEntity {
  {
-  coords 3177.676 825.245 3157.661
+  coords 3177.676 375.245 3157.661
   Points {
    ShapePoint "{5F3A212F9107DEEF}" {
     Position 0 0 0
@@ -307,7 +307,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3165.913 836.442 3457.463
+  coords 3165.913 386.442 3457.463
   Points {
    ShapePoint "{5F3A212F21F5D8D6}" {
     Position -2.469 11.069 -2.196
@@ -823,7 +823,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3138.797 858.564 3476.098
+  coords 3138.797 408.564 3476.098
   Points {
    ShapePoint "{5F3A212F3C252963}" {
     Position 0 0 0
@@ -1554,7 +1554,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3084.644 878.531 3531.163
+  coords 3084.644 428.531 3531.163
   Points {
    ShapePoint "{5F3A212F4E40FA0E}" {
     Position 5 -4.031 0
@@ -1771,7 +1771,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 2787.132 798.405 2666.175
+  coords 2787.132 348.405 2666.175
   Points {
    ShapePoint "{5F3A212E120589EE}" {
     Position 0 -2.8 0
@@ -5872,7 +5872,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3116.136 897.381 3420.691
+  coords 3116.136 447.381 3420.691
   Points {
    ShapePoint "{5F3A212E65C067F4}" {
     Position 5 -4.323 0
@@ -7068,7 +7068,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3065.153 928.192 3398.671
+  coords 3065.153 478.192 3398.671
   Points {
    ShapePoint "{5F3A212E797582BF}" {
     Position -50.49 10.617 83.162
@@ -17618,7 +17618,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3324.76 708.97 2805.182
+  coords 3324.76 258.97 2805.182
   Points {
    ShapePoint "{5F3A212D463E9808}" {
     Position 0 0.001 0
@@ -17626,7 +17626,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3231.798 692.669 2642.352
+  coords 3231.798 242.669 2642.352
   Points {
    ShapePoint "{5F3A561DBC5827B3}" {
     Position -65.771 -9.594 -50.958
@@ -20858,7 +20858,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3463.223 805.189 2416.471
+  coords 3463.223 355.189 2416.471
   Points {
    ShapePoint "{5F3A561D32D100AD}" {
     Position 0 -9.665 0
@@ -22508,7 +22508,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3673.242 862.008 2712.117
+  coords 3673.242 412.008 2712.117
   Points {
    ShapePoint "{5F3A561D68F0FA89}" {
     Position 5 -6.265 0
@@ -23273,7 +23273,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3617.304 817.708 2805.573
+  coords 3617.304 367.708 2805.573
   Points {
    ShapePoint "{5F3A561CA4C7C8B3}" {
     Position 18.704 10.989 -25.29
@@ -23564,7 +23564,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3607.726 810.232 2801.043
+  coords 3607.726 360.232 2801.043
   Points {
    ShapePoint "{5F3A561CABAD8F93}" {
     Position 5 2.948 0
@@ -24028,7 +24028,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3559.445 815.188 2908.324
+  coords 3559.445 365.188 2908.324
   Points {
    ShapePoint "{5F3A561CC24F832E}" {
     Position 0 0 0
@@ -24811,7 +24811,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3588.442 821.097 2893.247
+  coords 3588.442 371.097 2893.247
   Points {
    ShapePoint "{5F3A561CD321F104}" {
     Position 0 -6.934 0
@@ -26157,7 +26157,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3240.799 706.467 2358.721
+  coords 3240.799 256.467 2358.721
   Points {
    ShapePoint "{5F3A561CE528604A}" {
     Position 26.136 0.001 -13.282
@@ -26697,7 +26697,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3778.723 969.486 2694.409
+  coords 3778.723 519.486 2694.409
   Points {
    ShapePoint "{5F3A561CFF3D3BEE}" {
     Position 24.024 16.443 75.109
@@ -31791,7 +31791,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3679.69 874.947 2392.021
+  coords 3679.69 424.947 2392.021
   Points {
    ShapePoint "{5F3A561C25027CC5}" {
     Position 0 0.001 0
@@ -34776,7 +34776,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3589.755 863.828 2321.172
+  coords 3589.755 413.828 2321.172
   Points {
    ShapePoint "{5F3A561C314339D0}" {
     Position 0 0 0
@@ -35789,7 +35789,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3411.446 752.165 2199.949
+  coords 3411.446 302.165 2199.949
   Points {
    ShapePoint "{5F3A561C56637A21}" {
     Position 0 -13.962 0
@@ -39767,7 +39767,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3392.261 726.017 2891.179
+  coords 3392.261 276.017 2891.179
   Points {
    ShapePoint "{5F3A561F90BAF043}" {
     Position 0 0 0
@@ -44995,7 +44995,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3374.532 793.352 3250.119
+  coords 3374.532 343.352 3250.119
   Points {
    ShapePoint "{5F3A561F159F7407}" {
     Position 14.682 1.846 9.324
@@ -45676,7 +45676,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3321.944 895.806 3534.39
+  coords 3321.944 445.806 3534.39
   Points {
    ShapePoint "{5F3A561F2A93EAD2}" {
     Position 0 -7.717 0
@@ -46168,7 +46168,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3221.497 819.078 3508.21
+  coords 3221.497 369.078 3508.21
   Points {
    ShapePoint "{5F3A561F3C6286F1}" {
     Position 0 -0.001 0
@@ -47171,7 +47171,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3344.905 886.128 3491.72
+  coords 3344.905 436.128 3491.72
   Points {
    ShapePoint "{5F3A561F52802E25}" {
     Position 0 -1.734 0
@@ -47867,7 +47867,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3306.984 954.492 3644.053
+  coords 3306.984 504.492 3644.053
   Points {
    ShapePoint "{5F3A561F6D8F4162}" {
     Position 0 0.001 0
@@ -55739,7 +55739,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3335.83 705.547 2807.346
+  coords 3335.83 255.547 2807.346
   Points {
    ShapePoint "{5F3A561EC4C5B993}" {
     Position 9.308 -4.297 -7.044
@@ -56885,7 +56885,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3443.731 743.12 2897.763
+  coords 3443.731 293.12 2897.763
   Points {
    ShapePoint "{5F3A561E12A536A5}" {
     Position 0 -7.263 0
@@ -66252,7 +66252,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3171.997 844.528 3442.833
+  coords 3171.997 394.528 3442.833
   Points {
    ShapePoint "{5F3A21228343EDB8}" {
     Position 201.478 -111.18 -457.665
@@ -69176,7 +69176,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3171.997 844.528 3442.833
+  coords 3171.997 394.528 3442.833
   Points {
    ShapePoint "{5F3A2123767D8B2A}" {
     Position 156.047 -70.069 -174.724
@@ -70765,7 +70765,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3177.758 881.503 3816.476
+  coords 3177.758 431.503 3816.476
   Points {
    ShapePoint "{607F6EACC152C767}" {
     Position 0 0 0
@@ -74698,7 +74698,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3314.324 878 3943.323
+  coords 3314.324 428 3943.323
   Points {
    ShapePoint "{607F6EEB02927447}" {
     Position 0 0 0
@@ -74999,7 +74999,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3165.153 682.728 2516.531
+  coords 3165.153 232.728 2516.531
   Points {
    ShapePoint "{608427F678E05B3A}" {
     Position 0 0 0
@@ -79935,7 +79935,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3607.403 886.743 4317.926
+  coords 3607.403 436.743 4317.926
   Points {
    ShapePoint "{65E7500121622CF6}" {
     Position 0 0 0
@@ -80573,10 +80573,10 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3534.435 924.827 4346.16
+  coords 3534.435 474.827 4346.16
  }
  {
-  coords 3462.161 925.55 4302.217
+  coords 3462.161 475.55 4302.217
   Points {
    ShapePoint "{65E750022DEA82B6}" {
     Position 0 0 0
@@ -82123,7 +82123,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3633.207 941.553 4432.326
+  coords 3633.207 491.553 4432.326
   Points {
    ShapePoint "{65E750025F20E212}" {
     Position 0 0 0
@@ -82798,7 +82798,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3514.846 955.374 4393.488
+  coords 3514.846 505.374 4393.488
   Points {
    ShapePoint "{65E750026B09797A}" {
     Position -160.558 0.138 -109.597
@@ -86743,7 +86743,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3513.729 959.391 4398.966
+  coords 3513.729 509.391 4398.966
   Points {
    ShapePoint "{65E75003F83678ED}" {
     Position 0 0 0
@@ -87821,7 +87821,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3514.846 955.374 4393.488
+  coords 3514.846 505.374 4393.488
   Points {
    ShapePoint "{65E750026E6028AA}" {
     Position -47.821 204.643 231.231
@@ -90030,7 +90030,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3475.48 738.439 2800.582
+  coords 3475.48 288.439 2800.582
   Points {
    ShapePoint "{65E75004F5CC445D}" {
     Position 312.021 186.906 85.273
@@ -94812,7 +94812,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3885.393 888.93 4347.636
+  coords 3885.393 438.93 4347.636
   Points {
    ShapePoint "{65E7500625E7E706}" {
     Position 0 0 0
@@ -95901,7 +95901,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 2494.932 883.381 2700.973
+  coords 2494.932 433.381 2700.973
   Points {
    ShapePoint "{66457DE0F2E1186E}" {
     Position 6.979 -1.244 -1.279
@@ -98024,7 +98024,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3006.791 696.688 2093.205
+  coords 3006.791 246.688 2093.205
   Points {
    ShapePoint "{6B2D57FE329B8D23}" {
     Position 442.141 48.299 -55.375
@@ -100445,7 +100445,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 2414.418 718.961 2172.485
+  coords 2414.418 268.961 2172.485
   Points {
    ShapePoint "{6B2D57FD116351FC}" {
     Position 0 0.001 0
@@ -110564,7 +110564,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 2428.474 715.332 2181.025
+  coords 2428.474 265.332 2181.025
   Points {
    ShapePoint "{6B2D57FD5CB8E4BD}" {
     Position 0 0.002 0
@@ -113217,7 +113217,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 2414.418 718.961 2172.485
+  coords 2414.418 268.961 2172.485
   Points {
    ShapePoint "{6B2D57FD0F256605}" {
     Position -89.555 23.756 -70.242
@@ -114782,7 +114782,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 2414.418 718.961 2172.485
+  coords 2414.418 268.961 2172.485
   Points {
    ShapePoint "{6B2D57FD057E746B}" {
     Position -86.325 24.588 -64.681
@@ -114806,7 +114806,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3383.116 858.165 1933.865
+  coords 3383.116 408.165 1933.865
   Points {
    ShapePoint "{6B2D57F9AA0AE051}" {
     Position 0 -0.006 0
@@ -120435,7 +120435,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3397.651 931.67 1799.339
+  coords 3397.651 481.67 1799.339
   Points {
    ShapePoint "{6B2D57F9F67DA292}" {
     Position -12.622 16.413 -29.224
@@ -129811,7 +129811,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 2778.927 697.58 1863.013
+  coords 2778.927 247.58 1863.013
   Points {
    ShapePoint "{6B2E0AE85D3B35E1}" {
     Position 0 0 0
@@ -133121,7 +133121,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3171.997 844.528 3442.833
+  coords 3171.997 394.528 3442.833
   Points {
    ShapePoint "{5F3A2123767D4B61}" {
     Position 0 0 0
@@ -161195,7 +161195,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 2704.736 707.275 2425.759
+  coords 2704.736 257.275 2425.759
   Points {
    ShapePoint "{6B2D57FF4564FC05}" {
     Position -18.682 12.476 18.11
@@ -180783,7 +180783,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3006.791 696.688 2093.205
+  coords 3006.791 246.688 2093.205
   Points {
    ShapePoint "{6B2D57FE15880A6A}" {
     Position -0.994 -3.011 6.442
@@ -209272,7 +209272,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3067.838 890.22 1588.913
+  coords 3067.838 440.22 1588.913
   Points {
    ShapePoint "{6B2E0AE924DA7C1F}" {
     Position 0 -0.004 0
@@ -223644,7 +223644,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 2775.508 728.044 2555.355
+  coords 2775.508 278.044 2555.355
   Points {
    ShapePoint "{66457DE09EB0BC3C}" {
     Position 0 0 0
@@ -226879,7 +226879,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3276.912 690.151 2514.254
+  coords 3276.912 240.151 2514.254
   Points {
    ShapePoint "{5F3A561D0652BA41}" {
     Position 96.527 -1.739 91.65
@@ -239244,7 +239244,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3325.444 738.729 2329.206
+  coords 3325.444 288.729 2329.206
   Points {
    ShapePoint "{5F3A561D56C7BDF7}" {
     Position 43.134 5.833 8.371
@@ -244652,7 +244652,7 @@ $grp PolylineShapeEntity {
  }
 }
 SplineShapeEntity {
- coords 2897.161 679.875 2097.147
+ coords 2897.161 229.875 2097.147
  Points {
   ShapePoint "{6B2E0AEB4743A7A6}" {
    Position 1.516 0 2.538
@@ -244707,6 +244707,6 @@ SplineShapeEntity {
  }
 }
 GenericEntity : "{B81851623E779431}Prefabs/Structures/Forest/Anthill_01.et" {
- coords 3514.981 820.313 2365.859
+ coords 3514.981 370.313 2365.859
  angles 6.792 -0.444 -8.952
 }

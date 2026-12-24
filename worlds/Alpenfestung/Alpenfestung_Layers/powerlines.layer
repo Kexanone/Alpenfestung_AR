@@ -1,6 +1,6 @@
 $grp PolylineShapeEntity {
  {
-  coords 2458.4 1007.785 4276.775
+  coords 2458.4 557.785 4276.775
   Points {
    ShapePoint "{6055494A880C2D0F}" {
     Position -1247.455 -354.202 2673.141
@@ -2066,7 +2066,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 1807.212 842.844 5611.387
+  coords 1807.212 392.844 5611.387
   Points {
    ShapePoint "{605549471BE2833D}" {
     Position 6.119 2.255 -23.894

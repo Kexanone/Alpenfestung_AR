@@ -1,6 +1,6 @@
 $grp PolylineShapeEntity {
  {
-  coords 3622.718 881.15 4106.304
+  coords 3622.718 431.15 4106.304
   Points {
    ShapePoint "{607F6E8C73D84DA9}" {
     Position 19.819 0.518 8.283
@@ -314,7 +314,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3792.503 948.204 3184.921
+  coords 3792.503 498.204 3184.921
   Points {
    ShapePoint "{60837355A7F9711C}" {
     Position -3.468 -1.01 -2.785
@@ -393,7 +393,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3823.095 970.749 3231.809
+  coords 3823.095 520.749 3231.809
   Points {
    ShapePoint "{608373551A11E57A}" {
     Position -2.038 -1.515 -1.3
@@ -579,7 +579,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 3789.53 946.509 3174.274
+  coords 3789.53 496.509 3174.274
   Points {
    ShapePoint "{608373556218645A}" {
     Position -1.416 -0.354 0.783
@@ -782,7 +782,7 @@ $grp PolylineShapeEntity {
   }
  }
  {
-  coords 2944.91 680.17 2253.568
+  coords 2944.91 230.17 2253.568
  }
 }
 $grp SCR_IndestructibleEnvironmentalEntity : "{038844285FEE0D7A}Prefabs/Rocks/Granite/GraniteStone_01.et" {
@@ -865,7 +865,7 @@ SCR_DestructibleBuildingEntity : "{0C55DFF2B0385FFE}Prefabs/Structures/Agricultu
  angles 0 -138.386 0
 }
 StaticModelEntity : "{0CDFF010410C753E}Prefabs/Structures/Agriculture/Barn/Barn_E_02/Dst/Barn_E_02_Ruin.et" {
- coords 2450.703 992.162 2977.455
+ coords 2450.703 542.162 2977.455
  angles 0 -26.911 0
  {
   StaticModelEntity {
@@ -903,7 +903,7 @@ SCR_DestructibleBuildingEntity : "{18B2439FBF6CADFD}Prefabs/Structures/Houses/Fa
  angles 0 -139.72 0
 }
 GenericEntity : "{21412366D258AC4C}Prefabs/Props/Forest/WoodPile/WoodPile_02_B.et" {
- coords 2164.333 1084.532 3142.095
+ coords 2164.333 634.532 3142.095
  angles 0 12.364 0
  {
   $grp GenericEntity : "{6A130E5B3DD3EAA9}Prefabs/Props/Forest/WoodPile/WoodPile_02_end_A.et" {
@@ -918,11 +918,11 @@ GenericEntity : "{21412366D258AC4C}Prefabs/Props/Forest/WoodPile/WoodPile_02_B.e
  }
 }
 SCR_DestructibleEntity : "{33C0565C5FE1ED74}Prefabs/Props/Civilian/BenchStreet/BenchStreet_02.et" {
- coords 3794.757 952.523 3204.324
+ coords 3794.757 502.523 3204.324
  angles 0 -114.197 0
 }
 GenericEntity : "{37303CD6D6B5B42D}Prefabs/Compositions/Misc/SubCompositions/VehicleGarbageTireStack_01.et" {
- coords 2160.257 1084.764 3142.283
+ coords 2160.257 634.764 3142.283
  angles 0 -90.795 0
  {
   GenericEntity {
@@ -1013,10 +1013,10 @@ $grp SCR_DestructibleBuildingEntity : "{4E0845B85F4535D8}Prefabs/Structures/Agri
  }
 }
 GenericEntity : "{518CE3793C15C5F2}PrefabLibrary/DefaultLibrary/Props/Agricultural/WaterTank_01/WaterTank_01_v2.et" {
- coords 3065.263 684.906 2229.5
+ coords 3065.263 234.906 2229.5
 }
 GenericEntity : "{57237781CE749464}Prefabs/Props/Agriculture/Farm/Trough_01.et" {
- coords 3796.394 952.416 3200.963
+ coords 3796.394 502.416 3200.963
  angles 1.193 -25.504 0.422
 }
 SCR_DestructibleBuildingEntity : "{5943A8F87263D906}Prefabs/Structures/Agriculture/Barn/Barn_E_01/Barn_E_01_old.et" {
@@ -1296,7 +1296,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{8A403C31EFCF153F}Prefabs/Rocks/Gr
  }
 }
 StaticModelEntity : "{B3042E0FAB266A4B}Prefabs/Structures/Agriculture/Barn/Barn_E_03/Dst/Barn_E_03_Ruin.et" {
- coords 2159.033 1081.641 3122.379
+ coords 2159.033 631.641 3122.379
  angles 0 -47.3 0
  {
   StaticModelEntity {
@@ -1354,15 +1354,15 @@ StaticModelEntity : "{B3042E0FAB266A4B}Prefabs/Structures/Agriculture/Barn/Barn_
  }
 }
 GenericEntity : "{B3E8911E396DE447}Prefabs/Props/Services/Fire/FireExtinguisherBox_01_Shovel.et" {
- coords 2156.259 1085.169 3150.137
+ coords 2156.259 635.169 3150.137
  angles 0 154.417 -180
 }
 GenericEntity : "{C9A6A89E58BE2A61}Prefabs/Props/Civilian/BenchStreet/StreetBench_01/BenchStreet_01_red.et" {
- coords 2159.33 1084.764 3136.597
+ coords 2159.33 634.764 3136.597
  angles 0 100.906 0
 }
 GenericEntity : "{D5062960B7211EB4}Prefabs/Props/Construction/GarbageStack_01/GarbageStack_01_Long.et" {
- coords 3493.506 878.531 4048.586
+ coords 3493.506 428.531 4048.586
  angles 0 -139.065 0
 }
 $grp SCR_DestructibleBuildingEntity : "{F5A2DC0597B53E19}Prefabs/Structures/Agriculture/Barn/Barn_E_02/Barn_E_02.et" {
@@ -1380,7 +1380,7 @@ $grp SCR_DestructibleBuildingEntity : "{F5A2DC0597B53E19}Prefabs/Structures/Agri
  }
 }
 GenericEntity : "{F5BFC5E30035C5D1}Prefabs/Props/Furniture/TableRecreation_01/TableRecreation_01_red.et" {
- coords 3103.279 693.844 2186.03
+ coords 3103.279 243.844 2186.03
  angles 0 120.669 0
  {
   SCR_DestructibleEntity : "{2DAC8D663D5F3E2E}Prefabs/Props/Commercial/MarketStand_01_Umbrella.et" {
@@ -1399,5 +1399,5 @@ GenericEntity : "{F5BFC5E30035C5D1}Prefabs/Props/Furniture/TableRecreation_01/Ta
  }
 }
 SCR_IndestructibleEnvironmentalEntity : "{FA6727A124372434}Prefabs/Rocks/Granite/GraniteRock_02.et" {
- coords 3699.562 877.003 4164.072
+ coords 3699.562 427.003 4164.072
 }

@@ -1,10 +1,10 @@
 SCR_MapEntity MapEntity : "{21C189074DAB7E90}Prefabs/World/DefaultWorld/MapEntity_Default.et" {
- coords 3062.214 687.884 2439.701
+ coords 2886.854 229.732 2280.215
  "Map Geometry Data" "{C22AF54E161D50EB}worlds/Alpenfestung/GM_Alpenfestung.topo"
  "Satellite background image" "{65BB9F264BEA3891}UI/Textures/AF_SatMap.edds"
 }
 SCR_DestructionManager DestructionManager : "{E5B570B5F32A7BAE}Prefabs/Systems/Destruction/DestructionManager.et" {
- coords 3.857 702.273 4.806
+ coords 2887.382 229.746 2278.263
 }
 $grp GenericEntity {
  RefSphere1 {
@@ -14,7 +14,7 @@ $grp GenericEntity {
    }
   }
   Flags 0x100000 0
-  coords 2390.5 1124.961 3492.5
+  coords 2390.5 674.961 3492.5
   scale 100
  }
  RefSphere2 {
@@ -24,15 +24,15 @@ $grp GenericEntity {
    }
   }
   Flags 0x100000 0
-  coords 2877.769 676.279 2408.983
+  coords 2877.769 226.279 2408.983
   scale 100
  }
 }
 BasePreloadManager PreloadManager : "{104F8505FD1871EF}Prefabs/World/Game/PreloadManager.et" {
- coords 3052.121 687.255 2435.392
+ coords 2884.708 229.73 2278.797
 }
 MusicManager MusicManager : "{359452CCDBDD03F5}Prefabs/Sounds/Music/MusicManager_Campaign.et" {
- coords 3052.089 687.298 2435.413
+ coords 2888.813 229.75 2281.349
 }
 GenericEntity AmbientSounds : "{434AFBBE90F2B078}Prefabs/Sounds/Environment/AmbientSounds_Everon.et" {
  components {
@@ -43,52 +43,25 @@ GenericEntity AmbientSounds : "{434AFBBE90F2B078}Prefabs/Sounds/Environment/Ambi
    }
   }
  }
- coords 2 702.5 1.772
+ coords 2891.01 229.75 2282.903
 }
 GenericEntity : "{649C68D69EFEBC16}Prefabs/Structures/Military/Bunkers/ArtilleryFortress_Grim/ArtilleryFortress_Grim_Enterance01.et" {
- coords 2104.313 959.3 4548.814
+ coords 2104.313 509.3 4548.814
  angles 0 42 0
 }
 RadioBroadcastManager RadioBroadcastManager : "{66B93BC296E2F977}Prefabs/Systems/Radio/RadioBroadcastManager_Everon.et" {
- coords 3057.089 688.779 2440.413
-}
-$grp SCR_IndestructibleEnvironmentalEntity : "{735E970ACBB1B473}Prefabs/Rocks/Granite/Granite_Boulder_01.et" {
- BorderBoulder1 {
-  coords 9980.728 -2.525 1.387
-  angles 1.745 156.415 -2.712
-  scale 0.658
- }
- BorderBoulder2 {
-  coords 4.77 -2.697 9979.634
-  angles 1.745 156.415 -2.712
-  scale 0.658
- }
- BorderBoulder3 {
-  coords 5550.847 -1.92 8494.845
-  angles 1.745 156.415 -2.712
-  scale 0.658
- }
- BorderBoulder4 {
-  coords 9978.248 -1.943 9978.997
-  angles 1.745 156.415 -2.712
-  scale 0.658
- }
- BorderBoulder5 {
-  coords 0.569 -2.955 0.561
-  angles 1.745 156.415 -2.712
-  scale 0.658
- }
+ coords 2888.51 229.75 2281.15
 }
 GenericEntity ForestSyncManager : "{7699E66077068406}Prefabs/World/Game/ForestSyncManager.et" {
- coords 8.698 701.816 9.036
+ coords 2887.843 229.747 2280.651
 }
 SoundWorld SoundWorld : "{8A8604E158704937}Prefabs/Sounds/SoundWorld/SoundWorld_Eden.et" {
- coords 2.669 702.5 1.881
+ coords 2888.484 229.75 2281.21
  Soundmap "{8A6A4CC74AF59868}worlds/Alpenfestung/GM_Alpenfestung.smap"
 }
 SCR_MPDestructionManager MPDestructionManager : "{9BB369F2803C6F71}Prefabs/MP/MPDestructionManager.et" {
- coords 3.729 702.16 3.111
+ coords 2886.081 229.75 2276.906
 }
 GameEnvironmentProbeEntity Probe : "{B6B6A21399C5571B}Prefabs/World/DefaultWorld/EnvProbe_Default.et" {
- coords 2888.891 691.849 2281.771
+ coords 2888.891 239.196 2281.771
 }

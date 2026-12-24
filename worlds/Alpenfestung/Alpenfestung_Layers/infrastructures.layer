@@ -1,5 +1,5 @@
 PolylineShapeEntity {
- coords 5267.022 1328.757 4752.771
+ coords 5267.022 878.757 4752.771
  Points {
   ShapePoint "{60561B5DF0A3339D}" {
    Position -5.189 0.331 -5.326
@@ -112,11 +112,11 @@ SCR_DestructibleBuildingEntity : "{2F4401C40DC853B2}Prefabs/Infrastructure/Dam/D
  }
 }
 GenericEntity : "{30479D1CDF8091B3}Prefabs/Props/Forest/ForestBench_01/ForestBench_01_base.et" {
- coords 4251.645 1246.194 2997.875
+ coords 4251.645 796.194 2997.875
  angles 0 61.872 0
 }
 GenericEntity : "{34B08027DBDE322A}Prefabs/Structures/BuildingParts/Doors/Door_MetalGate_01_Short_LEFT_EXT_ST_B.et" {
- coords 5261.873 1329.473 4747.49
+ coords 5261.873 879.473 4747.49
  angles 0 -47.147 0
 }
 $grp SCR_DestructibleBuildingEntity : "{39FC44E47347DF5D}Prefabs/Structures/Services/Hotels/MountainHotel_01/MountainHotel_01_green.et" {
@@ -133,7 +133,7 @@ $grp SCR_DestructibleBuildingEntity : "{39FC44E47347DF5D}Prefabs/Structures/Serv
 }
 $grp SCR_DestructibleBuildingEntity : "{50D623E0B330B955}Prefabs/Infrastructure/Dam/Dam.et" {
  {
-  coords 2464.964 942.287 4597.123
+  coords 2464.964 492.287 4597.123
   angles 0 157.253 0
   {
    $grp SCR_DestructibleBuildingEntity : "{F7B9B2DD8B512720}Prefabs/Structures/Walls/Concrete/ConcreteRetainingWall_02/ConcreteRetainingWall_02_8m.et" {
@@ -151,7 +151,7 @@ $grp SCR_DestructibleBuildingEntity : "{50D623E0B330B955}Prefabs/Infrastructure/
   }
  }
  {
-  coords 2378.274 942.287 4560.776
+  coords 2378.274 492.287 4560.776
   angles 0 157.253 0
   {
    $grp SCR_DestructibleBuildingEntity : "{F7B9B2DD8B512720}Prefabs/Structures/Walls/Concrete/ConcreteRetainingWall_02/ConcreteRetainingWall_02_8m.et" {
@@ -169,16 +169,16 @@ $grp SCR_DestructibleBuildingEntity : "{50D623E0B330B955}Prefabs/Infrastructure/
   }
  }
  {
-  coords 2701.534 1065.428 3861.837
+  coords 2701.534 615.428 3861.837
   angles 0 -105.879 0
  }
 }
 StaticModelEntity : "{6A004A8F0571D456}Prefabs/Structures/Infrastructure/Towers/TransmitterTower_01/TransmitterTower_01_small.et" {
- coords 2202.234 975.593 4459.031
+ coords 2202.234 525.593 4459.031
  angles 0 -43.51 0
 }
 StaticModelEntity : "{7E2380494811A5FB}Prefabs/Structures/Infrastructure/Towers/TransmitterTower_01/TransmitterTower_01_medium.et" {
- coords 5267.745 1329.438 4744.344
+ coords 5267.745 879.438 4744.344
  angles 0 -140 0
  {
   SCR_DestructibleBuildingEntity : "{A42182DF49D50A3B}Prefabs/Structures/Industrial/Houses/PortableCabin_E_02/PortableCabin_E_02.et" {

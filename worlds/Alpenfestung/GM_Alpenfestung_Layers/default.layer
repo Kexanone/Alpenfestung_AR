@@ -40,10 +40,10 @@ SCR_AIWorld AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
    }
   }
  }
- coords 2990.749 681.667 2346.043
+ coords 2884.944 229.734 2278.432
 }
 PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
- coords 3041.898 691.241 2466.684
+ coords 2884.872 229.732 2274.689
 }
 SCR_GameModeEditor GameMode_GameMaster_Full : "{DA3986AF1B5032B7}Prefabs/MP/Modes/Editor/GameMode_Editor_Full.et" {
  components {
@@ -93,8 +93,8 @@ SCR_GameModeEditor GameMode_GameMaster_Full : "{DA3986AF1B5032B7}Prefabs/MP/Mode
   SCR_TimeAndWeatherHandlerComponent "{606F617B990B95F4}" {
   }
  }
- coords 3047.068 691.241 2485.837
+ coords 2884.229 229.722 2277.511
 }
 SCR_MapLocator MapLocator {
- coords 3041.898 691.241 2466.684
+ coords 2883.057 229.719 2275.673
 }

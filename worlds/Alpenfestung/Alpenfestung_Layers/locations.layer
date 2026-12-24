@@ -10,7 +10,7 @@ $grp GenericEntity : "{29D1F359C80F7873}Prefabs/World/Locations/Eden/Levie.et" {
     DisplayName "Glacier Hamlet"
    }
   }
-  coords 3324.349 875.062 3969.368
+  coords 3324.349 425.062 3969.368
  }
  C_RiverAlp {
   components {
@@ -24,7 +24,7 @@ $grp GenericEntity : "{29D1F359C80F7873}Prefabs/World/Locations/Eden/Levie.et" {
     MainType "Name Town"
    }
   }
-  coords 8707.619 767.629 5952.118
+  coords 8707.619 317.629 5952.118
  }
  C_ForestTown {
   components {
@@ -38,7 +38,7 @@ $grp GenericEntity : "{29D1F359C80F7873}Prefabs/World/Locations/Eden/Levie.et" {
     MainType "Name Town"
    }
   }
-  coords 2945.382 680.178 2348.807
+  coords 2945.382 230.178 2348.807
  }
  C_FirTown {
   components {
@@ -52,7 +52,7 @@ $grp GenericEntity : "{29D1F359C80F7873}Prefabs/World/Locations/Eden/Levie.et" {
     MainType "Name Town"
    }
   }
-  coords 563.092 519.051 9144.812
+  coords 563.092 69.051 9144.812
  }
 }
 $grp GenericEntity : "{409D0CFE91116A83}Prefabs/World/Locations/Eden/Lakeside_Hotel.et" {
@@ -67,7 +67,7 @@ $grp GenericEntity : "{409D0CFE91116A83}Prefabs/World/Locations/Eden/Lakeside_Ho
     DisplayName "Deep Creek Hotel"
    }
   }
-  coords 7107.218 1054.071 5721.125
+  coords 7107.218 604.071 5721.125
  }
  C_PanoramaHotel {
   components {
@@ -80,11 +80,11 @@ $grp GenericEntity : "{409D0CFE91116A83}Prefabs/World/Locations/Eden/Lakeside_Ho
     DisplayName "Panorama Hotel"
    }
   }
-  coords 4352.554 1130.835 4767.491
+  coords 4352.554 680.835 4767.491
  }
 }
 GenericEntity G_Quarry : "{485F978E315C6097}Prefabs/World/Locations/Eden/Urban/Moutains_East_quarry_01.et" {
- coords 3241.238 700.405 2368.042
+ coords 3241.238 250.405 2368.042
 }
 DecalEntity : "{4AD6EB80A8B1FA3A}Prefabs/Decals/Dirt/Decal_Dirt_Patch_03.et" {
  coords 3243.26 -0.103 2458.037
@@ -105,7 +105,7 @@ $grp GenericEntity : "{5876B4D0E83D7F2C}Prefabs/World/Locations/Eden/Aquatic/Lak
     DisplayName "Ice Sea"
    }
   }
-  coords 4729.669 1436.714 7429.174
+  coords 4729.669 986.714 7429.174
  }
  P_LakeOfTheDead {
   components {
@@ -118,7 +118,7 @@ $grp GenericEntity : "{5876B4D0E83D7F2C}Prefabs/World/Locations/Eden/Aquatic/Lak
     DisplayName "Lake of the Dead"
    }
   }
-  coords 2548.088 1074.077 3860.314
+  coords 2548.088 624.077 3860.314
  }
  P_GrimLake {
   components {
@@ -131,7 +131,7 @@ $grp GenericEntity : "{5876B4D0E83D7F2C}Prefabs/World/Locations/Eden/Aquatic/Lak
     DisplayName "Grim Lake"
    }
   }
-  coords 1738.252 950 4416.117
+  coords 1738.252 500 4416.117
  }
  P_LowerLake {
   components {
@@ -144,7 +144,7 @@ $grp GenericEntity : "{5876B4D0E83D7F2C}Prefabs/World/Locations/Eden/Aquatic/Lak
     DisplayName "Lower Lake"
    }
   }
-  coords 2026.438 884.402 5270.005
+  coords 2026.438 434.402 5270.005
  }
  P_ScreeLake {
   components {
@@ -157,7 +157,7 @@ $grp GenericEntity : "{5876B4D0E83D7F2C}Prefabs/World/Locations/Eden/Aquatic/Lak
     DisplayName "Scree Lake"
    }
   }
-  coords 2244.831 920.75 6991.665
+  coords 2244.831 470.75 6991.665
  }
  P_GlacerLake {
   components {
@@ -170,11 +170,11 @@ $grp GenericEntity : "{5876B4D0E83D7F2C}Prefabs/World/Locations/Eden/Aquatic/Lak
     DisplayName "Glacer Lake"
    }
   }
-  coords 4096.036 1131.818 4978.586
+  coords 4096.036 681.818 4978.586
  }
 }
 GenericEntity Military : "{BC0FB2492AD81F0D}Prefabs/World/Locations/Arland/Urban/Arland_Military_01.et" {
- coords 4444.792 1201.796 4811.522
+ coords 4444.792 751.796 4811.522
 }
 $grp GenericEntity : "{D5E49DB4895F0CF1}Prefabs/World/Locations/Eden/Natural/Moutains_East_pass_01.et" {
  H_ForkPass {
@@ -188,7 +188,7 @@ $grp GenericEntity : "{D5E49DB4895F0CF1}Prefabs/World/Locations/Eden/Natural/Mou
     DisplayName "Fork Pass"
    }
   }
-  coords 5376.968 1213.264 4561.443
+  coords 5376.968 763.264 4561.443
  }
  H_GrimPass {
   components {
@@ -201,7 +201,7 @@ $grp GenericEntity : "{D5E49DB4895F0CF1}Prefabs/World/Locations/Eden/Natural/Mou
     DisplayName "Grim Pass"
    }
   }
-  coords 2621.779 1089.588 3990.141
+  coords 2621.779 639.588 3990.141
  }
 }
 $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Entre_Deux_Hill_01.et" {
@@ -216,7 +216,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Little Fork"
    }
   }
-  coords 5019.825 1508.445 5286.738
+  coords 5019.825 1058.445 5286.738
  }
  H_BigFork {
   components {
@@ -229,7 +229,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Big Fork"
    }
   }
-  coords 5067.762 1605.601 6054.617
+  coords 5067.762 1155.601 6054.617
  }
  H_GallPeak {
   components {
@@ -242,7 +242,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Gall Peak"
    }
   }
-  coords 5409.391 1789.65 6784.277
+  coords 5409.391 1339.65 6784.277
  }
  H_MouflonPeak {
   components {
@@ -255,7 +255,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Mouflon Peak"
    }
   }
-  coords 5854.041 1546.243 3120.604
+  coords 5854.041 1096.243 3120.604
  }
  H_DeepMountain {
   components {
@@ -268,7 +268,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Deep Mountain"
    }
   }
-  coords 5613.03 1753.998 7601.536
+  coords 5613.03 1303.998 7601.536
  }
  H_DeerMountain {
   components {
@@ -281,7 +281,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Deer Mountain"
    }
   }
-  coords 5549.29 1800 8524.006
+  coords 5549.29 1350 8524.006
  }
  H_BarleyPeak {
   components {
@@ -294,7 +294,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Barley Peak"
    }
   }
-  coords 3307.051 1582.743 5958.735
+  coords 3307.051 1132.743 5958.735
  }
  H_RearScreeMountains {
   components {
@@ -307,7 +307,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Rear Scree Mountains"
    }
   }
-  coords 3519.93 1679.674 8113.625
+  coords 3519.93 1229.674 8113.625
  }
  H_PoetsPeak {
   components {
@@ -320,7 +320,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Poet's Peak"
    }
   }
-  coords 3220.322 1689.913 8725.608
+  coords 3220.322 1239.913 8725.608
  }
  H_SettlersPeak {
   components {
@@ -333,7 +333,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Settler's Peak"
    }
   }
-  coords 1464.338 1377.045 3396.673
+  coords 1464.338 927.045 3396.673
  }
  H_BlueMountain {
   components {
@@ -346,7 +346,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Blue Mountain"
    }
   }
-  coords 5542.574 1377.658 4230.802
+  coords 5542.574 927.658 4230.802
  }
  H_Tower {
   components {
@@ -359,7 +359,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Tower"
    }
   }
-  coords 3082.058 1511.813 7715.506
+  coords 3082.058 1061.813 7715.506
  }
  H_BarnPeak {
   components {
@@ -372,7 +372,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Barn Peak"
    }
   }
-  coords 4218.363 1587.833 7324.868
+  coords 4218.363 1137.833 7324.868
  }
  H_ScreeMountains {
   components {
@@ -385,7 +385,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Scree Mountains"
    }
   }
-  coords 2046.655 1304.12 7638.761
+  coords 2046.655 854.12 7638.761
  }
  H_BarnPeak2 {
   components {
@@ -398,7 +398,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Barn Peak"
    }
   }
-  coords 4856.034 1427.662 3394.979
+  coords 4856.034 977.662 3394.979
  }
  H_SteepRidge {
   components {
@@ -411,7 +411,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Steep Ridge"
    }
   }
-  coords 6716.854 1365.267 4473.836
+  coords 6716.854 915.267 4473.836
  }
  H_IcePeak {
   components {
@@ -424,7 +424,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Ice Peak"
    }
   }
-  coords 6241.25 1648.296 7189.794
+  coords 6241.25 1198.296 7189.794
  }
  H_WinterMountain {
   components {
@@ -437,7 +437,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Winter Mountain"
    }
   }
-  coords 6841.401 1594.972 7227.949
+  coords 6841.401 1144.972 7227.949
  }
  H_HoleMountain {
   components {
@@ -450,7 +450,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Hole Mountain"
    }
   }
-  coords 7371.532 1528.26 7513.048
+  coords 7371.532 1078.26 7513.048
  }
  H_BluePeak {
   components {
@@ -463,7 +463,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Blue Peak"
    }
   }
-  coords 8511.643 1528.047 7502.196
+  coords 8511.643 1078.047 7502.196
  }
  H_BrightMountain {
   components {
@@ -476,7 +476,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Bright Mountain"
    }
   }
-  coords 9387.981 1476.288 2748.403
+  coords 9387.981 1026.288 2748.403
  }
  H_MeadowRidge {
   components {
@@ -489,7 +489,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Meadow Ridge"
    }
   }
-  coords 3773.792 1162.3 3660.703
+  coords 3773.792 712.3 3660.703
  }
  H_GloriousPeak {
   components {
@@ -502,7 +502,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Glorious Peak"
    }
   }
-  coords 3373.493 1578.394 5614.83
+  coords 3373.493 1128.394 5614.83
  }
  H_MaroonMountain {
   components {
@@ -515,7 +515,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Maroon Mountain"
    }
   }
-  coords 1285.585 1284.966 4956.114
+  coords 1285.585 834.966 4956.114
  }
  H_AlderPeak {
   components {
@@ -528,7 +528,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Alder Peak"
    }
   }
-  coords 599.069 1219.016 6329.323
+  coords 599.069 769.016 6329.323
  }
  H_StrongMountain {
   components {
@@ -541,7 +541,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Strong Mountain"
    }
   }
-  coords 2420.693 1333.578 6490.16
+  coords 2420.693 883.578 6490.16
  }
  L_GlacierMeadow {
   components {
@@ -554,7 +554,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Glacier Meadow"
    }
   }
-  coords 3772.067 889.98 4360.13
+  coords 3772.067 439.98 4360.13
  }
  L_AncientIcefall {
   components {
@@ -567,7 +567,7 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Ancient Icefall"
    }
   }
-  coords 4023.911 1047.165 4771.317
+  coords 4023.911 597.165 4771.317
  }
  H_BarnCrest {
   components {
@@ -580,6 +580,6 @@ $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Ent
     DisplayName "Barn Crest"
    }
   }
-  coords 4248.956 1245.732 2998.808
+  coords 4248.956 795.732 2998.808
  }
 }
