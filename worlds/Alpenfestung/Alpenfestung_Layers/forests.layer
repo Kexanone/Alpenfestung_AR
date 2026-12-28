@@ -110833,7 +110833,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords 63 -22.357 -37.289
-       angles -0 94.244 1.837
+       angles 0 94.244 1.837
        scale 0.845
       }
       {
@@ -111330,7 +111330,6 @@ $grp PolylineShapeEntity {
       {
        coords 159.482 -0.62 148.322
        angles -4.807 -89.882 -2.185
-       scale 1
       }
       {
        coords 152.195 3.973 158.753
@@ -112859,7 +112858,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords 60.561 -23.144 -55.462
-       angles 3.683 163.827 -0
+       angles 3.683 163.827 0
        scale 0.697
       }
       {
@@ -112874,7 +112873,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords 153.214 4.132 160.079
-       angles 8.27 16.644 -0
+       angles 8.27 16.644 0
        scale 0.504
       }
       {
@@ -112894,7 +112893,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords 221.378 -7.395 200.011
-       angles 11.634 137.438 -0
+       angles 11.634 137.438 0
        scale 0.605
       }
       {
@@ -162273,12 +162272,12 @@ $grp PolylineShapeEntity {
       }
       {
        coords -369.589 179.695 62.18
-       angles 7.391 -1.127 -0
+       angles 7.391 -1.127 0
        scale 0.534
       }
       {
        coords -370.357 183.225 77.267
-       angles 5.269 -59.475 -0
+       angles 5.269 -59.475 0
        scale 0.726
       }
       {
@@ -162298,7 +162297,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -302.418 90.066 -74.685
-       angles -4.361 143.777 -0
+       angles -4.361 143.777 0
        scale 1.12
       }
       {
@@ -162323,7 +162322,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -319.511 174.208 87.985
-       angles 6.786 -128.228 -0
+       angles 6.786 -128.228 0
        scale 0.859
       }
       {
@@ -162348,7 +162347,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -251.798 49.765 -132.748
-       angles 7.16 -162.93 -0
+       angles 7.16 -162.93 0
        scale 0.697
       }
       {
@@ -162403,17 +162402,17 @@ $grp PolylineShapeEntity {
       }
       {
        coords -275.153 160.116 88.185
-       angles 9.555 84.574 -0
+       angles 9.555 84.574 0
        scale 1.09
       }
       {
        coords -279.646 170.749 116.278
-       angles 9.968 -15.533 -0
+       angles 9.968 -15.533 0
        scale 0.799
       }
       {
        coords -251.074 159.748 112.677
-       angles 7.846 170.666 -0
+       angles 7.846 170.666 0
        scale 0.572
       }
       {
@@ -162448,7 +162447,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -209.762 82.477 -3.006
-       angles 12.382 -164.471 -0
+       angles 12.382 -164.471 0
        scale 1.027
       }
       {
@@ -162458,7 +162457,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -240.632 148.142 82.099
-       angles 7.722 169.1 -0
+       angles 7.722 169.1 0
        scale 0.538
       }
       {
@@ -162483,7 +162482,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -246.075 157.355 110.318
-       angles 8.238 -77.133 -0
+       angles 8.238 -77.133 0
        scale 0.687
       }
       {
@@ -162493,12 +162492,12 @@ $grp PolylineShapeEntity {
       }
       {
        coords -247.732 173.194 181.254
-       angles 5.09 -174.655 -0
+       angles 5.09 -174.655 0
        scale 1.174
       }
       {
        coords -224.787 160.522 173.682
-       angles 4.412 -80.173 -0
+       angles 4.412 -80.173 0
        scale 0.828
       }
       {
@@ -162508,7 +162507,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -209.999 153.699 158.714
-       angles 3.232 -90.957 -0
+       angles 3.232 -90.957 0
        scale 0.601
       }
       {
@@ -162563,7 +162562,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -171.722 136.25 116.706
-       angles 6.707 73.747 -0
+       angles 6.707 73.747 0
        scale 0.994
       }
       {
@@ -162618,7 +162617,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -150.164 142.537 178.965
-       angles 4.253 -41.147 -0
+       angles 4.253 -41.147 0
        scale 0.97
       }
       {
@@ -162668,7 +162667,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -68.562 79.377 109.595
-       angles 12.551 -162.217 -0
+       angles 12.551 -162.217 0
        scale 0.503
       }
       {
@@ -162678,7 +162677,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords -55.918 86.809 134.625
-       angles 11.343 -101.24 -0
+       angles 11.343 -101.24 0
        scale 0.915
       }
       {
@@ -162728,7 +162727,7 @@ $grp PolylineShapeEntity {
       }
       {
        coords 60.778 9.876 76.911
-       angles 10.684 -87.162 -0
+       angles 10.684 -87.162 0
        scale 1.123
       }
      }
@@ -164565,7 +164564,6 @@ $grp PolylineShapeEntity {
       {
        coords -426.311 192.841 28.927
        angles 2.812 125.918 -2.012
-       scale 1
       }
       {
        coords -438.872 195.945 20.217
@@ -165470,7 +165468,6 @@ $grp PolylineShapeEntity {
       {
        coords -300.822 86.002 -65.008
        angles 1.67 -117.414 -1.321
-       scale 1
       }
       {
        coords -310.019 94.251 -67.813
@@ -166050,7 +166047,6 @@ $grp PolylineShapeEntity {
       {
        coords -329.978 162.19 31.274
        angles 1.898 -78.06 -1.56
-       scale 1
       }
       {
        coords -315.817 153.382 16.403
@@ -166645,7 +166641,6 @@ $grp PolylineShapeEntity {
       {
        coords -259.102 52.187 -102.263
        angles 2.75 18.458 1.22
-       scale 1
       }
       {
        coords -250.913 64.571 -84.616
@@ -167465,7 +167460,6 @@ $grp PolylineShapeEntity {
       {
        coords -293.351 157.411 55.293
        angles 2.183 118.458 1.433
-       scale 1
       }
       {
        coords -298.466 161.095 66.039
@@ -169340,7 +169334,6 @@ $grp PolylineShapeEntity {
       {
        coords -219.321 166.778 234.335
        angles 0.658 -103.857 0.354
-       scale 1
       }
       {
        coords -212.063 163.793 229.876
@@ -169435,7 +169428,6 @@ $grp PolylineShapeEntity {
       {
        coords -214.95 163.364 211.142
        angles 1.719 -35.718 -2.344
-       scale 1
       }
       {
        coords -231.911 168.247 198.588
@@ -170890,7 +170882,6 @@ $grp PolylineShapeEntity {
       {
        coords -152.268 143.605 213.782
        angles -0.32 11.536 0.363
-       scale 1
       }
       {
        coords -168.608 149.6 197.833
@@ -171825,7 +171816,6 @@ $grp PolylineShapeEntity {
       {
        coords -106.831 125.44 180.948
        angles 2.132 -95.035 -1.178
-       scale 1
       }
       {
        coords -126.869 129.136 155.344
@@ -172435,7 +172425,6 @@ $grp PolylineShapeEntity {
       {
        coords -67.927 46.942 53.02
        angles -1.292 175.336 1.762
-       scale 1
       }
       {
        coords -54.618 36.902 45.272
@@ -173100,7 +173089,6 @@ $grp PolylineShapeEntity {
       {
        coords -45.595 42.66 64.145
        angles 0.247 55.483 0.807
-       scale 1
       }
       {
        coords -37.764 71.69 120.677
@@ -173605,7 +173593,6 @@ $grp PolylineShapeEntity {
       {
        coords 58.198 11.866 78.03
        angles 1.751 -11.448 1.293
-       scale 1
       }
       {
        coords 98.008 -2.476 85.574
@@ -173932,7 +173919,6 @@ $grp PolylineShapeEntity {
       {
        coords -213.783 88.323 4.758
        angles -2.425 -68.051 0.52
-       scale 1
       }
       {
        coords -202.606 81.13 -0.507
@@ -175325,7 +175311,6 @@ $grp PolylineShapeEntity {
       {
        coords -384.845 179.577 46.474
        angles -2.702 109.526 -0.772
-       scale 1
       }
       {
        coords -129.195 125.69 136.284
@@ -177776,7 +177761,6 @@ $grp PolylineShapeEntity {
       {
        coords -496.135 206.584 5.732
        angles 0.701 -22.819 0.388
-       scale 1
       }
       {
        coords -517.171 220.669 16.686
@@ -180803,7 +180787,6 @@ $grp PolylineShapeEntity {
       {
        coords -157.049 137.77 234.656
        angles 0.148 -67.48 -0.911
-       scale 1
       }
       {
        coords -167.956 143.503 235.217
@@ -240678,11 +240661,6 @@ $grp PolylineShapeEntity {
        coords 151.966 55.411 -45.867
        angles 0 -118.227 0
        scale 0.729
-      }
-      {
-       coords 159.583 61.634 -51.931
-       angles 0 -160.878 0
-       scale 0.924
       }
       {
        coords 159.094 64.527 20.292
