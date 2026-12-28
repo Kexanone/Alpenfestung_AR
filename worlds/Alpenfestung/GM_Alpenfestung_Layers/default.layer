@@ -98,3 +98,6 @@ SCR_GameModeEditor GameMode_GameMaster_Full : "{DA3986AF1B5032B7}Prefabs/MP/Mode
 SCR_MapLocator MapLocator {
  coords 2883.057 229.719 2275.673
 }
+MusicManager MusicManager : "{359452CCDBDD03F5}Prefabs/Sounds/Music/MusicManager_Campaign.et" {
+ coords 2888.813 229.75 2281.349
+}
