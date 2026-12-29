@@ -366,6 +366,7 @@ $grp PolylineShapeEntity {
   }
   {
    LakeGeneratorEntity : "{D54725073DA8ED79}PrefabLibrary/DefaultLibrary/Generators/Water/Lake/LG_LakeMountain_01.et" {
+    Flags 0x100000 0
     coords 0 -2.035 0
    }
   }
@@ -389,6 +390,7 @@ $grp PolylineShapeEntity {
   }
   {
    LakeGeneratorEntity : "{D54725073DA8ED79}PrefabLibrary/DefaultLibrary/Generators/Water/Lake/LG_LakeMountain_01.et" {
+    Flags 0x100000 0
     coords 0 -5.936 0
    }
   }
@@ -412,6 +414,7 @@ $grp PolylineShapeEntity {
   }
   {
    LakeGeneratorEntity : "{D54725073DA8ED79}PrefabLibrary/DefaultLibrary/Generators/Water/Lake/LG_LakeMountain_01.et" {
+    Flags 0x100000 0
     coords 0 -2.548 0
    }
   }
