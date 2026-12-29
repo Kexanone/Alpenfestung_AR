@@ -1,0 +1,25 @@
+GenericEntity {
+ ID "E9134185A37F4C05"
+ components {
+  MeshObject "{60690D734F55A583}" {
+   Object "{9DD50FD14B9640F4}Assets/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralTunnel_01.xob"
+   LODFactors {
+    1000 100 0
+   }
+  }
+  RigidBody "{60690D521129E691}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+ Flags 0 0x80000
+ {
+  GameEnvironmentProbeEntity : "{94B6B47CDA125A62}Prefabs/Structures/Core/ProbeEnvCave_base.et" {
+   ID "35B7B90A7FBE480E"
+   coords -159.18 -19.076 118.23
+   VisibleDistance 1000
+   ReflectionColor 0.0784 0.0784 0.0784 1
+   LVDiffuseBrightness -20
+  }
+ }
+}

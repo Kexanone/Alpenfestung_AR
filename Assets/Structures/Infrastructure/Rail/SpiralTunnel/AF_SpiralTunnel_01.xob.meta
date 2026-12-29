@@ -1,0 +1,98 @@
+MetaFileClass {
+ Name "{9DD50FD14B9640F4}Assets/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralTunnel_01.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{6B3B4AE73589F46E}" {
+     SourceMaterial "dummyvolume"
+     AssignedMaterial "{D3975B51F51E6BD5}Common/Materials/dummyvolume.emat"
+    }
+    MaterialAssignClass "{6B3B4AE73589F3A2}" {
+     SourceMaterial "Concrete_01"
+     AssignedMaterial "{E90DB1261BCF0505}Assets/Structures/Industrial/Containers/Silos/Silo_01/Data/Silo_Concrete_01.emat"
+    }
+    MaterialAssignClass "{6B3B4AE73589F39D}" {
+     SourceMaterial "Concrete_01_MLOD"
+     AssignedMaterial "{E90DB1261BCF0505}Assets/Structures/Industrial/Containers/Silos/Silo_01/Data/Silo_Concrete_01.emat"
+    }
+    MaterialAssignClass "{6B3B4AE73589F384}" {
+     SourceMaterial "TunnelFloor"
+     AssignedMaterial "{973EA15CA83E67F7}Assets/Structures/Infrastructure/Rail/Data/new/embankment_new.emat"
+    }
+    MaterialAssignClass "{6B3B4AE73589F3E2}" {
+     SourceMaterial "TunnelFloor_Part03"
+     AssignedMaterial "{8234286FAB3BB7AD}Assets/Structures/Infrastructure/Rail/Data/new/embankment_crossing_new.emat"
+    }
+   }
+   VolumeParams {
+    VolumeParam BOXVOL_01 {
+     Lerp 0.5
+    }
+    VolumeParam BOXVOL_02 {
+     Lerp 0.5
+    }
+    VolumeParam BOXVOL_03 {
+     Lerp 0.5
+    }
+    VolumeParam BOXVOL_04 {
+     Lerp 0.5
+    }
+    VolumeParam BOXVOL_05 {
+     Lerp 0.5
+    }
+    VolumeParam BOXVOL_06 {
+     Lerp 0.5
+    }
+    VolumeParam BOXVOL_07 {
+     Lerp 0.5
+    }
+    VolumeParam BOXVOL_08 {
+     Lerp 0.5
+    }
+    VolumeParam BOXVOL_09 {
+     Lerp 0.5
+    }
+    VolumeParam BOXVOL_10 {
+     Lerp 0.5
+    }
+   }
+   MeshParams {
+    MeshParam AF_SpiralTunnel_01 {
+    }
+   }
+   GeometryParams {
+    GeometryParam UTM_AF_SpiralTunnel_01 {
+     LayerPreset "Building"
+     SurfaceProperties {
+      "{1A05231C3FD1627A}Common/Materials/Game/concrete.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UTM_AF_SpiralTunnel_01_FireGeo {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{1A05231C3FD1627A}Common/Materials/Game/concrete.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6B3B4AE73589F296}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.0.2"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+  }
+  FBXResourceClass PS4 : PC {
+  }
+  FBXResourceClass PS5 : PC {
+  }
+  FBXResourceClass HEADLESS : PC {
+  }
+ }
+}

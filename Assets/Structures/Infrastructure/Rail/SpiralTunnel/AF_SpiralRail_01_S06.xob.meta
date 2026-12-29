@@ -1,0 +1,46 @@
+MetaFileClass {
+ Name "{AA50D2487F6440E6}Assets/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01_S06.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MaterialAssigns {
+    MaterialAssignClass "{6B3B5C8FEF6BE05D}" {
+     SourceMaterial "rails"
+     AssignedMaterial "{A9255B742DAD89F7}Assets/Structures/Infrastructure/Rail/Data/rails.emat"
+    }
+    MaterialAssignClass "{6B3B5C8FEF6BEFA0}" {
+     SourceMaterial "ties"
+     AssignedMaterial "{38E53909F9DA124D}Assets/Structures/Infrastructure/Rail/Data/ties.emat"
+    }
+   }
+   MeshParams {
+    MeshParam AF_SpiralRail_01_S06 {
+    }
+   }
+   GeometryParams {
+    GeometryParam UTM_AF_SpiralRail_01_S06_ViewGeo {
+     LayerPreset "ViewGeo"
+     SurfaceProperties {
+      "{CE9253778DD8FBDE}Common/Materials/Game/metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6B3B5C8FEF6BEF38}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Enfusion Blender Tools"
+   ApplicationName "Enfusion Blender FBX Exporter - Validaton: Normal"
+   ApplicationVersion "4.5.18 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+  }
+  FBXResourceClass PS4 : PC {
+  }
+  FBXResourceClass PS5 : PC {
+  }
+  FBXResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,7 @@
+MetaFileClass {
+ Name "{3CE1A752A9F74E52}Prefabs/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01_S04.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+ }
+}

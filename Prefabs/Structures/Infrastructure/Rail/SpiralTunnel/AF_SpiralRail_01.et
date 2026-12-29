@@ -1,0 +1,35 @@
+GenericEntity {
+ ID "8AE4EC06864E4A08"
+ Flags 0x100000 0x80000
+ {
+  GenericEntity : "{27D5D710AA5342C3}Prefabs/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01_S03.et" {
+   ID "B619CDA42654447E"
+   coords -68.215 -12.456 163.054
+   angles -4.47 -58.229 -0.096
+  }
+  GenericEntity : "{3CE1A752A9F74E52}Prefabs/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01_S04.et" {
+   ID "F2E5C1133CA147EB"
+   coords -155.436 -20.638 133.154
+   angles -4.47 -159.287 -0.206
+  }
+  GenericEntity : "{8D7E550D2E8F439F}Prefabs/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01_S05.et" {
+   ID "02F561B50DC34490"
+   coords -109.387 -28.825 53.222
+   angles -4.471 99.531 -0.32
+  }
+  GenericEntity : "{B46B518F248A4F9E}Prefabs/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01_S01.et" {
+   ID "1934CCF3A91E42EB"
+   coords -0 0 -25
+  }
+  GenericEntity : "{F2D049C95BDC4112}Prefabs/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01_S02.et" {
+   ID "CF119EB0A9A4440A"
+   coords -10.943 -3.123 59.006
+   angles -4.427 -20.162 -0.012
+  }
+  GenericEntity : "{F33059E2248D4199}Prefabs/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01_S06.et" {
+   ID "411A0811704A42B9"
+   coords -39.77 -37.009 113.712
+   angles -4.471 -1.589 -0.41
+  }
+ }
+}

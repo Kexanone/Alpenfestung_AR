@@ -1729,6 +1729,14 @@ $grp PolylineShapeEntity {
    }
   }
  }
+ {
+  coords 3058.605 418.522 3687.896
+  {
+   RER_RailGeneratorEntity : "{760B2E107433312C}Prefabs/WEGenerators/Railway/Old/RWG_OldRailwayHigh.et" {
+    Flags 0x100003 0
+   }
+  }
+ }
 }
 $grp SplineShapeEntity {
  {
@@ -2758,10 +2766,6 @@ $grp GenericEntity : "{2D7A41912BBD3DBB}Prefabs/Structures/Infrastructure/Rail/O
   angles 0.768 52.885 -4
  }
 }
-SCR_DestructibleBuildingEntity : "{2E7E6AB7CDDF9FC9}Prefabs/Structures/Infrastructure/Rail/RailwayTunnelPortal/RailwayTunnelPortal_NoTerrain.et" {
- coords 3299.403 0 3882.977
- angles 0 -129.138 0
-}
 SCR_DestructibleBuildingEntity : "{2EED177FAA9F36D2}Prefabs/Structures/Infrastructure/Bridges/ConcreteBridge_01/ConcreteBridge_01_Narrow_PillarBig.et" {
  coords 3336.461 428.255 3939.566
  angles 0.001 51.728 0
@@ -2877,29 +2881,19 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{533CDABD77C4C43E}Prefabs/Rocks/Gr
   scale 0.7
  }
 }
-$grp SCR_DestructibleEntity : "{55D9F45F6984BF6A}PrefabLibrary/DefaultLibrary/Walls/Wooden/WoodenWall_02_2m_green.et" {
- {
-  coords 3291.963 -0.354 3880.528
-  angles 0 52.201 0
-  scale 2.8
-  placement none
- }
- {
-  coords 5108.781 -21.695 4253.041
-  angles 0 97.907 0
-  scale 2.8
-  placement none
- }
- {
-  coords 3145.862 -23.084 3688.789
-  angles 0 -173.484 0
-  scale 2.8
-  placement none
- }
+SCR_DestructibleEntity : "{55D9F45F6984BF6A}PrefabLibrary/DefaultLibrary/Walls/Wooden/WoodenWall_02_2m_green.et" {
+ coords 5108.781 -21.695 4253.041
+ angles 0 97.907 0
+ scale 2.8
+ placement none
 }
 GenericEntity : "{5E249786B7A6896D}Prefabs/Props/Construction/ConcretePipe/ConcretePipe_01_Large.et" {
  coords 3427.725 427.155 4012.271
  angles -0.305 12.676 5.421
+}
+GenericEntity : "{5F1A402238B34823}Prefabs/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralTunnel_01.et" {
+ coords 3280.012 428 3867.197
+ angles 0 -129.138 0
 }
 GenericEntity : "{630C2872BB87F44F}Prefabs/Props/Construction/ConcretePipe/ConcretePipe_01_Short_Pile.et" {
  coords 3423.851 427.199 4007.949
@@ -2965,9 +2959,14 @@ GenericEntity : "{694D9292C048FCF1}Prefabs/Structures/Infrastructure/Rail/New/AF
   GenericEntity {
    coords 0 0 -90.73
   }
-  GenericEntity : "{2C9CC27684410631}Prefabs/Structures/Infrastructure/Rail/New/rails_v_LB_RE_new.et" {
-   coords 0 0 3.4
-   angles 0 0 0.013
+  $grp GenericEntity : "{2C9CC27684410631}Prefabs/Structures/Infrastructure/Rail/New/rails_v_LB_RE_new.et" {
+   {
+    coords 0 0 3.4
+    angles 0 0 0.013
+   }
+   {
+    coords 0 0 -90.642
+   }
   }
   $grp GenericEntity : "{68610D36FF1E1612}Prefabs/Structures/Infrastructure/Rail/New/rails_25_new.et" {
    {
@@ -2991,6 +2990,10 @@ GenericEntity : "{694D9292C048FCF1}Prefabs/Structures/Infrastructure/Rail/New/AF
    {
     coords -4.559 0 -75
    }
+   {
+    coords -0.064 0 -93.98
+    angles 0 0.2 0
+   }
   }
   $grp GenericEntity : "{B09EE7A15155FEAC}Prefabs/Structures/Infrastructure/Rail/New/rails_passing_10_new.et" {
    {
@@ -3001,9 +3004,6 @@ GenericEntity : "{694D9292C048FCF1}Prefabs/Structures/Infrastructure/Rail/New/AF
     coords -4.56 0.004 18.99
     angles 0.012 0 0
    }
-  }
-  GenericEntity : "{D36A665B8C5FEBDE}Prefabs/Structures/Infrastructure/Rail/New/AF_rails_turnout_L_new.et" {
-   coords 0 0 -100
   }
  }
 }
@@ -3450,6 +3450,10 @@ StaticModelEntity : "{CAF8666F26CEB7AD}Prefabs/Structures/BuildingParts/Entry/Co
  coords 3248.944 431.412 3920.263
  angles 0 134.657 0
 }
+GenericEntity : "{DAA5E0280CC64B04}Prefabs/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01.et" {
+ coords 3280.012 428 3867.197
+ angles 0 -129.138 0
+}
 SCR_DestructibleBuildingEntity : "{DEBC2FB8DA61B83E}Prefabs/Structures/Industrial/Sheds/ShedMetal_02/ShedMetal_02_short_nowalls.et" {
  coords 3448.952 0.284 4032.365
  angles 0 -48.475 0
@@ -3551,18 +3555,12 @@ $grp GenericEntity : "{E6CFA24C34FC0D63}Prefabs/Structures/Infrastructure/Rail/N
     }
    }
   }
-  coords 3137.125 380.52 3645.627
-  angles -3.341 -172.264 0.661
+  coords 3137.131 380.25 3645.641
+  angles -2.5 -172.254 0.66
   {
-   GenericEntity : "{EF380F97E155CAB5}Prefabs/Structures/Infrastructure/Rail/Old/railsN_25.et" {
-    coords 0 0 -42.5
-    angles 0 0 0.965
-    {
-     SCR_DestructibleBuildingEntity : "{2E7E6AB7CDDF9FC9}Prefabs/Structures/Infrastructure/Rail/RailwayTunnelPortal/RailwayTunnelPortal_NoTerrain.et" {
-      coords 0 0 21.503
-      angles 0 -180 2.072
-     }
-    }
+   GenericEntity : "{0AB4A49904AE5804}Prefabs/Structures/Infrastructure/Rail/New/rails_v_SP_new.et" {
+    coords 4.57 0.64 -34.261
+    angles -0.2 0 0
    }
   }
  }

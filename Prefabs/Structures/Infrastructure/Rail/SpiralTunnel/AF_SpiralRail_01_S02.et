@@ -1,0 +1,13 @@
+GenericEntity {
+ ID "68C2589A521145A4"
+ Flags 0 0x80000
+ components {
+  MeshObject "{60690D734F55A583}" {
+   Object "{F66AADBEBF6A4362}Assets/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01_S02.xob"
+  }
+  RigidBody "{60690D521129E691}" {
+   ModelGeometry 1
+   Static 1
+  }
+ }
+}
