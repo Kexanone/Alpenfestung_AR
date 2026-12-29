@@ -179280,7 +179280,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{0B35862C9D0D48E3}PrefabLibrary/De
   scale 1.399
  }
  {
-  coords 3695.928 -0 3155.373
+  coords 3695.928 0 3155.373
   angles -20.522 -145.527 -10.616
   scale 1.399
  }
@@ -179290,7 +179290,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{0B35862C9D0D48E3}PrefabLibrary/De
   scale 1.399
  }
  {
-  coords 3633.456 -0 3050.874
+  coords 3633.456 0 3050.874
   angles -30.694 -112.435 -19.603
   scale 1.399
  }
@@ -179300,7 +179300,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{0B35862C9D0D48E3}PrefabLibrary/De
   scale 1.399
  }
  {
-  coords 3550.556 -0 2984.53
+  coords 3550.556 0 2984.53
   angles -25.254 -79.244 -26.222
   scale 1.399
  }
@@ -179502,7 +179502,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{102F94404E45E8D6}PrefabLibrary/De
   scale 0.757
  }
  {
-  coords 4068.562 -0 3118.481
+  coords 4068.562 0 3118.481
   angles 21.37 -9.284 -45.509
   scale 1.06
  }
@@ -179522,7 +179522,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{102F94404E45E8D6}PrefabLibrary/De
   scale 1.12
  }
  {
-  coords 4142.985 -0 3028.923
+  coords 4142.985 0 3028.923
   angles -16.669 -19.807 -35.301
   scale 1.104
  }
@@ -179562,7 +179562,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{102F94404E45E8D6}PrefabLibrary/De
   scale 0.676
  }
  {
-  coords 3969.593 -0 3399.228
+  coords 3969.593 0 3399.228
   angles -8.219 -117.692 -43.166
   scale 0.676
  }
@@ -179572,7 +179572,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{102F94404E45E8D6}PrefabLibrary/De
   scale 0.676
  }
  {
-  coords 3736.568 -0 3204.45
+  coords 3736.568 0 3204.45
   angles -18.707 -115.477 -10.838
   scale 0.676
  }
@@ -179592,7 +179592,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{102F94404E45E8D6}PrefabLibrary/De
   scale 0.676
  }
  {
-  coords 3721.049 -0 3183.892
+  coords 3721.049 0 3183.892
   angles -17.83 -116.701 -4.523
   scale 0.676
  }
@@ -179617,7 +179617,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{102F94404E45E8D6}PrefabLibrary/De
   scale 0.676
  }
  {
-  coords 3830.914 -0 3289.059
+  coords 3830.914 0 3289.059
   angles 5.76 -59.821 -14.861
   scale 0.676
  }
@@ -179652,7 +179652,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{102F94404E45E8D6}PrefabLibrary/De
   scale 0.676
  }
  {
-  coords 3660.839 -0 3077.943
+  coords 3660.839 0 3077.943
   angles -33.007 -116.725 4.777
   scale 0.676
  }
@@ -179679,8 +179679,8 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{1F0AA3EA77753B5D}Prefabs/Rocks/Gr
   scale 2
  }
  {
-  coords 3283.79 -0.949 3874.467
-  angles -21.261 -137.763 -124.473
+  coords 3283.841 0.312 3874.892
+  angles -51.398 -100.689 -147.723
   scale 2.5
  }
  {
@@ -180547,7 +180547,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{1F0AA3EA77753B5D}Prefabs/Rocks/Gr
   scale 0.74
  }
  {
-  coords 4016.127 -0 3111.908
+  coords 4016.127 0 3111.908
   angles -27.047 -39.844 -28.587
   scale 0.964
  }
@@ -180577,7 +180577,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{1F0AA3EA77753B5D}Prefabs/Rocks/Gr
   scale 1.024
  }
  {
-  coords 3534.007 -0 3203.106
+  coords 3534.007 0 3203.106
   angles 39.296 77.158 -15.024
   scale 1.024
  }
@@ -184992,12 +184992,12 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.386
  }
  {
-  coords 4073.748 -0 3062.207
+  coords 4073.748 0 3062.207
   angles -2.382 -167.895 38.288
   scale 0.584
  }
  {
-  coords 4067.957 -0 3059.23
+  coords 4067.957 0 3059.23
   angles 0.042 14.738 -34.152
   scale 0.457
  }
@@ -185017,17 +185017,17 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.533
  }
  {
-  coords 4039.32 -0 3121.469
+  coords 4039.32 0 3121.469
   angles 35.467 76.916 10.856
   scale 0.31
  }
  {
-  coords 4048.883 -0 3120.394
+  coords 4048.883 0 3120.394
   angles 33.156 123.48 36.432
   scale 0.308
  }
  {
-  coords 4136.302 -0 3092.057
+  coords 4136.302 0 3092.057
   angles -38.181 -129.013 13.066
   scale 0.441
  }
@@ -185037,12 +185037,12 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.577
  }
  {
-  coords 3875.946 -0 3363.405
+  coords 3875.946 0 3363.405
   angles -3.056 -57.017 -24.816
   scale 0.551
  }
  {
-  coords 3834.285 -0 3323.951
+  coords 3834.285 0 3323.951
   angles 10.595 -2.245 -22.138
   scale 0.577
  }
@@ -185057,7 +185057,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.577
  }
  {
-  coords 3892.977 -0 3380.782
+  coords 3892.977 0 3380.782
   angles 0.494 -87.832 -32.649
   scale 0.577
  }
@@ -185067,7 +185067,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.577
  }
  {
-  coords 3848.218 -0 3353.658
+  coords 3848.218 0 3353.658
   angles -33.652 155.523 19.408
   scale 0.577
  }
@@ -185082,7 +185082,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.577
  }
  {
-  coords 3392.776 -0 2871.008
+  coords 3392.776 0 2871.008
   angles 5.832 -2.022 -11.628
   scale 0.577
  }
@@ -185112,7 +185112,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.715
  }
  {
-  coords 3985.684 -0 3410.972
+  coords 3985.684 0 3410.972
   angles -24.367 -137.477 -24.495
   scale 0.715
  }
@@ -185122,17 +185122,17 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.577
  }
  {
-  coords 3827.347 -0 3339.239
+  coords 3827.347 0 3339.239
   angles 7.542 -122.424 -34.564
   scale 0.577
  }
  {
-  coords 3882.257 -0 3374.973
+  coords 3882.257 0 3374.973
   angles -34.57 -175.979 -0.068
   scale 0.577
  }
  {
-  coords 4011.597 -0 3441.689
+  coords 4011.597 0 3441.689
   angles -15.597 -136.93 -21.581
   scale 0.577
  }
@@ -185147,7 +185147,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.577
  }
  {
-  coords 4076.625 -0 3479.761
+  coords 4076.625 0 3479.761
   angles -9 -102.118 -19.851
   scale 0.577
  }
@@ -185157,12 +185157,12 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.577
  }
  {
-  coords 4196.655 -0 3595.27
+  coords 4196.655 0 3595.27
   angles -23.624 -97.352 -17.179
   scale 0.577
  }
  {
-  coords 4219.034 -0 3625.913
+  coords 4219.034 0 3625.913
   angles -15.63 -98.601 -34
   scale 0.577
  }
@@ -185177,7 +185177,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.577
  }
  {
-  coords 4254.805 -0 3665.967
+  coords 4254.805 0 3665.967
   angles -10.103 -102.699 -32.559
   scale 0.577
  }
@@ -185187,7 +185187,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.577
  }
  {
-  coords 4282.175 -0 3650.584
+  coords 4282.175 0 3650.584
   angles 8.519 145.136 24.977
   scale 0.577
  }
@@ -185207,12 +185207,12 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{6761B2CC21C9C7CD}PrefabLibrary/De
   scale 0.577
  }
  {
-  coords 4250.6 -0 3655.197
+  coords 4250.6 0 3655.197
   angles -9.439 -101.972 -18.139
   scale 0.577
  }
  {
-  coords 3907.186 -0 2978.243
+  coords 3907.186 0 2978.243
   angles -11.678 -162.778 26.471
   scale 0.532
  }
@@ -185262,7 +185262,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{735E970ACBB1B473}Prefabs/Rocks/Gr
   angles 0 -115.027 0
  }
  {
-  coords 3288.53 -1.729 3871.005
+  coords 3288.398 -0.836 3871.224
   angles -11.865 -89.986 108.885
   scale 2
  }
@@ -186125,7 +186125,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{735E970ACBB1B473}Prefabs/Rocks/Gr
   scale 0.887
  }
  {
-  coords 4061.214 -0 3071.855
+  coords 4061.214 0 3071.855
   angles 24.075 44.347 -26.517
   scale 0.9
  }
@@ -187118,7 +187118,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{926C09375D2DAA4D}PrefabLibrary/De
   scale 1.169
  }
  {
-  coords 4057.757 -0 3124.857
+  coords 4057.757 0 3124.857
   angles -19.526 -172.319 43.096
   scale 1.172
  }
@@ -187912,7 +187912,7 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{B18F42ED694B5654}Prefabs/Rocks/Gr
   angles -21.615 -3.194 17.878
  }
  {
-  coords 3418.903 -0 2909.785
+  coords 3418.903 0 2909.785
   angles 18.934 60.368 0.142
  }
  {
@@ -187933,9 +187933,9 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{B6A096447B215355}Prefabs/Rocks/Gr
   coords 3250.532 418.433 3861.639
  }
  {
-  coords 3276.855 426.193 3869.581
-  angles 0 -9.477 0
-  scale 0.7
+  coords 3275.271 436.613 3865.315
+  angles 68.251 166.606 -62.786
+  scale 0.5
  }
  {
   coords 3234.007 223.156 2412.107
