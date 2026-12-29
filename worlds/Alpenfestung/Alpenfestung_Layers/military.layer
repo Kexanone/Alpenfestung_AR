@@ -35,6 +35,30 @@ $grp GenericEntity {
  InfantryBunker_3 {
   coords 2074.641 696.309 3853.38
  }
+ Turret1 {
+  coords 4443.582 752.909 4815.57
+  angles 0 -160.261 0
+ }
+ Turret2 {
+  coords 2101.521 518.16 4550.261
+  angles 0 132.465 0
+ }
+ Turret3 {
+  coords 4447.283 750.133 4805.65
+  angles 0 -154.887 0
+ }
+ Turret4 {
+  coords 2041.293 519.71 4538.12
+  angles 0 152.619 0
+ }
+ Turret5 {
+  coords 2916.083 757.442 4277.146
+  angles 0 152.619 0
+ }
+ Turret6 {
+  coords 1961.133 524.158 4721.632
+  angles 0 6.171 0
+ }
 }
 PolylineShapeEntity {
  coords 3272.012 234.342 2528.103
@@ -355,110 +379,6 @@ SplineShapeEntity {
     }
    }
   }
- }
-}
-$grp Turret {
- {
-  components {
-   SCR_EditableVehicleComponent "{6057181E6F1E85CA}" {
-    m_EntityType VEHICLE
-    m_bAutoRegister ALWAYS
-   }
-   TurretControllerComponent "{51ACD09C61C183E4}" {
-    LimitsVert -30 66
-   }
-   WeaponSlotComponent "{5C8E982104284E92}" {
-    Enabled 0
-   }
-   WeaponSlotComponent "{5CE63AF8CC840DCE}" {
-    Enabled 0
-   }
-   WeaponSlotComponent "{5E1115FC7EA8AAEE}" {
-    Enabled 0
-   }
-  }
-  coords 4443.582 752.909 4815.57
-  angles 0 -160.261 0
- }
- {
-  components {
-   SCR_EditableVehicleComponent "{6057181E6F1E85CA}" {
-    m_EntityType VEHICLE
-    m_bAutoRegister ALWAYS
-   }
-   TurretControllerComponent "{51ACD09C61C183E4}" {
-    LimitsVert -30 66
-   }
-   WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
-    Enabled 0
-   }
-   WeaponSlotComponent "{5C829B12B0DE0800}" {
-    Enabled 0
-   }
-   WeaponSlotComponent "{5C8E982104284E92}" {
-    Enabled 0
-   }
-   WeaponSlotComponent "{5CE63AF8CC840DCE}" {
-    Enabled 0
-   }
-   WeaponSlotComponent "{5E1115FC7EA8AAEE}" {
-    Enabled 0
-   }
-  }
-  coords 2101.521 518.16 4550.261
-  angles 0 132.465 0
- }
- {
-  components {
-   SCR_EditableVehicleComponent "{6057181E0CBC227F}" {
-    m_EntityType VEHICLE
-    m_bAutoRegister ALWAYS
-   }
-   TurretControllerComponent "{51ACD09C61C183E4}" {
-    LimitsVert -30 70
-   }
-  }
-  coords 4447.283 750.133 4805.65
-  angles 0 -154.887 0
- }
- {
-  components {
-   SCR_EditableVehicleComponent "{6057181E0CBC227F}" {
-    m_EntityType VEHICLE
-    m_bAutoRegister ALWAYS
-   }
-   TurretControllerComponent "{51ACD09C61C183E4}" {
-    LimitsVert -30 70
-   }
-  }
-  coords 2041.293 519.71 4538.12
-  angles 0 152.619 0
- }
- {
-  components {
-   SCR_EditableVehicleComponent "{6057181E0CBC227F}" {
-    m_EntityType VEHICLE
-    m_bAutoRegister ALWAYS
-   }
-   TurretControllerComponent "{51ACD09C61C183E4}" {
-    LimitsVert -30 70
-   }
-  }
-  coords 2916.083 757.442 4277.146
-  angles 0 152.619 0
- }
- {
-  components {
-   SCR_EditableVehicleComponent "{6057181E0CBC227F}" {
-    m_EntityType VEHICLE
-    m_bAutoRegister ALWAYS
-   }
-   TurretControllerComponent "{51ACD09C61C183E4}" {
-    LimitsVert -30 70
-   }
-  }
-  coords 1961.133 524.158 4721.632
-  angles 0 6.171 0
  }
 }
 SCR_DestructibleBuildingEntity : "{02EEB16EF56CA2E7}Prefabs/Structures/Military/Bunkers/ReinforcedFueltank_E_01/ReinforcedFueltank_E_01.et" {
