@@ -566,7 +566,7 @@ SCR_DestructibleBuildingEntity : "{3AE5243288F71FA6}Prefabs/Structures/Military/
  angles 0 133.056 0
 }
 SCR_DestructibleBuildingEntity : "{3D72037A4F2BD6FB}Prefabs/Structures/Houses/Military/Barracks/Barracks_S.et" {
- coords 5007.468 0 4336.014
+ coords 5007.468 0.406 4336.014
  angles 0 -110.168 0
 }
 StaticModelEntity : "{410BC3D746AB53AE}Prefabs/Structures/Military/Fortifications/BlastCover_E_01/BlastCover_E_01_13x18.et" {
