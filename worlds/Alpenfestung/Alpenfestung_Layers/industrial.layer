@@ -304,7 +304,7 @@ $grp PolylineShapeEntity {
     {
      $grp SCR_DestructibleEntity : "{13219FE011DD3FEF}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_4m_A.et" {
       {
-       coords -22.151 -0 -35.241
+       coords -22.151 0 -35.241
        angles 0 -57.874 0
       }
       {
@@ -318,7 +318,7 @@ $grp PolylineShapeEntity {
      }
      $grp SCR_DestructibleEntity : "{13449740EE495C79}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_8m_A.et" {
       {
-       coords -23.286 -0 -48.811
+       coords -23.286 0 -48.811
        angles 0 -59.171 0
       }
       {
@@ -354,7 +354,7 @@ $grp PolylineShapeEntity {
      }
      $grp SCR_DestructibleEntity : "{63EC0D3983F96A5C}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_2m.et" {
       {
-       coords -25.616 -0 -56.656
+       coords -25.616 0 -56.656
        angles 0 -150.284 0
       }
       {
@@ -376,7 +376,7 @@ $grp PolylineShapeEntity {
      }
      $grp SCR_DestructibleEntity : "{7F10A3A0528DD357}Prefabs/Structures/Walls/Wooden/WoodenWall_02/WoodenWall_02_8m_B.et" {
       {
-       coords -27.386 -0 -55.68
+       coords -27.386 0 -55.68
        angles 0 -59.171 0
       }
       {
@@ -991,9 +991,6 @@ StaticModelEntity : "{E2971F2C529A6F83}Prefabs/Structures/Walls/Concrete/SilageW
    }
   }
  }
-}
-GenericEntity : "{EEAAF12B4DCCB30B}Prefabs/World/Locations/Cain/Urban/Soumont_Sawmill_01.et" {
- coords 2721.283 230 2281.612
 }
 $grp GenericEntity : "{FD016719F98775F9}Prefabs/Props/Industrial/CargoContainers/CargoContainer_01/CargoContainer_02_20ft_SZD.et" {
  {

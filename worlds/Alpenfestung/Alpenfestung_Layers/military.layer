@@ -649,14 +649,6 @@ SCR_DestructibleBuildingEntity : "{A76A76EBBD55CAAC}Prefabs/Structures/Military/
  coords 3268.34 0.029 2525.345
  angles 0 -174.344 0
 }
-$grp GenericEntity : "{BC0FB2492AD81F0D}Prefabs/World/Locations/Arland/Urban/Arland_Military_01.et" {
- Military2 {
-  coords 2015.838 554.581 4567.442
- }
- Military3 {
-  coords 3313.383 234.594 2556.155
- }
-}
 $grp SCR_DestructibleBuildingEntity : "{BE248D0B31D3B097}Prefabs/Structures/Military/Bunkers/AmmoDump_E_02/AmmoDump_E_02.et" {
  {
   coords 2413.773 644.511 3239.237

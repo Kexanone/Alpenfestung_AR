@@ -83,14 +83,27 @@ $grp GenericEntity : "{409D0CFE91116A83}Prefabs/World/Locations/Eden/Lakeside_Ho
   coords 4352.554 680.835 4767.491
  }
 }
-GenericEntity G_Quarry : "{485F978E315C6097}Prefabs/World/Locations/Eden/Urban/Moutains_East_quarry_01.et" {
- coords 3241.238 250.405 2368.042
+$grp GenericEntity : "{485F978E315C6097}Prefabs/World/Locations/Eden/Urban/Moutains_East_quarry_01.et" {
+ G_Quarry {
+  coords 3241.238 250.405 2368.042
+ }
+ G_SpiralTunnel {
+  components {
+   SCR_EditableCommentComponent "{529AB059519FE609}" {
+    m_UIInfo SCR_EditableCommentUIInfo "{5298E609432D192D}" {
+     Name "Spiral Tunnel"
+    }
+   }
+   SCR_MapDescriptorComponent "{527892B6ED748CEB}" {
+    DisplayName "Spiral Tunnel"
+   }
+  }
+  coords 3251.589 408.029 3720.035
+ }
 }
 DecalEntity : "{4AD6EB80A8B1FA3A}Prefabs/Decals/Dirt/Decal_Dirt_Patch_03.et" {
  coords 3243.26 -0.103 2458.037
- angleX -90
- angleY -180
- angleZ -180
+ angles -90 -180 -180
  scale 10
 }
 $grp GenericEntity : "{5876B4D0E83D7F2C}Prefabs/World/Locations/Eden/Aquatic/Lakeside_Hotel_Lake_01.et" {
@@ -173,8 +186,16 @@ $grp GenericEntity : "{5876B4D0E83D7F2C}Prefabs/World/Locations/Eden/Aquatic/Lak
   coords 4096.036 681.818 4978.586
  }
 }
-GenericEntity Military : "{BC0FB2492AD81F0D}Prefabs/World/Locations/Arland/Urban/Arland_Military_01.et" {
- coords 4444.792 751.796 4811.522
+$grp GenericEntity : "{BC0FB2492AD81F0D}Prefabs/World/Locations/Arland/Urban/Arland_Military_01.et" {
+ Military {
+  coords 4444.792 751.796 4811.522
+ }
+ Military2 {
+  coords 2015.838 554.581 4567.442
+ }
+ Military3 {
+  coords 3313.383 234.594 2556.155
+ }
 }
 $grp GenericEntity : "{D5E49DB4895F0CF1}Prefabs/World/Locations/Eden/Natural/Moutains_East_pass_01.et" {
  H_ForkPass {
@@ -203,6 +224,9 @@ $grp GenericEntity : "{D5E49DB4895F0CF1}Prefabs/World/Locations/Eden/Natural/Mou
   }
   coords 2621.779 639.588 3990.141
  }
+}
+GenericEntity G_Sawmill : "{EEAAF12B4DCCB30B}Prefabs/World/Locations/Cain/Urban/Soumont_Sawmill_01.et" {
+ coords 2721.283 230 2281.612
 }
 $grp GenericEntity : "{F181AA789E05280F}Prefabs/World/Locations/Eden/Natural/Entre_Deux_Hill_01.et" {
  H_LittleFork {
