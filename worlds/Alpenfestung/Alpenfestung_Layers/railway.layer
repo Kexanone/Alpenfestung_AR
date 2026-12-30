@@ -2717,7 +2717,7 @@ GenericEntity : "{1BA87B43288CD0FC}Prefabs/Structures/Infrastructure/Rail/New/ra
   }
  }
 }
-SCR_DestructibleBuildingEntity : "{25C8430C9EFB0CA9}Prefabs/Structures/Infrastructure/Rail/RailwayTunnelPortal/RailwayTunnelPortal.et" {
+SCR_DestructibleBuildingEntity : "{25C8430C9EFB0CA9}Prefabs/Structures/Infrastructure/Rail/Other/RailwayTunnelPortal/RailwayTunnelPortal.et" {
  coords 5865.595 0.835 4653.134
  angles 0 -170.286 0
 }
@@ -2892,7 +2892,7 @@ GenericEntity : "{5E249786B7A6896D}Prefabs/Props/Construction/ConcretePipe/Concr
  angles -0.305 12.676 5.421
 }
 GenericEntity : "{5F1A402238B34823}Prefabs/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralTunnel_01.et" {
- coords 3280.012 428 3867.197
+ coords 3257.808 408 3720.251
  angles 0 -129.138 0
 }
 GenericEntity : "{630C2872BB87F44F}Prefabs/Props/Construction/ConcretePipe/ConcretePipe_01_Short_Pile.et" {
@@ -3335,7 +3335,7 @@ GenericEntity : "{C51A49ACBB2EF063}Prefabs/Props/Construction/ContainerMetal_01/
  coords 3443.626 427.25 4022.802
  angles 0 40.557 0
 }
-GenericEntity : "{CA793BA74DDA7C3A}Prefabs/Structures/Infrastructure/Rail/RailwayTurnable/RailwayTurnable02.et" {
+GenericEntity : "{CA793BA74DDA7C3A}Prefabs/Structures/Infrastructure/Rail/Other/RailwayTurnable/RailwayTurnable02.et" {
  coords 3438.65 427.181 4008.389
  angles 0 41.729 0
  {
@@ -3602,11 +3602,11 @@ $grp GenericEntity : "{E6CFA24C34FC0D63}Prefabs/Structures/Infrastructure/Rail/N
      coords 0 0 -97.5
     }
    }
-   SCR_DestructibleBuildingEntity : "{25C8430C9EFB0CA9}Prefabs/Structures/Infrastructure/Rail/RailwayTunnelPortal/RailwayTunnelPortal.et" {
+   SCR_DestructibleBuildingEntity : "{25C8430C9EFB0CA9}Prefabs/Structures/Infrastructure/Rail/Other/RailwayTunnelPortal/RailwayTunnelPortal.et" {
     coords -0.093 0.04 -49.229
     angles 0 180 0
     {
-     SCR_DestructibleBuildingEntity : "{2E7E6AB7CDDF9FC9}Prefabs/Structures/Infrastructure/Rail/RailwayTunnelPortal/RailwayTunnelPortal_NoTerrain.et" {
+     SCR_DestructibleBuildingEntity : "{2E7E6AB7CDDF9FC9}Prefabs/Structures/Infrastructure/Rail/Other/RailwayTunnelPortal/RailwayTunnelPortal_NoTerrain.et" {
       coords 0 0 23.882
      }
     }
