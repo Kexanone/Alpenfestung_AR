@@ -1,13 +1,16 @@
 GenericEntity {
  ID "CC5441D77E4D4C5E"
- Flags 0 0x80000
  components {
   MeshObject "{60690D734F55A583}" {
    Object "{F0A5E323BA034974}Assets/Structures/Infrastructure/Rail/SpiralTunnel/AF_SpiralRail_01_S03.xob"
+   LODFactors {
+    1000 1000
+   }
   }
   RigidBody "{60690D521129E691}" {
    ModelGeometry 1
    Static 1
   }
  }
+ Flags 0 0x80000
 }
