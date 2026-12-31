@@ -1,5 +1,5 @@
 MetaFileClass {
- Name "{24C74A9E7CFC388D}Assets/Data/DefaultGeneratedMaterial.emat"
+ Name "{973EA15CA83E67F7}Assets/Structures/Infrastructure/Rail/Data/new/embankment_new.emat"
  Configurations {
   EMATResourceClass PC {
   }
@@ -8,6 +8,8 @@ MetaFileClass {
   EMATResourceClass XBOX_SERIES : PC {
   }
   EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
   }
   EMATResourceClass HEADLESS : PC {
   }
