@@ -11,17 +11,13 @@ MetaFileClass {
      SourceMaterial "Concrete_01"
      AssignedMaterial "{E90DB1261BCF0505}Assets/Structures/Industrial/Containers/Silos/Silo_01/Data/Silo_Concrete_01.emat"
     }
-    MaterialAssignClass "{6B3B4AE73589F39D}" {
-     SourceMaterial "Concrete_01_MLOD"
-     AssignedMaterial "{E90DB1261BCF0505}Assets/Structures/Industrial/Containers/Silos/Silo_01/Data/Silo_Concrete_01.emat"
+    MaterialAssignClass "{6B3EF91813899833}" {
+     SourceMaterial "DummyEnterance"
+     AssignedMaterial "{ACAC235176BA538E}Common/Materials/default_black.emat"
     }
     MaterialAssignClass "{6B3B4AE73589F384}" {
      SourceMaterial "TunnelFloor"
      AssignedMaterial "{973EA15CA83E67F7}Assets/Structures/Infrastructure/Rail/Data/new/embankment_new.emat"
-    }
-    MaterialAssignClass "{6B3B4AE73589F3E2}" {
-     SourceMaterial "TunnelFloor_Part03"
-     AssignedMaterial "{8234286FAB3BB7AD}Assets/Structures/Infrastructure/Rail/Data/new/embankment_crossing_new.emat"
     }
    }
    VolumeParams {
