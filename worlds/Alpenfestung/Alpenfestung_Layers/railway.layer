@@ -3480,7 +3480,7 @@ SCR_DestructibleBuildingEntity : "{DEBC2FB8DA61B83E}Prefabs/Structures/Industria
  }
 }
 GenericEntity : "{E39B0BE1F92E92B1}Prefabs/Props/Industrial/Train/loco_chme3/loco_chme3_red.et" {
- coords 3367.393 428.02 3936.481
+ coords 3364.552 428.02 3940.081
  angles 0 51.728 0
  {
   GenericEntity : "{2208981B6D067EB6}Prefabs/Props/Industrial/Train/wagon_box/wagon_box_red.et" {
