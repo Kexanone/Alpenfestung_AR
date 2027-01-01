@@ -3601,7 +3601,7 @@ $grp SplineShapeEntity {
     }
    }
    ShapePoint "{605A41DCFD1B8DA8}" {
-    Position 1329.65 -275.814 -196.992
+    Position 1329.708 -275.815 -195.084
     Data {
      SplinePointData SplinePointData {
       InTangent -27.437 -1.734 0.823
@@ -3610,14 +3610,14 @@ $grp SplineShapeEntity {
     }
    }
    ShapePoint "{605A41DCFA7D04BE}" {
-    Position 1292.358 -277.566 -181.709
+    Position 1292.416 -277.769 -179.801
    }
    ShapePoint "{605A41DCFBDFDF0D}" {
     Position 1303.703 -286.544 -103.123
     Data {
      SplinePointData SplinePointData {
       InTangent 12.651 -5.819 52.826
-      OutTangent 12.651 -5.819 52.826
+      OutTangent 28.004 -6.628 56.917
      }
     }
    }
@@ -3784,7 +3784,7 @@ $grp SplineShapeEntity {
         Position 999.484 -145.415 -297.337
        }
        ShapePoint "{605A41DCC839A136}" {
-        Position 1000.715 -146.87 -272.099
+        Position 1000.71 -146.87 -272.099
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent -9.953 -0.704 13.237
@@ -3802,7 +3802,7 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCD761421F}" {
-        Position 1009.158 -150.218 -248.791
+        Position 1009.16 -150.218 -248.791
        }
        ShapePoint "{605A41DCD43038E7}" {
         Position 1031.98 -152.547 -254.532
@@ -3814,10 +3814,10 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCD5F5BCCE}" {
-        Position 1046.202 -155.564 -282.528
+        Position 1046.2 -155.564 -282.528
        }
        ShapePoint "{605A41DCD041BF09}" {
-        Position 1004.181 -163.267 -372.692
+        Position 1004.18 -163.267 -372.692
        }
        ShapePoint "{605A41DCD109D739}" {
         Position 954.454 -167.635 -427.354
@@ -3841,22 +3841,22 @@ $grp SplineShapeEntity {
         Position 983.026 -171.236 -418.781
        }
        ShapePoint "{605A41DCDADB8B47}" {
-        Position 1049.372 -177.695 -372.655
+        Position 1049.37 -177.695 -372.655
        }
        ShapePoint "{605A41DCDB700AB2}" {
-        Position 1116.682 -184.973 -286.384
+        Position 1116.68 -184.973 -286.384
        }
        ShapePoint "{605A41DCD8BA22ED}" {
-        Position 1091.561 -187.747 -244.689
+        Position 1091.56 -187.747 -244.689
        }
        ShapePoint "{605A41DCD9487A51}" {
-        Position 1087.439 -193.471 -197.555
+        Position 1087.44 -193.471 -197.555
        }
        ShapePoint "{605A41DCE69E167A}" {
-        Position 1074.985 -196.247 -173.398
+        Position 1074.98 -196.247 -173.398
        }
        ShapePoint "{605A41DCE7FAE6A7}" {
-        Position 1077.774 -202.901 -117.721
+        Position 1077.77 -202.901 -117.721
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 10.331 -3.014 21.734
@@ -3865,7 +3865,7 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCE4664FE6}" {
-        Position 1094.668 -204.729 -117.367
+        Position 1094.67 -204.729 -117.367
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 8.609 -0.459 -25.045
@@ -3874,7 +3874,7 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCE50F61B7}" {
-        Position 1095.249 -205.427 -167.879
+        Position 1095.25 -205.427 -167.879
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 9.226 -0.678 -36.141
@@ -3883,19 +3883,19 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCE5AA1E44}" {
-        Position 1113.098 -208.143 -189.556
+        Position 1113.1 -208.143 -189.556
        }
        ShapePoint "{605A41DCE0671F0B}" {
-        Position 1127.339 -211.303 -226.035
+        Position 1127.34 -211.303 -226.035
        }
        ShapePoint "{605A41DCE1393D50}" {
-        Position 1162.203 -217.666 -269.462
+        Position 1162.2 -217.666 -269.462
        }
        ShapePoint "{605A41DCE1E0C9C0}" {
         Position 1155.8 -222.489 -338.297
        }
        ShapePoint "{605A41DCEEF4CB70}" {
-        Position 1133.403 -224.055 -373.961
+        Position 1133.4 -224.055 -373.961
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent -6.544 -1.567 -22.347
@@ -3913,7 +3913,7 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCEC6C7D86}" {
-        Position 1190.128 -233.272 -328.823
+        Position 1190.13 -233.272 -328.823
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 9.171 -2.727 33.714
@@ -3922,13 +3922,13 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCEA3638C5}" {
-        Position 1182.597 -234.209 -301.738
+        Position 1182.6 -234.209 -301.738
        }
        ShapePoint "{605A41DCEB386C56}" {
-        Position 1187.216 -243.163 -203.721
+        Position 1187.22 -243.163 -203.721
        }
        ShapePoint "{605A41DCE90B12B6}" {
-        Position 1197.167 -249.228 -160.741
+        Position 1197.17 -249.228 -160.741
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 27.227 -3.184 18.239
@@ -3937,7 +3937,7 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCE9D3927A}" {
-        Position 1212.828 -251.388 -173.198
+        Position 1212.83 -251.388 -173.198
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 0.816 0.344 -25.269
@@ -3946,13 +3946,13 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCF4D50906}" {
-        Position 1206.006 -251.487 -189.419
+        Position 1206.01 -251.487 -189.419
        }
        ShapePoint "{605A41DCF5685576}" {
-        Position 1222.453 -255.97 -227.312
+        Position 1222.45 -255.97 -227.312
        }
        ShapePoint "{605A41DCF236835E}" {
-        Position 1228.658 -260.182 -261.406
+        Position 1228.66 -260.182 -261.406
        }
        ShapePoint "{605A41DCFFA12399}" {
         Position 1254.61 -263.095 -278.875
@@ -3964,7 +3964,7 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCFD19C059}" {
-        Position 1260.111 -266.831 -239.59
+        Position 1260.11 -266.831 -239.59
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 12.902 -2.638 23.432
@@ -3973,10 +3973,10 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCFA78ED85}" {
-        Position 1285.085 -270.458 -206.081
+        Position 1285.08 -270.458 -206.081
        }
        ShapePoint "{605A41DCFBDD5557}" {
-        Position 1329.976 -273.627 -213.137
+        Position 1329.98 -273.627 -213.137
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 36.285 -1.682 4.586
@@ -3985,7 +3985,7 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DCF8A37CE0}" {
-        Position 1329.65 -275.814 -196.992
+        Position 1329.71 -275.815 -195.084
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent -27.437 -1.734 0.823
@@ -3994,19 +3994,19 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DC068FBAF0}" {
-        Position 1292.359 -277.566 -181.709
+        Position 1292.42 -277.769 -179.801
        }
        ShapePoint "{605A41DC0721531C}" {
-        Position 1303.703 -286.544 -103.123
+        Position 1303.7 -286.544 -103.123
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 12.651 -5.819 52.826
-          OutTangent 12.651 -5.819 52.826
+          OutTangent 28.003 -6.628 56.917
          }
         }
        }
        ShapePoint "{605A41DC07E2E8B6}" {
-        Position 1333.961 -292.337 -81.504
+        Position 1333.96 -292.337 -81.504
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 56.703 -10.542 52.518
@@ -4015,10 +4015,10 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DC05870C3F}" {
-        Position 1417.521 -301.681 2.39
+        Position 1417.52 -301.681 2.39
        }
        ShapePoint "{605A41DC022A6DE3}" {
-        Position 1438.939 -305.119 59.88
+        Position 1438.94 -305.119 59.88
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 30.2 -4.177 34.151
@@ -4027,7 +4027,7 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DC03BDDA38}" {
-        Position 1466.784 -307.764 57.217
+        Position 1466.78 -307.764 57.217
         Data {
          SplinePointData "{00000000D8F1BA4F}" {
           InTangent 32.017 -2.526 7.315
@@ -4036,16 +4036,16 @@ $grp SplineShapeEntity {
         }
        }
        ShapePoint "{605A41DC00466637}" {
-        Position 1520.215 -314.001 86.692
+        Position 1520.21 -314.001 86.692
        }
        ShapePoint "{605A41DBD22BF363}" {
-        Position 1542.695 -318.117 120.758
+        Position 1542.7 -318.117 120.758
        }
        ShapePoint "{605A41DB79B739A7}" {
-        Position 1582.336 -324.508 151.465
+        Position 1582.34 -324.508 151.465
        }
        ShapePoint "{605A41DAD82FC652}" {
-        Position 1599.642 -327.02 190.429
+        Position 1599.64 -327.02 190.429
        }
       }
       IsClosedSpline 0
@@ -15420,129 +15420,105 @@ StaticModelEntity : "{E64EC4ABCBADC227}Prefabs/Structures/Infrastructure/Pavemen
    {
     coords 23.844 -0.473 0
     angles 0 0 -1.535
-    scale 1
    }
    {
     coords 31.837 -0.538 0
     angles 0 0 -1.535
-    scale 1
    }
   }
   $grp StaticModelEntity : "{2CAD0A22BE3F5E7B}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Wide_4m_D.et" {
    {
     coords 3.854 -0.175 0
     angles 0 0 -1.535
-    scale 1
    }
    {
     coords 1.439 -0.015 5.466
     angles 1.52 82.519 0.128
-    scale 1
    }
    {
     coords 0.467 0.06 9.199
     angles 1.524 75.05 -0.241
-    scale 1
    }
    {
     coords -0.834 0.191 12.733
     angles 1.494 69.566 -0.386
-    scale 1
    }
   }
   $grp StaticModelEntity : "{41BC91E022E94877}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Wide_4m_A.et" {
    {
     coords 7.854 -0.343 0
     angles 0 0 -1.535
-    scale 1
    }
    {
     coords 11.852 -0.376 0
     angles 0 0 -1.535
-    scale 1
    }
    {
     coords 15.849 -0.408 0
     angles 0 0 -1.535
-    scale 1
    }
    {
     coords 19.845 -0.441 0
     angles 0 0 -1.535
-    scale 1
    }
    {
     coords 27.839 -0.505 0
     angles 0 0 -1.535
-    scale 1
    }
    {
     coords 43.829 -0.635 0
     angles 0 0 -1.535
-    scale 1
    }
    {
     coords 47.825 -0.668 0
     angles 0 0 -1.535
-    scale 1
    }
    {
     coords 51.584 -0.442 0.024
     angles 0.19 7.105 -1.524
-    scale 1
    }
    {
     coords 55.181 -0.345 -0.379
     angles 0.501 19.075 -1.451
-    scale 1
    }
    {
     coords 58.656 -0.252 -1.533
     angles 0.736 28.68 -1.347
-    scale 1
    }
    {
     coords 61.852 -0.166 -3.234
     angles 0.999 40.657 -1.164
-    scale 1
    }
   }
   $grp StaticModelEntity : "{A3952863D474AF32}PrefabLibrary/DefaultLibrary/Infrastructure/Roads/ConcreteKerb_01_4m_v2.et" {
    {
     coords -0.314 -0.008 16.271
     angles 0.097 3.624 -1.532
-    scale 1
    }
    {
     coords 38.161 -0.588 1.863
     angles -1.533 -88.687 -0.035
-    scale 1
    }
    {
     coords 38.378 -0.583 18.321
     angles -1.533 -88.687 -0.035
-    scale 1
    }
   }
   StaticModelEntity : "{B96644EF5BFBC2AB}PrefabLibrary/DefaultLibrary/Props/Infrastructure/ManholeCover_E_02.et" {
    coords 2.931 -1.377 15.015
    angles -1.533 -88.687 -0.035
-   scale 1
   }
   StaticModelEntity : "{C93146DBB2DAC910}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Wide_4m_E.et" {
    coords 35.835 -0.57 0
    angles 0 0 -1.535
-   scale 1
   }
   StaticModelEntity : "{E64EC4ABCBADC227}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Wide_End_Left.et" {
    coords -1.958 0.157 15.757
    angles 1.494 69.566 -0.386
-   scale 1
   }
   StaticModelEntity : "{ED29E019F9280C74}PrefabLibrary/DefaultLibrary/Infrastructure/Roads/ConcreteKerb_01_8m_v2.et" {
    coords 54.044 -0.163 1.916
    angles -1.533 -88.687 -0.035
-   scale 1
    {
     StaticModelEntity : "{A3952863D474AF32}PrefabLibrary/DefaultLibrary/Infrastructure/Roads/ConcreteKerb_01_4m_v2.et" {
      coords 16 0 0
@@ -15566,7 +15542,6 @@ StaticModelEntity : "{E64EC4ABCBADC227}Prefabs/Structures/Infrastructure/Pavemen
   StaticModelEntity : "{F40563E3C7B64027}Prefabs/Structures/Infrastructure/Pavements/AsphaltPavement_01/AsphaltPavement_01_Wide_4m_B.et" {
    coords 39.831 -0.603 0
    angles 0 0 -1.535
-   scale 1
   }
  }
 }
