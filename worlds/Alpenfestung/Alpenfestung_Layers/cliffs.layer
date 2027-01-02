@@ -180754,7 +180754,7 @@ SCR_DestructibleBuildingEntity : "{2D0A93C80A6A5C5D}Prefabs/Structures/Infrastru
  coords 3346.808 3.49 3124.102
  angles 0 79.273 0
 }
-SCR_DestructibleBuildingEntity : "{2E7E6AB7CDDF9FC9}Prefabs/Structures/Infrastructure/Rail/RailwayTunnelPortal/RailwayTunnelPortal_NoTerrain.et" {
+SCR_DestructibleBuildingEntity : "{2E7E6AB7CDDF9FC9}Prefabs/Structures/Infrastructure/Rail/Other/RailwayTunnelPortal/RailwayTunnelPortal_NoTerrain.et" {
  coords 3261.29 -0.554 3307.407
  angles -5.939 158.43 0.775
  scale 1.2
@@ -180763,7 +180763,7 @@ SCR_DestructibleBuildingEntity : "{2E7E6AB7CDDF9FC9}Prefabs/Structures/Infrastru
    ID "60612D6A3F1959BB"
    Visible 0
   }
-  SCR_DestructibleBuildingEntity : "{2E7E6AB7CDDF9FC9}Prefabs/Structures/Infrastructure/Rail/RailwayTunnelPortal/RailwayTunnelPortal_NoTerrain.et" {
+  SCR_DestructibleBuildingEntity : "{2E7E6AB7CDDF9FC9}Prefabs/Structures/Infrastructure/Rail/Other/RailwayTunnelPortal/RailwayTunnelPortal_NoTerrain.et" {
    coords 0 0 46.951
    angles 0 180 0
    {
@@ -182354,6 +182354,109 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{3F68EE5DCB004B10}Prefabs/Rocks/Gr
   angles 51.749 -93.611 -92.797
   scale 1.34
  }
+ {
+  coords 2412.009 505.946 4346.231
+  angles 26.065 -26.868 53.069
+  scale 1.15
+ }
+ {
+  coords 2455.145 503.722 4374.626
+  angles 11.762 -39.494 1.288
+ }
+ {
+  coords 2476.886 534.018 4372.976
+  angles 43.735 -37.869 -115.69
+  scale 1.2
+ }
+ {
+  coords 2461.276 524.124 4371.753
+  angles 28.922 -30.97 79.572
+ }
+ {
+  coords 2523.475 538.334 4407.131
+  angles 56.315 -48.15 68.872
+  scale 1.2
+ }
+ {
+  coords 2496.43 538.393 4375.887
+  angles 70.121 -69.991 59.339
+  scale 1.25
+ }
+ {
+  coords 2276.647 544.033 4184.949
+  angles -33.499 166.544 -101.825
+  scale 1.25
+ }
+ {
+  coords 2295.49 588.771 4079.667
+  angles -30.686 -157.973 -94.476
+  scale 1.25
+ }
+ {
+  coords 2232.227 589.759 4092.852
+  angles -12.196 177.696 -83.299
+  scale 1.25
+ }
+ {
+  coords 2191.392 538.742 4177.72
+  angles -19.02 178.907 -90.528
+  scale 1.25
+ }
+ {
+  coords 2325.459 534.526 4249.051
+  angles -43.427 148.294 -83.919
+  scale 1.25
+ }
+ {
+  coords 2369.029 526.865 4291.975
+  angles -43.427 148.294 158.566
+  scale 1.25
+ }
+ {
+  coords 2459.3 591.57 4188.469
+  angles -67.88 161.524 -98.085
+  scale 1.25
+ }
+ {
+  coords 2237.956 570.719 4145.704
+  angles -41.885 175.668 -88.323
+  scale 1.25
+ }
+ {
+  coords 2391.734 604.984 4064.181
+  angles -77.228 115.172 121.838
+  scale 1.25
+ }
+ {
+  coords 2438.465 537.95 4308.17
+  angles -59.315 171.132 -30.899
+  scale 1.25
+ }
+ {
+  coords 2512.956 606.913 4194.492
+  angles -50.472 143.936 133.642
+  scale 1.25
+ }
+ {
+  coords 2553.782 616.593 4212.135
+  angles -56.748 132.947 -68.615
+  scale 1.25
+ }
+ {
+  coords 2524.74 578.752 4270.75
+  angles -69.763 105.791 -31.79
+  scale 1.25
+ }
+ {
+  coords 2512.288 498.364 4655.109
+  angles -1.662 81.439 -80.528
+  scale 1.25
+ }
+ {
+  coords 2503.415 500.322 4734.197
+  angles -13.971 47.967 -101.028
+  scale 1.25
+ }
 }
 $grp GenericEntity : "{44F351CBE3DC001E}Prefabs/Rocks/Granite/GraniteSurfaceCliff_03_rough.et" {
  {
@@ -182608,6 +182711,12 @@ $grp GenericEntity : "{44F351CBE3DC001E}Prefabs/Rocks/Granite/GraniteSurfaceClif
   coords 2948 475.493 3732
   angles -32.917 84.6 7.731
   scale 0.9
+  {
+   SCR_IndestructibleEnvironmentalEntity {
+    ID "65ECB01CF4891FD9"
+    coords 0 0 9
+   }
+  }
  }
  {
   coords 2914 500.219 3740
@@ -182667,6 +182776,12 @@ $grp GenericEntity : "{44F351CBE3DC001E}Prefabs/Rocks/Granite/GraniteSurfaceClif
   coords 2954 469.057 3720
   angles -2.761 12 33.208
   scale 1.11
+  {
+   SCR_IndestructibleEnvironmentalEntity {
+    ID "65ECB01CF4891FD9"
+    coords 0 0 9
+   }
+  }
  }
  {
   coords 2896 519.955 3672
@@ -183772,6 +183887,137 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{533CDABD77C4C43E}Prefabs/Rocks/Gr
   coords 4097.773 665.75 3128.398
   angles 24.807 -35.238 26.71
   scale 1.18
+ }
+ {
+  coords 2447.17 501.744 4364.564
+  angles 9.319 -37.803 1.273
+ }
+ {
+  coords 2497.535 501.071 4405.836
+  angles 5.461 -58.459 -5.557
+ }
+ {
+  coords 2468.68 501.82 4382.604
+  angles 9.553 -36.646 0.727
+ }
+ {
+  coords 2455.92 524.719 4365.497
+  angles 23.027 -37.145 -102.757
+ }
+ {
+  coords 2479.15 531.817 4369.127
+  angles 50.439 -62.447 50.491
+ }
+ {
+  coords 2497.859 517.241 4399.341
+  angles 26.168 -36.414 0.799
+  scale 1.2
+ }
+ {
+  coords 2512.872 528.118 4408.388
+  angles 42.077 -36.875 1.693
+ }
+ {
+  coords 2502.833 508.596 4407.085
+  angles 14.905 -56.003 48.317
+  scale 1.2
+ }
+ {
+  coords 2518.302 520.651 4417.82
+  angles 26.168 -36.414 53.482
+  scale 1.2
+ }
+ {
+  coords 2543.068 536.665 4418.861
+  angles 46.232 -57.081 50.68
+  scale 1.2
+ }
+ {
+  coords 2564.316 542.955 4428.145
+  angles 18.628 -51.539 65.766
+  scale 1.2
+ }
+ {
+  coords 2206.933 575.504 4118.768
+  angles -27.706 -138.317 -59.121
+  scale 1.2
+ }
+ {
+  coords 2218.609 532.906 4180.494
+  angles -12.369 167.936 -66.897
+  scale 1.2
+ }
+ {
+  coords 2254.662 589.62 4095.638
+  angles -19.708 -158.508 -104.267
+  scale 1.2
+ }
+ {
+  coords 2152.669 532.747 4175.698
+  angles -14.456 173.598 -73.207
+  scale 1.2
+ }
+ {
+  coords 2132.917 522.063 4183.457
+  angles -21.872 -161.066 20.824
+ }
+ {
+  coords 2414.017 528.157 4308.91
+  angles -52.108 148.584 -57.075
+  scale 1.3
+ }
+ {
+  coords 2394.439 521.922 4313.292
+  angles -50.143 168.063 -71.48
+  scale 1.2
+ }
+ {
+  coords 2380.925 506.906 4323.511
+  angles -42.635 162.72 -65.62
+  scale 1.2
+ }
+ {
+  coords 2433.893 595.571 4174.366
+  angles -62.995 153.029 -130.077
+  scale 1.2
+ }
+ {
+  coords 2324.828 535.144 4250
+  angles -50.005 154.425 56.974
+ }
+ {
+  coords 2397.421 590.254 4165.33
+  angles -62.993 131.708 76.027
+  scale 1.2
+ }
+ {
+  coords 2260.829 573.928 4145.95
+  angles -43.828 178.833 -151.209
+  scale 1.2
+ }
+ {
+  coords 2176.348 562.136 4151.285
+  angles -46.625 -178.899 -77.428
+  scale 1.2
+ }
+ {
+  coords 2370.321 590.929 4133.928
+  angles -66.159 110.885 92.749
+ }
+ {
+  coords 2556.461 616.864 4214.483
+  angles -51.767 142.839 100.343
+  scale 1.2
+ }
+ {
+  coords 2536.984 610.195 4208.02
+  angles -50.458 145.72 95.512
+  scale 1.3
+ }
+ {
+  coords 2506.219 498.806 4680.097
+  angles -23.793 89.852 -88.086
+  scale 1.2
  }
 }
 $grp SCR_IndestructibleEnvironmentalEntity : "{576B724EEC3AD703}PrefabLibrary/DefaultLibrary/Rocks/Granite/GraniteSurfaceStone_01/GraniteSurfaceStone_01.et" {
@@ -187740,6 +187986,12 @@ $grp GenericEntity : "{A16F1D32EF399775}Prefabs/Rocks/Granite/GraniteSurfaceClif
  {
   coords 2934 484.571 3736
   angles 1.424 14.2 34.175
+  {
+   SCR_IndestructibleEnvironmentalEntity {
+    ID "65ECB01CC8A0AA6E"
+    coords 0 0 9
+   }
+  }
  }
  {
   coords 2942.722 513.207 3590.495
@@ -187772,6 +188024,12 @@ $grp GenericEntity : "{A16F1D32EF399775}Prefabs/Rocks/Granite/GraniteSurfaceClif
   coords 2961.375 465.109 3731.988
   angles -44.619 61.645 19.851
   scale 0.95
+  {
+   SCR_IndestructibleEnvironmentalEntity {
+    ID "65ECB01CC8A0AA6E"
+    coords 0 0 9
+   }
+  }
  }
  {
   coords 2841.715 559.612 3810.129
@@ -188335,6 +188593,92 @@ $grp SCR_IndestructibleEnvironmentalEntity : "{B6A096447B215355}Prefabs/Rocks/Gr
  {
   coords 4140.901 694.535 3068.989
   angles 32.5 -111.419 -6.83
+ }
+ {
+  coords 2483.189 499.737 4395.147
+  angles 7.294 -44.883 -1.27
+ }
+ {
+  coords 2440.115 501.671 4357.388
+  angles 10.483 -28.473 -18.218
+  scale 1.2
+ }
+ {
+  coords 2492.421 524.537 4391.706
+  angles 7.294 -44.883 -91.895
+ }
+ {
+  coords 2510.348 501.872 4425.921
+  angles 18.456 -64.143 -3.68
+ }
+ {
+  coords 2250.405 550.184 4179.227
+  angles -18.091 171.701 -178.148
+ }
+ {
+  coords 2270.963 531.702 4188.233
+  angles -26.816 173.568 2.721
+ }
+ {
+  coords 2288.939 577.244 4085.729
+  angles -26.341 -153.178 5.248
+ }
+ {
+  coords 2218.11 581.758 4098.957
+  angles -12.918 -154.747 -65.994
+ }
+ {
+  coords 2173.155 536.311 4174.744
+  angles -13.312 175.371 -84.409
+ }
+ {
+  coords 2134.251 529.505 4176.491
+  angles -15.312 -170.93 -73.516
+ }
+ {
+  coords 2449.88 573.813 4222.268
+  angles -59.21 149.602 63.729
+ }
+ {
+  coords 2463.566 574.365 4223.784
+  angles -62.978 172.198 -46.199
+  scale 1.2
+ }
+ {
+  coords 2385.517 581.442 4174.639
+  angles -64.815 159.543 -81.206
+ }
+ {
+  coords 2387.573 602.366 4066.682
+  angles -77.057 134.922 -77.657
+ }
+ {
+  coords 2221.515 563.501 4146.977
+  angles -45.845 169.396 -61.686
+ }
+ {
+  coords 2196.787 562.4 4147.35
+  angles -45.34 -176.57 -89.88
+ }
+ {
+  coords 2314.369 568.11 4152.349
+  angles -48.191 162.838 -171.768
+ }
+ {
+  coords 2421.009 604.529 4106.826
+  angles -68.325 110.996 98.099
+ }
+ {
+  coords 2514.529 573.942 4277.602
+  angles -67.315 112.902 77.775
+ }
+ {
+  coords 2508.267 508.903 4712.951
+  angles -10.272 81.688 -178.769
+ }
+ {
+  coords 2500.401 489.03 4727.072
+  angles -21.865 66.977 2.657
  }
 }
 $grp GenericEntity : "{C43DBD0E6B897116}Prefabs/Rocks/Granite/GraniteSurfaceCliff_01_smooth.et" {
@@ -190119,6 +190463,12 @@ $grp GenericEntity : "{F4230D008132EFB6}Prefabs/Rocks/Granite/GraniteSurfaceClif
   coords 2940 482.09 3722
   angles 30.866 -110.5 -15.114
   scale 0.98
+  {
+   SCR_IndestructibleEnvironmentalEntity {
+    ID "65ECB01A2D7754E9"
+    coords 0 0 9
+   }
+  }
  }
  {
   coords 2941.226 483.105 3747.989
@@ -190139,6 +190489,12 @@ $grp GenericEntity : "{F4230D008132EFB6}Prefabs/Rocks/Granite/GraniteSurfaceClif
   coords 2958 471.599 3746
   angles -36.57 44.324 25.657
   scale 0.84
+  {
+   SCR_IndestructibleEnvironmentalEntity {
+    ID "65ECB01A2D7754E9"
+    coords 0 0 9
+   }
+  }
  }
  {
   coords 2904 514.579 3750
