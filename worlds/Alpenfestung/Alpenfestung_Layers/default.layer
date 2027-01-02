@@ -42,10 +42,6 @@ GenericEntity AmbientSounds : "{434AFBBE90F2B078}Prefabs/Sounds/Environment/Ambi
  }
  coords 2891.01 229.75 2282.903
 }
-GenericEntity : "{649C68D69EFEBC16}Prefabs/Structures/Military/Bunkers/ArtilleryFortress_Grim/ArtilleryFortress_Grim_Enterance01.et" {
- coords 2104.313 509.3 4548.814
- angles 0 42 0
-}
 RadioBroadcastManager RadioBroadcastManager : "{66B93BC296E2F977}Prefabs/Systems/Radio/RadioBroadcastManager_Everon.et" {
  coords 2888.51 229.75 2281.15
 }

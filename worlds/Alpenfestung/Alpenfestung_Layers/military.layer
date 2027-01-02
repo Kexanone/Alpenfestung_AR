@@ -36,314 +36,907 @@ $grp GenericEntity {
   coords 2074.641 696.309 3853.38
  }
  Turret1 {
-  coords 4443.582 752.909 4815.57
-  angles 0 -160.261 0
- }
- Turret2 {
   coords 2101.521 518.16 4550.261
   angles 0 132.465 0
  }
- Turret3 {
-  coords 4447.283 750.133 4805.65
-  angles 0 -154.887 0
- }
- Turret4 {
+ Turret2 {
   coords 2041.293 519.71 4538.12
   angles 0 152.619 0
  }
- Turret5 {
+ Turret3 {
   coords 2916.083 757.442 4277.146
   angles 0 152.619 0
  }
- Turret6 {
+ Turret4 {
   coords 1961.133 524.158 4721.632
   angles 0 6.171 0
  }
 }
-PolylineShapeEntity {
- coords 3272.012 234.342 2528.103
- Points {
-  ShapePoint "{6B2D06703C426FDA}" {
-   Position 0 0 0
-  }
-  ShapePoint "{6B2D06703C438646}" {
-   Position 0.483 -0.141 13.507
-  }
-  ShapePoint "{6B2D06707BE55EEA}" {
-   Position 0.191 -0.183 18.324
-  }
-  ShapePoint "{6B2D06707FF81A0C}" {
-   Position -4.94 -0.309 22.977
-  }
-  ShapePoint "{6B2D0670741AB52B}" {
-   Position -17.344 -0.574 34.377
-  }
-  ShapePoint "{6B2D06706863227E}" {
-   Position 41.74 2.223 95.499
-  }
-  ShapePoint "{6B2D06779F69EAB4}" {
-   Position 53.667 2.638 96.473
-  }
-  ShapePoint "{6B2D067793D967D0}" {
-   Position 76.401 2.421 83.511
-  }
-  ShapePoint "{6B2D067797A743D9}" {
-   Position 92.3 3.537 68.01
-  }
-  ShapePoint "{6B2D067795F6EC58}" {
-   Position 105.669 9.1 53.96
-  }
-  ShapePoint "{6B2D06778B65B760}" {
-   Position 40.888 3.273 -17.681
-  }
-  ShapePoint "{6B2D0677D9D90AE4}" {
-   Position 17.7 0.528 -19.513
-  }
-  ShapePoint "{6B2D0677D0A26541}" {
-   Position -0.405 0.252 -18.521
-  }
-  ShapePoint "{6B2D0677D06188D2}" {
-   Position 0.105 0.225 -14.408
-  }
- }
- LineColor 0 0 0 0
+$grp PolylineShapeEntity {
  {
-  WallGeneratorEntity : "{F16DA17D77523514}Prefabs/WEGenerators/Walls/Net/WG_NetFence_03.et" {
-   Flags 0x100003 0
-   m_iSeed 28356
-   {
-    $grp SCR_DestructibleEntity : "{168CE46092EAD301}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_4m.et" {
-     {
-      coords 0.286 -0.048 8.004
-      angles 0 -87.953 0
+  coords 3272.012 234.342 2528.103
+  Points {
+   ShapePoint "{6B2D06703C426FDA}" {
+    Position 0 0 0
+   }
+   ShapePoint "{6B2D06703C438646}" {
+    Position 0.483 -0.141 13.507
+   }
+   ShapePoint "{6B2D06707BE55EEA}" {
+    Position 0.191 -0.183 18.324
+   }
+   ShapePoint "{6B2D06707FF81A0C}" {
+    Position -4.94 -0.309 22.977
+   }
+   ShapePoint "{6B2D0670741AB52B}" {
+    Position -17.344 -0.574 34.377
+   }
+   ShapePoint "{6B2D06706863227E}" {
+    Position 41.74 2.223 95.499
+   }
+   ShapePoint "{6B2D06779F69EAB4}" {
+    Position 53.667 2.638 96.473
+   }
+   ShapePoint "{6B2D067793D967D0}" {
+    Position 76.401 2.421 83.511
+   }
+   ShapePoint "{6B2D067797A743D9}" {
+    Position 92.3 3.537 68.01
+   }
+   ShapePoint "{6B2D067795F6EC58}" {
+    Position 105.669 9.1 53.96
+   }
+   ShapePoint "{6B2D06778B65B760}" {
+    Position 40.888 3.273 -17.681
+   }
+   ShapePoint "{6B2D0677D9D90AE4}" {
+    Position 17.7 0.528 -19.513
+   }
+   ShapePoint "{6B2D0677D0A26541}" {
+    Position -0.405 0.252 -18.521
+   }
+   ShapePoint "{6B2D0677D06188D2}" {
+    Position 0.105 0.225 -14.408
+   }
+  }
+  LineColor 0 0 0 0
+  {
+   WallGeneratorEntity : "{F16DA17D77523514}Prefabs/WEGenerators/Walls/Net/WG_NetFence_03.et" {
+    Flags 0x100003 0
+    m_iSeed 28356
+    {
+     $grp SCR_DestructibleEntity : "{168CE46092EAD301}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_4m.et" {
+      {
+       coords 0.286 -0.048 8.004
+       angles 0 -87.953 0
+      }
+      {
+       coords 0.429 -0.119 12.012
+       angles 0 -92.158 0
+      }
+      {
+       coords 0.203 -0.183 18.027
+       angles 0 -136.091 0
+      }
+      {
+       coords -12.971 -0.529 30.347
+       angles 0 -137.331 0
+      }
+      {
+       coords 49.972 2.454 96.246
+       angles 0 -3.515 0
+      }
+      {
+       coords 72.435 2.534 85.806
+       angles 0 30.056 0
+      }
+      {
+       coords 87.433 2.822 72.697
+       angles 0 43.921 0
+      }
+      {
+       coords 43.953 4.194 -14.229
+       angles 0 -228.397 0
+      }
+      {
+       coords 4.995 0.34 -18.79
+       angles 0 -177.143 0
+      }
+      {
+       coords 0.99 0.275 -18.59
+       angles 0 -101.941 0
+      }
      }
-     {
-      coords 0.429 -0.119 12.012
-      angles 0 -92.158 0
-     }
-     {
-      coords 0.203 -0.183 18.027
-      angles 0 -136.091 0
-     }
-     {
-      coords -12.971 -0.529 30.347
-      angles 0 -137.331 0
-     }
-     {
-      coords 49.972 2.454 96.246
-      angles 0 -3.515 0
-     }
-     {
-      coords 72.435 2.534 85.806
-      angles 0 30.056 0
-     }
-     {
-      coords 87.433 2.822 72.697
-      angles 0 43.921 0
-     }
-     {
-      coords 43.953 4.194 -14.229
-      angles 0 -228.397 0
-     }
-     {
-      coords 4.995 0.34 -18.79
-      angles 0 -177.143 0
-     }
-     {
-      coords 0.99 0.275 -18.59
+     SCR_DestructibleEntity : "{25E7C831EF87A0E1}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_Pole.et" {
+      coords 0.16 0.229 -14.668
       angles 0 -101.941 0
      }
+     $grp SCR_DestructibleEntity : "{4ED2904BF79D37CC}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_D.et" {
+      {
+       coords -11.828 -0.405 40.177
+       angles 0 -45.923 0
+      }
+      {
+       coords 53.969 2.653 96.492
+       angles 0 30.056 0
+      }
+      {
+       coords 33.406 0.764 -17.99
+       angles 0 -185.539 0
+      }
+      {
+       coords 18.305 0.538 -19.454
+       angles 0 -177.143 0
+      }
+     }
+     $grp SCR_DestructibleEntity : "{664176B900CE86B2}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_2m.et" {
+      {
+       coords 0.278 -0.152 16.018
+       angles 0 -92.158 0
+      }
+      {
+       coords -2.686 -0.242 20.807
+       angles 0 -136.091 0
+      }
+      {
+       coords -15.919 -0.573 33.064
+       angles 0 -137.331 0
+      }
+      {
+       coords 90.319 3.255 69.918
+       angles 0 43.921 0
+      }
+      {
+       coords 20.284 0.555 -19.262
+       angles 0 -185.539 0
+      }
+     }
+     $grp SCR_DestructibleEntity : "{C378176AB614B1FD}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_4m_D.et" {
+      {
+       coords -10.023 -0.437 27.629
+       angles 0 -137.331 0
+      }
+      {
+       coords 91.765 3.457 68.525
+       angles 0 46.329 0
+      }
+      {
+       coords 83.809 7.057 30.657
+       angles 0 -228.397 0
+      }
+     }
+     $grp SCR_DestructibleEntity : "{F717C1D3B6A27867}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_8m.et" {
+      {
+       coords 0 0 0
+       angles 0 -87.953 0
+      }
+      {
+       coords -4.134 -0.284 22.201
+       angles 0 -137.331 0
+      }
+      {
+       coords -17.396 -0.575 34.426
+       angles 0 -45.923 0
+      }
+      {
+       coords -8.131 -0.312 43.995
+       angles 0 -45.923 0
+      }
+      {
+       coords -2.562 -0.106 49.746
+       angles 0 -45.923 0
+      }
+      {
+       coords 3.007 0.19 55.497
+       angles 0 -45.923 0
+      }
+      {
+       coords 8.575 0.294 61.248
+       angles 0 -45.923 0
+      }
+      {
+       coords 14.144 0.519 67
+       angles 0 -45.923 0
+      }
+      {
+       coords 19.713 0.787 72.751
+       angles 0 -45.923 0
+      }
+      {
+       coords 25.282 1.092 78.502
+       angles 0 -45.923 0
+      }
+      {
+       coords 30.851 1.367 84.253
+       angles 0 -45.923 0
+      }
+      {
+       coords 36.42 1.742 90.005
+       angles 0 -45.923 0
+      }
+      {
+       coords 41.989 2.243 95.756
+       angles 0 -3.515 0
+      }
+      {
+       coords 58.57 2.743 93.829
+       angles 0 30.056 0
+      }
+      {
+       coords 65.503 2.678 89.817
+       angles 0 30.056 0
+      }
+      {
+       coords 75.906 2.433 83.798
+       angles 0 43.921 0
+      }
+      {
+       coords 81.67 2.335 78.247
+       angles 0 43.921 0
+      }
+      {
+       coords 94.427 3.869 65.736
+       angles 0 46.329 0
+      }
+      {
+       coords 99.746 5.127 60.166
+       angles 0 46.329 0
+      }
+      {
+       coords 105.064 8.53 54.595
+       angles 0 -228.397 0
+      }
+      {
+       coords 99.75 8.585 48.61
+       angles 0 -228.397 0
+      }
+      {
+       coords 94.437 8.586 42.626
+       angles 0 -228.397 0
+      }
+      {
+       coords 89.123 8.091 36.642
+       angles 0 -228.397 0
+      }
+      {
+       coords 81.149 6.881 27.661
+       angles 0 -228.397 0
+      }
+      {
+       coords 75.835 6.508 21.677
+       angles 0 -228.397 0
+      }
+      {
+       coords 70.522 6.385 15.693
+       angles 0 -228.397 0
+      }
+      {
+       coords 65.208 6.687 9.708
+       angles 0 -228.397 0
+      }
+      {
+       coords 59.894 6.601 3.724
+       angles 0 -228.397 0
+      }
+      {
+       coords 54.581 6.418 -2.26
+       angles 0 -228.397 0
+      }
+      {
+       coords 49.267 5.164 -8.245
+       angles 0 -228.397 0
+      }
+      {
+       coords 41.293 3.42 -17.225
+       angles 0 -185.539 0
+      }
+      {
+       coords 28.171 0.697 -18.497
+       angles 0 -185.539 0
+      }
+      {
+       coords 12.995 0.472 -19.189
+       angles 0 -177.143 0
+      }
+     }
     }
-    SCR_DestructibleEntity : "{25E7C831EF87A0E1}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_Pole.et" {
-     coords 0.16 0.229 -14.668
-     angles 0 -101.941 0
-    }
-    $grp SCR_DestructibleEntity : "{4ED2904BF79D37CC}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_D.et" {
-     {
-      coords -11.828 -0.405 40.177
-      angles 0 -45.923 0
+   }
+  }
+ }
+ {
+  coords 4632.728 746.516 4755.043
+  Points {
+   ShapePoint "{6C43530EA61EF9F7}" {
+    Position 5.464 -0.372 5.473
+   }
+   ShapePoint "{6C43530F2E8B01A2}" {
+    Position 3.995 -2.462 -2.285
+   }
+   ShapePoint "{6C43530F2006E36E}" {
+    Position -18.335 0.769 -0.037
+   }
+   ShapePoint "{6C43530F26464FDC}" {
+    Position -40.974 1.466 4.394
+   }
+   ShapePoint "{6C43530F5A51AB9D}" {
+    Position -54.727 1.907 1.346
+   }
+   ShapePoint "{6C43530E9907AB49}" {
+    Position -67.679 1.973 -4.025
+   }
+   ShapePoint "{6C43530F5B0A5D90}" {
+    Position -76.428 2.202 -3.317
+   }
+   ShapePoint "{6C43530F595AC311}" {
+    Position -83.276 2.544 0.565
+   }
+   ShapePoint "{6C43530F5FB8E480}" {
+    Position -96.613 2.613 17.231
+   }
+   ShapePoint "{6C43530F4BA32CA5}" {
+    Position -95.503 2.486 27.329
+   }
+   ShapePoint "{6C43530F4918F586}" {
+    Position -96.133 2.395 32.771
+   }
+   ShapePoint "{6C43530F4F86FC3B}" {
+    Position -103.797 2.144 37.716
+   }
+   ShapePoint "{6C43530CF5D17B33}" {
+    Position -112.996 2.265 38.873
+   }
+   ShapePoint "{6C43530CEA36A89A}" {
+    Position -123.395 2.466 39.032
+   }
+   ShapePoint "{6C43530CEB3B1FB8}" {
+    Position -136.124 2.488 38.909
+   }
+   ShapePoint "{6C43530CE9091E08}" {
+    Position -149.288 2.547 39.169
+   }
+   ShapePoint "{6C43530CEF83E42A}" {
+    Position -158.219 2.401 39.568
+   }
+   ShapePoint "{6C43530CE23AB73F}" {
+    Position -172.682 -1.081 37.576
+   }
+   ShapePoint "{6C43530CE14FEB41}" {
+    Position -184.113 -1.716 35.985
+   }
+   ShapePoint "{6C43530C30E47BEF}" {
+    Position -191.719 -0.945 38.888
+   }
+   ShapePoint "{6C43530CE4948514}" {
+    Position -201.326 -2.422 45.474
+   }
+   ShapePoint "{6C43530CE59125C1}" {
+    Position -211.076 -1.876 54.388
+   }
+   ShapePoint "{6C43530C1A8D8253}" {
+    Position -217.203 -1.244 60.157
+   }
+   ShapePoint "{6C43530C1A701F90}" {
+    Position -223.478 -0.733 68.254
+   }
+   ShapePoint "{6C43530C1B545047}" {
+    Position -228.266 -0.277 76.438
+   }
+   ShapePoint "{6C43530C183270DC}" {
+    Position -229.662 -0.18 85.722
+   }
+   ShapePoint "{6C43530C191514B6}" {
+    Position -228.547 0.074 93.008
+   }
+   ShapePoint "{6C43530C1EF38EF8}" {
+    Position -226.435 0.67 99.234
+   }
+   ShapePoint "{6C43530C2A04D509}" {
+    Position -221.676 3.389 103.87
+   }
+   ShapePoint "{6C43530C28DD17E7}" {
+    Position -213.638 7.17 103.303
+   }
+   ShapePoint "{6C43530C294E83D0}" {
+    Position -199.177 11.21 92.271
+   }
+   ShapePoint "{6C43530C2FB705E4}" {
+    Position -182.342 13.996 80.958
+   }
+   ShapePoint "{6C43530C2CF1C8BE}" {
+    Position -169.261 13.667 72.297
+   }
+   ShapePoint "{6C43530C2D71916D}" {
+    Position -144.392 13.316 65.345
+   }
+   ShapePoint "{6C43530C225A080D}" {
+    Position -126.268 12.642 65.429
+   }
+   ShapePoint "{6C43530C232B13E4}" {
+    Position -106.225 13.377 63.65
+   }
+   ShapePoint "{6C43530C21102698}" {
+    Position -90.881 14.046 61.388
+   }
+   ShapePoint "{6C43530D9661DBED}" {
+    Position -77.322 24.796 76.037
+   }
+   ShapePoint "{6C43530D9684AEC2}" {
+    Position -53.647 24.109 70.042
+   }
+   ShapePoint "{6C43530DBD9373E3}" {
+    Position -35.742 20.388 59.218
+   }
+   ShapePoint "{6C43530D933EF42E}" {
+    Position -23.919 13.29 35.244
+   }
+   ShapePoint "{6C43530D9D618816}" {
+    Position -5.682 8.916 30.195
+   }
+   ShapePoint "{6C43530D9A467102}" {
+    Position 11.94 4.591 24.003
+   }
+   ShapePoint "{6C43530D9A46467C}" {
+    Position 9.242 -0.473 15.621
+   }
+  }
+  {
+   WallGeneratorEntity : "{F16DA17D77523514}Prefabs/WEGenerators/Walls/Net/WG_NetFence_03.et" {
+    Flags 0x100003 0
+    m_iSeed 7931
+    {
+     $grp SCR_DestructibleEntity : "{168CE46092EAD301}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_4m.et" {
+      {
+       coords -11.929 -0.289 -0.707
+       angles 0 -174.024 0
+      }
+      {
+       coords -33.61 0.466 2.965
+       angles 0 -169.02 0
+      }
+      {
+       coords -60.75 2.131 -1.312
+       angles 0 -201.381 0
+      }
+      {
+       coords -70.361 2.188 -3.43
+       angles 0 -178.929 0
+      }
+      {
+       coords -93.342 2.608 13.131
+       angles 0 -128.58 0
+      }
+      {
+       coords -95.535 2.483 26.28
+       angles 0 -95.261 0
+      }
+      {
+       coords -116.47 2.254 38.867
+       angles 0 -178.635 0
+      }
+      {
+       coords -130.486 2.539 38.951
+       angles 0 -180.425 0
+      }
+      {
+       coords -144.514 2.547 39.071
+       angles 0 -178.823 0
+      }
+      {
+       coords -179.94 -0.843 36.566
+       angles 0 -187.928 0
+      }
+      {
+       coords -197.436 -2.017 42.916
+       angles 0 -146.678 0
+      }
+      {
+       coords -206.713 -1.457 50.46
+       angles 0 -138.001 0
+      }
+      {
+       coords -219.821 -0.922 63.662
+       angles 0 -128.53 0
+      }
+      {
+       coords -228.541 0.071 93.057
+       angles 0 -71.169 0
+      }
+      {
+       coords -172.545 14.19 74.475
+       angles 0 33.555 0
+      }
+      {
+       coords -112.849 12.98 64.243
+       angles 0 5.116 0
+      }
+      {
+       coords -81.374 21.93 71.709
+       angles 0 -46.883 0
+      }
+      {
+       coords -40.746 20.6 62.173
+       angles 0 30.569 0
+      }
+      {
+       coords -9.865 10.21 31.594
+       angles 0 18.5 0
+      }
+      {
+       coords 8.459 5.129 25.224
+       angles 0 19.336 0
+      }
      }
-     {
-      coords 53.969 2.653 96.492
-      angles 0 30.056 0
+     SCR_DestructibleEntity : "{25E7C831EF87A0E1}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_Pole.et" {
+      coords 9.219 -0.473 15.553
+      angles 0 -250.872 0
      }
-     {
-      coords 33.406 0.764 -17.99
-      angles 0 -185.539 0
+     $grp SCR_DestructibleEntity : "{4ED2904BF79D37CC}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_D.et" {
+      {
+       coords -183.911 -1.657 36.013
+       angles 0 -159.79 0
+      }
+      {
+       coords -211.182 -1.886 54.484
+       angles 0 -136.701 0
+      }
+      {
+       coords -216.512 -1.202 59.506
+       angles 0 -128.53 0
+      }
+      {
+       coords -183.642 13.847 81.835
+       angles 0 33.555 0
+      }
+      {
+       coords -118.141 12.816 64.717
+       angles 0 5.116 0
+      }
      }
-     {
-      coords 18.305 0.538 -19.454
-      angles 0 -177.143 0
+     $grp SCR_DestructibleEntity : "{664176B900CE86B2}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_2m.et" {
+      {
+       coords -15.91 0.077 -0.29
+       angles 0 -174.024 0
+      }
+      {
+       coords -37.541 0.981 3.728
+       angles 0 -169.02 0
+      }
+      {
+       coords -51.321 1.293 1.965
+       angles 0 -190.296 0
+      }
+      {
+       coords -64.481 2.152 -2.773
+       angles 0 -201.381 0
+      }
+      {
+       coords -74.37 2.172 -3.355
+       angles 0 -178.929 0
+      }
+      {
+       coords -95.597 2.519 24.271
+       angles 0 -88.243 0
+      }
+      {
+       coords -95.903 2.455 30.273
+       angles 0 -95.261 0
+      }
+      {
+       coords -110.495 1.749 38.395
+       angles 0 -169.181 0
+      }
+      {
+       coords -120.471 2.422 38.963
+       angles 0 -178.635 0
+      }
+      {
+       coords -134.495 2.502 38.921
+       angles 0 -180.425 0
+      }
+      {
+       coords -156.524 2.527 39.495
+       angles 0 -177.551 0
+      }
+      {
+       coords -170.078 -0.983 37.945
+       angles 0 -188.067 0
+      }
+      {
+       coords -188.9 -0.978 37.85
+       angles 0 -159.79 0
+      }
+      {
+       coords -209.69 -1.575 53.14
+       angles 0 -138.001 0
+      }
+      {
+       coords -215.05 -1.254 58.129
+       angles 0 -136.701 0
+      }
+      {
+       coords -222.317 -0.792 66.796
+       angles 0 -128.53 0
+      }
+      {
+       coords -229.15 0.08 83.139
+       angles 0 -101.21 0
+      }
+      {
+       coords -227.257 0.312 96.823
+       angles 0 -71.169 0
+      }
+      {
+       coords -201.66 10.563 94.1
+       angles 0 36.375 0
+      }
+      {
+       coords -146.067 13.35 65.812
+       angles 0 15.573 0
+      }
+      {
+       coords -128.123 12.752 65.413
+       angles 0 -0.504 0
+      }
+      {
+       coords -108.857 13.228 63.886
+       angles 0 5.116 0
+      }
+      {
+       coords -78.96 23.676 74.288
+       angles 0 -46.883 0
+      }
+      {
+       coords -37.344 20.443 60.164
+       angles 0 30.569 0
+      }
+      {
+       coords -25.393 14.76 38.252
+       angles 0 63.889 0
+      }
+      {
+       coords 9.802 -0.275 17.235
+       angles 0 -250.872 0
+      }
      }
-    }
-    $grp SCR_DestructibleEntity : "{664176B900CE86B2}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_2m.et" {
-     {
-      coords 0.278 -0.152 16.018
-      angles 0 -92.158 0
+     $grp SCR_DestructibleEntity : "{C378176AB614B1FD}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_4m_D.et" {
+      {
+       coords -39.511 1.26 4.11
+       angles 0 -190.296 0
+      }
+      {
+       coords -66.351 2.066 -3.505
+       angles 0 -178.929 0
+      }
+      {
+       coords -112.47 2.153 38.772
+       angles 0 -178.635 0
+      }
+      {
+       coords -158.532 2.359 39.581
+       angles 0 -188.067 0
+      }
+      {
+       coords -214.235 6.892 103.363
+       angles 0 36.375 0
+      }
+      {
+       coords -211.089 7.926 101.046
+       angles 0 36.375 0
+      }
+      {
+       coords -200.083 10.98 92.938
+       angles 0 34.033 0
+      }
      }
-     {
-      coords -2.686 -0.242 20.807
-      angles 0 -136.091 0
-     }
-     {
-      coords -15.919 -0.573 33.064
-      angles 0 -137.331 0
-     }
-     {
-      coords 90.319 3.255 69.918
-      angles 0 43.921 0
-     }
-     {
-      coords 20.284 0.555 -19.262
-      angles 0 -185.539 0
-     }
-    }
-    $grp SCR_DestructibleEntity : "{C378176AB614B1FD}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_4m_D.et" {
-     {
-      coords -10.023 -0.437 27.629
-      angles 0 -137.331 0
-     }
-     {
-      coords 91.765 3.457 68.525
-      angles 0 46.329 0
-     }
-     {
-      coords 83.809 7.057 30.657
-      angles 0 -228.397 0
-     }
-    }
-    $grp SCR_DestructibleEntity : "{F717C1D3B6A27867}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_8m.et" {
-     {
-      coords 0 0 0
-      angles 0 -87.953 0
-     }
-     {
-      coords -4.134 -0.284 22.201
-      angles 0 -137.331 0
-     }
-     {
-      coords -17.396 -0.575 34.426
-      angles 0 -45.923 0
-     }
-     {
-      coords -8.131 -0.312 43.995
-      angles 0 -45.923 0
-     }
-     {
-      coords -2.562 -0.106 49.746
-      angles 0 -45.923 0
-     }
-     {
-      coords 3.007 0.19 55.497
-      angles 0 -45.923 0
-     }
-     {
-      coords 8.575 0.294 61.248
-      angles 0 -45.923 0
-     }
-     {
-      coords 14.144 0.519 67
-      angles 0 -45.923 0
-     }
-     {
-      coords 19.713 0.787 72.751
-      angles 0 -45.923 0
-     }
-     {
-      coords 25.282 1.092 78.502
-      angles 0 -45.923 0
-     }
-     {
-      coords 30.851 1.367 84.253
-      angles 0 -45.923 0
-     }
-     {
-      coords 36.42 1.742 90.005
-      angles 0 -45.923 0
-     }
-     {
-      coords 41.989 2.243 95.756
-      angles 0 -3.515 0
-     }
-     {
-      coords 58.57 2.743 93.829
-      angles 0 30.056 0
-     }
-     {
-      coords 65.503 2.678 89.817
-      angles 0 30.056 0
-     }
-     {
-      coords 75.906 2.433 83.798
-      angles 0 43.921 0
-     }
-     {
-      coords 81.67 2.335 78.247
-      angles 0 43.921 0
-     }
-     {
-      coords 94.427 3.869 65.736
-      angles 0 46.329 0
-     }
-     {
-      coords 99.746 5.127 60.166
-      angles 0 46.329 0
-     }
-     {
-      coords 105.064 8.53 54.595
-      angles 0 -228.397 0
-     }
-     {
-      coords 99.75 8.585 48.61
-      angles 0 -228.397 0
-     }
-     {
-      coords 94.437 8.586 42.626
-      angles 0 -228.397 0
-     }
-     {
-      coords 89.123 8.091 36.642
-      angles 0 -228.397 0
-     }
-     {
-      coords 81.149 6.881 27.661
-      angles 0 -228.397 0
-     }
-     {
-      coords 75.835 6.508 21.677
-      angles 0 -228.397 0
-     }
-     {
-      coords 70.522 6.385 15.693
-      angles 0 -228.397 0
-     }
-     {
-      coords 65.208 6.687 9.708
-      angles 0 -228.397 0
-     }
-     {
-      coords 59.894 6.601 3.724
-      angles 0 -228.397 0
-     }
-     {
-      coords 54.581 6.418 -2.26
-      angles 0 -228.397 0
-     }
-     {
-      coords 49.267 5.164 -8.245
-      angles 0 -228.397 0
-     }
-     {
-      coords 41.293 3.42 -17.225
-      angles 0 -185.539 0
-     }
-     {
-      coords 28.171 0.697 -18.497
-      angles 0 -185.539 0
-     }
-     {
-      coords 12.995 0.472 -19.189
-      angles 0 -177.143 0
+     $grp SCR_DestructibleEntity : "{F717C1D3B6A27867}PrefabLibrary/DefaultLibrary/Walls/Net/NetFence_03_8m.et" {
+      {
+       coords 5.464 -0.372 5.473
+       angles 0 -259.272 0
+      }
+      {
+       coords 3.978 -1.009 -2.372
+       angles 0 -174.024 0
+      }
+      {
+       coords -3.975 -0.317 -1.54
+       angles 0 -174.024 0
+      }
+      {
+       coords -17.906 0.257 -0.082
+       angles 0 -169.02 0
+      }
+      {
+       coords -25.758 -0.027 1.442
+       angles 0 -169.02 0
+      }
+      {
+       coords -43.451 1.338 3.394
+       angles 0 -190.296 0
+      }
+      {
+       coords -53.296 1.505 1.606
+       angles 0 -201.381 0
+      }
+      {
+       coords -76.38 2.201 -3.318
+       angles 0 -150.622 0
+      }
+      {
+       coords -83.352 2.543 0.607
+       angles 0 -128.58 0
+      }
+      {
+       coords -88.347 2.806 6.869
+       angles 0 -128.58 0
+      }
+      {
+       coords -95.842 2.677 16.266
+       angles 0 -88.243 0
+      }
+      {
+       coords -96.087 2.482 32.275
+       angles 0 -144.786 0
+      }
+      {
+       coords -102.628 2.064 36.891
+       angles 0 -169.181 0
+      }
+      {
+       coords -122.476 2.451 39.01
+       angles 0 -180.425 0
+      }
+      {
+       coords -136.505 2.485 38.906
+       angles 0 -178.823 0
+      }
+      {
+       coords -148.523 2.547 39.153
+       angles 0 -177.551 0
+      }
+      {
+       coords -162.384 1.574 39.035
+       angles 0 -188.067 0
+      }
+      {
+       coords -172.008 -1.122 37.671
+       angles 0 -187.928 0
+      }
+      {
+       coords -190.786 -0.798 38.544
+       angles 0 -146.678 0
+      }
+      {
+       coords -200.765 -2.379 45.105
+       angles 0 -138.001 0
+      }
+      {
+       coords -223.568 -0.729 68.367
+       angles 0 -120.204 0
+      }
+      {
+       coords -227.593 -0.152 75.282
+       angles 0 -101.21 0
+      }
+      {
+       coords -229.541 -0.11 85.11
+       angles 0 -82.831 0
+      }
+      {
+       coords -226.613 0.571 98.71
+       angles 0 -46.263 0
+      }
+      {
+       coords -221.464 3.519 104.092
+       angles 0 5.755 0
+      }
+      {
+       coords -207.944 8.888 98.729
+       angles 0 36.375 0
+      }
+      {
+       coords -196.791 11.861 90.716
+       angles 0 34.033 0
+      }
+      {
+       coords -190.217 13.248 86.275
+       angles 0 34.033 0
+      }
+      {
+       coords -179.215 14.491 78.899
+       angles 0 33.555 0
+      }
+      {
+       coords -169.206 13.658 72.26
+       angles 0 15.573 0
+      }
+      {
+       coords -161.493 13.787 70.111
+       angles 0 15.573 0
+      }
+      {
+       coords -153.78 13.575 67.961
+       angles 0 15.573 0
+      }
+      {
+       coords -144.132 13.308 65.272
+       angles 0 -0.504 0
+      }
+      {
+       coords -136.127 13.54 65.343
+       angles 0 -0.504 0
+      }
+      {
+       coords -126.114 12.65 65.431
+       angles 0 5.116 0
+      }
+      {
+       coords -106.857 13.339 63.706
+       angles 0 8.258 0
+      }
+      {
+       coords -98.938 13.657 62.557
+       angles 0 8.258 0
+      }
+      {
+       coords -91.02 14.04 61.408
+       angles 0 -46.883 0
+      }
+      {
+       coords -86.197 18.345 66.558
+       angles 0 -46.883 0
+      }
+      {
+       coords -77.75 24.506 75.58
+       angles 0 12.94 0
+      }
+      {
+       coords -69.945 24.449 73.787
+       angles 0 12.94 0
+      }
+      {
+       coords -62.14 24.314 71.993
+       angles 0 12.94 0
+      }
+      {
+       coords -54.335 24.136 70.2
+       angles 0 30.569 0
+      }
+      {
+       coords -47.54 22.195 66.187
+       angles 0 30.569 0
+      }
+      {
+       coords -35.639 20.384 59.157
+       angles 0 63.889 0
+      }
+      {
+       coords -32.224 18.713 52.189
+       angles 0 63.889 0
+      }
+      {
+       coords -28.809 16.964 45.22
+       angles 0 63.889 0
+      }
+      {
+       coords -24.536 13.939 36.503
+       angles 0 18.5 0
+      }
+      {
+       coords -17.201 12.123 34.049
+       angles 0 18.5 0
+      }
+      {
+       coords -6.193 9.084 30.366
+       angles 0 19.336 0
+      }
+      {
+       coords 1.133 6.792 27.795
+       angles 0 19.336 0
+      }
+      {
+       coords 12.127 4.258 23.937
+       angles 0 -250.872 0
+      }
      }
     }
    }
@@ -468,6 +1061,10 @@ $grp GenericEntity : "{061EFBBB385DAF01}Prefabs/Props/VehicleParts/Tires/Tire_UA
   }
  }
 }
+StaticModelEntity : "{07F043DD6AACCD0B}Prefabs/Structures/Infrastructure/Barriers/BarGate_01/BarGate_01.et" {
+ coords 4643.474 -0.039 4765.924
+ angles 0 -77.516 0
+}
 GenericEntity : "{0B0479E79F7D60D5}Prefabs/Props/Industrial/Pallets/MarsBox_01_blue.et" {
  coords 3289.84 234.594 2525.092
  angles 0 -94.768 0
@@ -571,11 +1168,6 @@ $grp GenericEntity : "{72E42BEAFED9B5A7}Prefabs/Props/Garbage/Bins/GarbageContai
   }
  }
 }
-SCR_DestructibleBuildingEntity : "{7F0E9789EB7F1BCF}Prefabs/Structures/Military/Bunkers/AmmoDump_E_01/AmmoDump_E_01_cover.et" {
- coords 2439.312 642.604 3255.195
- angles 0 127.986 0
- scale 1.5
-}
 $grp SCR_DestructibleBuildingEntity : "{80A5B37A1472B084}Prefabs/Structures/Industrial/Garages/Garage_E_02/Garage_E_02.et" {
  {
   coords 4571.69 -0.058 4793.759
@@ -623,10 +1215,6 @@ GenericEntity : "{8751F77B1038FC72}Prefabs/Props/Industrial/Repair/VehicleGarbag
  coords 3291.913 234.594 2562.381
  angles 0 44.421 0
 }
-SCR_DestructibleBuildingEntity : "{8A8A7A558772D718}Prefabs/Structures/Military/Bunkers/AirfieldBunker_E_01/AirfieldBunker_E_01_small.et" {
- coords 2455.532 641.881 3256.343
- angles 0 -52.694 0
-}
 $grp StaticModelEntity : "{A46D45922F8CAD6C}Prefabs/Props/Military/Fortification/CzechHedgehog_01_painted.et" {
  {
   coords 3285.073 0 2534.029
@@ -644,16 +1232,34 @@ $grp StaticModelEntity : "{A46D45922F8CAD6C}Prefabs/Props/Military/Fortification
   coords 3284.195 0 2530.616
   angles 0 119.899 0
  }
+ {
+  coords 4576.077 -0.009 4777.93
+  angles 0 119.899 0
+ }
+ {
+  coords 4577.81 0 4779.365
+  angles 0 163.269 0
+ }
+ {
+  coords 4579.8 0 4780.256
+  angles 0 84.967 0
+ }
 }
 SCR_DestructibleBuildingEntity : "{A76A76EBBD55CAAC}Prefabs/Structures/Military/Houses/GuardHouse_06/Guardhouse_USSR_06.et" {
  coords 3268.34 0.029 2525.345
  angles 0 -174.344 0
 }
-$grp SCR_DestructibleBuildingEntity : "{BE248D0B31D3B097}Prefabs/Structures/Military/Bunkers/AmmoDump_E_02/AmmoDump_E_02.et" {
+$grp SCR_DestructibleBuildingEntity : "{BD4E6475CA2BAE24}Prefabs/Structures/Military/Houses/GuardTower_USSR_01/GuardTower_USSR_01_blue.et" {
  {
-  coords 2413.773 644.511 3239.237
-  angles 0 -40.178 0
+  coords 4586.638 0.374 4760.411
+  angles 0 -15.58 0
  }
+ {
+  coords 4534.581 0 4791.327
+  angles 0 38.223 0
+ }
+}
+$grp SCR_DestructibleBuildingEntity : "{BE248D0B31D3B097}Prefabs/Structures/Military/Bunkers/AmmoDump_E_02/AmmoDump_E_02.et" {
  {
   coords 3327.252 234.594 2543.306
   angles 0 -45.89 0
@@ -671,6 +1277,14 @@ $grp GenericEntity : "{BE7B5BAFE1A16A50}Prefabs/Props/Military/Fortification/Bar
  {
   coords 3289.73 0 2524.143
   angles 0 -4.768 0
+ }
+ {
+  coords 4581.867 0 4781.979
+  angles 0 -33.813 0
+ }
+ {
+  coords 4583.06 0 4783.324
+  angles 0 -58.152 0
  }
 }
 $grp StaticModelEntity : "{C16C62041E2AAAB2}Prefabs/Structures/Military/Fortifications/Dragontooth_01/Dragontooth_01_V1.et" {
@@ -735,76 +1349,22 @@ $grp SCR_DestructibleBuildingEntity : "{E6F7004E73A66F52}Prefabs/Structures/Hous
   angles 0 -173.785 0
  }
 }
-$grp SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Military/Bunkers/Bunker_01/Bunker_01_3fp.et" {
+SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Military/Bunkers/Bunker_01/Bunker_01_3fp.et" {
+ coords 2700.605 0.105 3844.481
+ angles 0 26.361 0
  {
-  coords 2700.605 0.105 3844.481
-  angles 0 26.361 0
-  {
-   SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
-    coords 4.243 1.76 -2.222
-    angles 0 41.06 0
-    {
-     SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
-      coords 7.045 0 0
-      {
-       SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
-        coords 3.908 0 -0.047
-       }
+  SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
+   coords 4.243 1.76 -2.222
+   angles 0 41.06 0
+   {
+    SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
+     coords 7.045 0 0
+     {
+      SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
+       coords 3.908 0 -0.047
       }
      }
     }
-   }
-  }
- }
- {
-  coords 2391.352 0.386 3289.639
-  angles 0 96.229 0
-  {
-   SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
-    coords 4.26 0.907 -2.368
-    angles 0 -134.317 0
-    {
-     $grp SCR_DestructibleEntity : "{A5C7908C71CFD97C}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_2m.et" {
-      {
-       coords -5.627 0 5.271
-       angles 0 90 0
-      }
-      {
-       coords 6.004 0 5.016
-       angles 0 90 0
-      }
-     }
-    }
-   }
-   SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Military/Bunkers/Bunker_01/Bunker_01_3fp.et" {
-    coords 6.296 0 -6.629
-    angles 0 95 0
-   }
-  }
- }
- {
-  coords 2328.425 0.891 3398.613
-  angles 0 -5.398 0
-  {
-   SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
-    coords 4.26 0.907 -2.368
-    angles 0 -134.317 0
-    {
-     $grp SCR_DestructibleEntity : "{A5C7908C71CFD97C}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_2m.et" {
-      {
-       coords -5.627 0 5.271
-       angles 0 90 0
-      }
-      {
-       coords 6.004 0 5.016
-       angles 0 90 0
-      }
-     }
-    }
-   }
-   SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Military/Bunkers/Bunker_01/Bunker_01_3fp.et" {
-    coords 6.296 0 -6.629
-    angles 0 95 0
    }
   }
  }
@@ -812,50 +1372,19 @@ $grp SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Mili
 GenericEntity : "{F4BB6B6A0486F797}Prefabs/Props/Industrial/BarrelMetal_01_military.et" {
  coords 3291.669 234.594 2563.955
 }
-$grp StaticModelEntity : "{F8E70CBC00C9E30E}Prefabs/Structures/Military/Fortifications/BlastCover_E_01/BlastCover_E_01_8x5.et" {
+SCR_DestructibleBuildingEntity : "{F50905235FBAA094}Prefabs/Structures/Military/Houses/GuardBox_01/GuardBox_01_beige.et" {
+ coords 4639.359 0.033 4761.708
+ angles 0 -76.964 0
+}
+StaticModelEntity : "{F8E70CBC00C9E30E}Prefabs/Structures/Military/Fortifications/BlastCover_E_01/BlastCover_E_01_8x5.et" {
+ coords 4565.798 747.983 4760.191
+ angles 0 -79.805 0
+ scale 0.5
  {
-  coords 2607.546 650.641 3604.669
-  angles 0 158.681 0
-  scale 0.5
- }
- {
-  coords 2644.558 633.527 3895.411
-  angles 0 55.863 0
-  scale 0.5
- }
- {
-  coords 2536.553 653.86 3299.075
-  angles 0 -80.63 0
- }
- {
-  coords 2294.568 695.918 3449.904
-  angles 0 -150.045 0
-  scale 0.5
- }
- {
-  coords 2316.152 696.181 3360.528
-  angles 0 -7.966 0
-  scale 0.5
- }
- {
-  coords 2606.625 650.67 3597.722
-  angles 0 36.601 0
-  scale 0.5
- }
- {
-  coords 2432.933 627.894 3825.309
-  angles 0 90.666 0
-  scale 0.5
- }
- {
-  coords 2437.905 627.874 3822.209
-  angles 0 -28.302 0
-  scale 0.5
- }
- {
-  coords 2438.198 627.922 3828.086
-  angles 0 -147.025 0
-  scale 0.5
+  StaticModelEntity : "{F8E70CBC00C9E30E}Prefabs/Structures/Military/Fortifications/BlastCover_E_01/BlastCover_E_01_8x5.et" {
+   coords -5.905 -0.096 10.183
+   angles 0 118.722 0
+  }
  }
 }
 SCR_DestructibleBuildingEntity : "{FF1362C170CD4625}Prefabs/Structures/Military/Houses/Cafeteria_E_01/Cafeteria_E_01_white.et" {

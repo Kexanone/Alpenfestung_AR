@@ -1,0 +1,258 @@
+SCR_DestructibleBuildingEntity : "{23764D9776ABBFC4}Prefabs/Structures/Military/Fortifications/Bunker_SPS/Bunker_SPS_covered.et" {
+ coords 4420.505 749.254 4835.646
+ angles 0 149.179 0
+}
+SCR_DestructibleBuildingEntity : "{2EBA3486062A5A53}Prefabs/Structures/Military/Bunkers/AirfieldBunker_E_01/AirfieldBunker_E_01_big.et" {
+ coords 2523.979 657.775 3293.369
+ angles 0 -54.169 0
+}
+GenericEntity : "{649C68D69EFEBC16}Prefabs/Structures/Military/Bunkers/ArtilleryFortress_Grim/ArtilleryFortress_Grim_Enterance01.et" {
+ coords 2104.313 509.3 4548.814
+ angles 0 42 0
+}
+SCR_DestructibleBuildingEntity : "{7F0E9789EB7F1BCF}Prefabs/Structures/Military/Bunkers/AmmoDump_E_01/AmmoDump_E_01_cover.et" {
+ coords 2439.312 642.604 3255.195
+ angles 0 127.986 0
+ scale 1.5
+}
+$grp SCR_DestructibleBuildingEntity : "{8A8A7A558772D718}Prefabs/Structures/Military/Bunkers/AirfieldBunker_E_01/AirfieldBunker_E_01_small.et" {
+ {
+  coords 2455.532 641.881 3256.343
+  angles 0 -52.694 0
+ }
+ {
+  coords 4515.867 799.403 4920.939
+  angles 0 -125.151 0
+ }
+ {
+  coords 4778.131 917.126 3579.37
+  angles 0 0.87 0
+ }
+ {
+  coords 2205.413 517.775 4459.082
+  angles 0 102.576 0
+ }
+}
+$grp StaticModelEntity : "{B03F9691E961C4CA}Prefabs/Structures/Military/Fortifications/DirtCover_01/DirtCover_01_long_v3.et" {
+ {
+  components {
+   MeshObject "{5272E314F6439B95}" {
+    Materials {
+     MaterialAssignClass "{6C435302AD58385A}" {
+      SourceMaterial "Color_palette_02"
+      AssignedMaterial "{E0078B932EB17D28}Common/Materials/default_MatTerrainObj.emat"
+     }
+     MaterialAssignClass "{6C435302AD5827B5}" {
+      SourceMaterial "DirtCover_01"
+      AssignedMaterial "{E0078B932EB17D28}Common/Materials/default_MatTerrainObj.emat"
+     }
+    }
+   }
+  }
+  coords 4502.791 0.451 4907.488
+  angles 0 8.162 0
+  scale 1.2
+ }
+ {
+  components {
+   MeshObject "{5272E314F6439B95}" {
+    Materials {
+     MaterialAssignClass "{6C435302AD58385A}" {
+      SourceMaterial "Color_palette_02"
+      AssignedMaterial "{E0078B932EB17D28}Common/Materials/default_MatTerrainObj.emat"
+     }
+     MaterialAssignClass "{6C435302AD5827B5}" {
+      SourceMaterial "DirtCover_01"
+      AssignedMaterial "{E0078B932EB17D28}Common/Materials/default_MatTerrainObj.emat"
+     }
+    }
+   }
+  }
+  coords 4506.795 0.314 4907.94
+  angles 0 -13.646 0
+  scale 1.2
+ }
+}
+$grp StaticModelEntity : "{B1F2670ED7A3B79D}Prefabs/Structures/Military/Fortifications/CoastalBattery_USSR_01/CoastalBattery_USSR_01.et" {
+ {
+  coords 4451.583 748.53 4810.616
+  angles 0 104.644 0
+  {
+   StaticModelEntity : "{D82CCDC85716DB32}Prefabs/Props/Wrecks/CannonWreck_02/CannonWreck_02.et" {
+    coords 0 -0.05 0
+    angles 0 73.816 0
+    {
+     StaticModelEntity {
+      ID "65EC7D0BB837CF94"
+      coords 0 0 0
+      angles 34.235 0 0
+     }
+    }
+   }
+  }
+ }
+ {
+  coords 4433.715 748.768 4824.104
+  angles 0 137.489 0
+  {
+   StaticModelEntity : "{D82CCDC85716DB32}Prefabs/Props/Wrecks/CannonWreck_02/CannonWreck_02.et" {
+    coords 0 -0.05 0
+    angles 0 109.177 0
+    {
+     StaticModelEntity {
+      ID "65EC7D0BB837CF94"
+      coords 0 0 0
+      angles 34.235 0 0
+     }
+    }
+   }
+  }
+ }
+}
+SCR_DestructibleBuildingEntity : "{BA8463780B060A68}Prefabs/Structures/Military/Fortifications/Bunker_SPS/Bunker_SPS2M.et" {
+ coords 2210.147 523.913 4470.167
+ angles 0 34.959 0
+}
+SCR_DestructibleBuildingEntity : "{BE248D0B31D3B097}Prefabs/Structures/Military/Bunkers/AmmoDump_E_02/AmmoDump_E_02.et" {
+ coords 2413.773 644.511 3239.237
+ angles 0 -40.178 0
+}
+$grp SCR_DestructibleBuildingEntity : "{DC41ABA09A6A2177}Prefabs/Structures/Military/Fortifications/Bunker_SPS/Bunker_SPS2M_covered.et" {
+ {
+  coords 4048.664 729.66 3703.098
+  angles 0 104.082 0
+ }
+ {
+  coords 2209.735 654.523 3857.282
+  angles 0 87.203 0
+ }
+ {
+  coords 4498.941 798.528 4908.848
+  angles 0 -123.271 0
+ }
+}
+$grp SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Military/Bunkers/Bunker_01/Bunker_01_3fp.et" {
+ {
+  coords 2328.425 0.891 3398.613
+  angles 0 -5.398 0
+  {
+   SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
+    coords 4.26 0.907 -2.368
+    angles 0 -134.317 0
+    {
+     $grp SCR_DestructibleEntity : "{A5C7908C71CFD97C}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_2m.et" {
+      {
+       coords -5.627 0 5.271
+       angles 0 90 0
+      }
+      {
+       coords 6.004 0 5.016
+       angles 0 90 0
+      }
+     }
+    }
+   }
+   SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Military/Bunkers/Bunker_01/Bunker_01_3fp.et" {
+    coords 6.296 0 -6.629
+    angles 0 95 0
+   }
+  }
+ }
+ {
+  coords 2391.352 0.386 3289.639
+  angles 0 96.229 0
+  {
+   SCR_DestructibleEntity : "{D50A0255E3EB8CCF}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_4m.et" {
+    coords 4.26 0.907 -2.368
+    angles 0 -134.317 0
+    {
+     $grp SCR_DestructibleEntity : "{A5C7908C71CFD97C}Prefabs/Structures/Walls/Concrete/ConcreteWall_02/ConcreteWall_02_V1_2m.et" {
+      {
+       coords -5.627 0 5.271
+       angles 0 90 0
+      }
+      {
+       coords 6.004 0 5.016
+       angles 0 90 0
+      }
+     }
+    }
+   }
+   SCR_DestructibleBuildingEntity : "{EE5219B38424AB12}Prefabs/Structures/Military/Bunkers/Bunker_01/Bunker_01_3fp.et" {
+    coords 6.296 0 -6.629
+    angles 0 95 0
+   }
+  }
+ }
+}
+$grp StaticModelEntity : "{F8E70CBC00C9E30E}Prefabs/Structures/Military/Fortifications/BlastCover_E_01/BlastCover_E_01_8x5.et" {
+ {
+  coords 2607.546 650.641 3604.669
+  angles 0 158.681 0
+  scale 0.5
+ }
+ {
+  coords 2644.558 633.527 3895.411
+  angles 0 55.863 0
+  scale 0.5
+ }
+ {
+  coords 2536.553 653.86 3299.075
+  angles 0 -80.63 0
+ }
+ {
+  coords 2438.198 627.922 3828.086
+  angles 0 -147.025 0
+  scale 0.5
+ }
+ {
+  coords 2606.625 650.67 3597.722
+  angles 0 36.601 0
+  scale 0.5
+ }
+ {
+  coords 2437.905 627.874 3822.209
+  angles 0 -28.302 0
+  scale 0.5
+ }
+ {
+  coords 2316.152 696.181 3360.528
+  angles 0 -7.966 0
+  scale 0.5
+ }
+ {
+  coords 2432.933 627.894 3825.309
+  angles 0 90.666 0
+  scale 0.5
+ }
+ {
+  coords 2294.568 695.918 3449.904
+  angles 0 -150.045 0
+  scale 0.5
+ }
+ {
+  coords 4511.383 798.864 3995.409
+  angles 0 93.014 0
+  scale 0.5
+ }
+ {
+  coords 3849.919 715.611 3658.002
+  angles 0 119.598 0
+  scale 0.5
+ }
+ {
+  coords 3855.805 715.563 3658.056
+  angles 0 -121.679 0
+  scale 0.5
+ }
+ {
+  coords 3853.002 715.583 3652.909
+  angles 0 -2.711 0
+  scale 0.5
+ }
+ {
+  coords 4517.333 798.895 3991.708
+  angles 0 -29.066 0
+  scale 0.5
+ }
+}
