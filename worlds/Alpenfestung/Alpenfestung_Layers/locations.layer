@@ -146,15 +146,15 @@ $grp GenericEntity : "{5876B4D0E83D7F2C}Prefabs/World/Locations/Eden/Aquatic/Lak
   }
   coords 1738.252 500 4416.117
  }
- P_LowerLake {
+ P_RadishLake {
   components {
    SCR_EditableCommentComponent "{529AB059519FE609}" {
     m_UIInfo SCR_EditableCommentUIInfo "{5298E609432D192D}" {
-     Name "Lower Lake"
+     Name "Radish Lake"
     }
    }
    SCR_MapDescriptorComponent "{527892B6ED748CEB}" {
-    DisplayName "Lower Lake"
+    DisplayName "Radish Lake"
    }
   }
   coords 2026.438 434.402 5270.005
@@ -188,7 +188,7 @@ $grp GenericEntity : "{5876B4D0E83D7F2C}Prefabs/World/Locations/Eden/Aquatic/Lak
 }
 $grp GenericEntity : "{BC0FB2492AD81F0D}Prefabs/World/Locations/Arland/Urban/Arland_Military_01.et" {
  Military {
-  coords 4444.792 751.796 4811.522
+  coords 4558.269 751.796 4781.267
  }
  Military2 {
   coords 2015.838 554.581 4567.442

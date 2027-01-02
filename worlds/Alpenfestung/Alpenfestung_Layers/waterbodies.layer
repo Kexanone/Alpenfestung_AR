@@ -155,7 +155,7 @@ $grp PolylineShapeEntity {
     Position 93.356 58.179 99.487
    }
    ShapePoint "{5F3559FB8B410FF1}" {
-    Position 82.886 42.144 202.032
+    Position 83.01 36.597 202.084
    }
    ShapePoint "{5F3559FB8851FDF6}" {
     Position -140 36.307 108.274
@@ -269,7 +269,7 @@ $grp PolylineShapeEntity {
    }
   }
   {
-   LakeGeneratorEntity : "{078C1FF1C8040880}PrefabLibrary/Generators/Water/Lake/AF_LG_GlacialLake_02.et" {
+   LakeGeneratorEntity : "{B2EAED2DCAD00D97}PrefabLibrary/Generators/Water/Lake/AF_LG_BlueLake_01.et" {
     coords 0 -40.456 0
    }
   }
@@ -858,146 +858,6 @@ $grp SplineShapeEntity {
     Width 32
     ReverseFlow 1
     GUID "60642CC104F1A8A6"
-   }
-  }
- }
- {
-  coords 7.634 500.875 4029.043
-  Points {
-   ShapePoint "{604E08E5B6169F1F}" {
-    Position -19.921 0 -241.413
-   }
-   ShapePoint "{604E08E5B616B6D1}" {
-    Position 1.035 -10 -14.747
-    Data {
-     SplinePointData SplinePointData {
-      InTangent 139.756 0 -1.942
-      OutTangent 139.756 0 -1.942
-     }
-    }
-   }
-   ShapePoint "{604E08E5B55AC3A9}" {
-    Position 304.027 -10 -76.679
-    Data {
-     SplinePointData SplinePointData {
-      InTangent 156.435 0 14.512
-      OutTangent 156.435 0 14.512
-     }
-    }
-   }
-   ShapePoint "{604E08E50970D99F}" {
-    Position 512.295 -10 -25.677
-   }
-   ShapePoint "{604E08E514BC5C4A}" {
-    Position 621.339 -10 27.934
-   }
-   ShapePoint "{604E08E513894226}" {
-    Position 759.218 -10 70.371
-   }
-   ShapePoint "{604E08E51F43F913}" {
-    Position 859.719 -10 98.66
-   }
-   ShapePoint "{604E08E5B2AEF591}" {
-    Position 988.593 -10 156.915
-    Data {
-     SplinePointData SplinePointData {
-      InTangent 145.496 0 101.091
-      OutTangent 145.496 0 101.091
-     }
-    }
-   }
-   ShapePoint "{604E08E5B0573F35}" {
-    Position 1426.707 -10 395.406
-    Data {
-     SplinePointData SplinePointData {
-      InTangent 351.09 0 242.654
-      OutTangent 351.09 0 242.654
-     }
-    }
-   }
-   ShapePoint "{604E08E534875D82}" {
-    Position 1638.851 -10 495.345
-   }
-   ShapePoint "{604E08E535F70611}" {
-    Position 1807.791 -10 521.428
-   }
-   ShapePoint "{604E08E5B18E4299}" {
-    Position 1883.42 -10 489.691
-   }
-   ShapePoint "{604E08E53D347F6C}" {
-    Position 1973.679 -10 466.262
-   }
-   ShapePoint "{604E08E5BF688EDB}" {
-    Position 2086.019 -10 501.313
-   }
-   ShapePoint "{604E08E5BCC93CFE}" {
-    Position 2109.539 -13.065 479.082
-   }
-   ShapePoint "{604E08E5BA22C4FC}" {
-    Position 2163.048 -10 380.777
-   }
-   ShapePoint "{6054069EB87FEE87}" {
-    Position 2274.006 -10 410.333
-   }
-   ShapePoint "{6054069EC13D7C75}" {
-    Position 2338.481 -10 467.859
-   }
-   ShapePoint "{604E08E5C6A346E1}" {
-    Position 2473.78 -10.662 552.984
-    Data {
-     SplinePointData SplinePointData {
-      InTangent 11.17 1.746 -35.146
-      OutTangent 11.17 1.746 -35.146
-     }
-    }
-   }
-   ShapePoint "{6054069EEADBE157}" {
-    Position 2475.491 -8.778 432.387
-   }
-   ShapePoint "{604E08E5C79103E7}" {
-    Position 2385.575 -9.071 362.217
-   }
-   ShapePoint "{604E08E5C49066E3}" {
-    Position 2135.566 -10.304 240.411
-   }
-   ShapePoint "{604E08E5C5C1110B}" {
-    Position 1940.93 -12.347 256.71
-   }
-   ShapePoint "{6054069E2BA89139}" {
-    Position 1774.245 -9.568 246.005
-   }
-   ShapePoint "{6054069E267BFF8F}" {
-    Position 1638.536 -6.881 305.807
-   }
-   ShapePoint "{604E08E5C3AFAD61}" {
-    Position 1449.271 -10.101 239.783
-    Data {
-     SplinePointData SplinePointData {
-      InTangent -92.153 1.579 -84.578
-      OutTangent -92.153 1.579 -84.578
-     }
-    }
-   }
-   ShapePoint "{6054069E4F9BBC7B}" {
-    Position 1357.397 -9.569 145.721
-   }
-   ShapePoint "{604E08E5C0B48B52}" {
-    Position 1155.797 -9.784 50.172
-   }
-   ShapePoint "{604E08E5C1A2F871}" {
-    Position 718.277 -9.863 -132.43
-   }
-   ShapePoint "{604E08E5CEF9C96C}" {
-    Position 307.881 -9.993 -285.881
-   }
-   ShapePoint "{604E08E5CFED273A}" {
-    Position -13.225 -10 -219.427
-   }
-  }
-  {
-   RoadGeneratorEntity {
-    coords 215.276 0 -174.062
-    AdjustHeightMap 1
    }
   }
  }
